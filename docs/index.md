@@ -7,23 +7,23 @@
 **The Venture Formulation Canon**  
 *A model-facing field manual for turning venture ideas into inspectable enterprise systems.*
 
-*Stunspot's Guide to Business Venture Formulation* is a Markdown-native knowledge repository built primarily for AI/RAG ingestion, long-context reasoning, and structured venture-analysis workflows.
+*Stunspot's Guide to Business Venture Formulation* (**v1.1**) is a Markdown-native knowledge repository built primarily for AI/RAG ingestion, long-context reasoning, and structured venture-analysis workflows.
 
 Its main audience is the model.
 
-The docs here are the navigation layer. They orient human readers, AI assistants, RAG pipelines, project knowledge systems, and local knowledge tools toward the real corpus, which lives in `knowledge-packs/`:
+The docs here are the navigation layer. They orient human readers, AI assistants, RAG pipelines, project knowledge systems, and local knowledge tools toward the canonical corpus, which lives in `knowledge-packs/`:
 
 - source reports in `knowledge-packs/by-report/`
 - grouped upload packs in `knowledge-packs/compiled-packs/`
 - full-corpus omnibus bundle in `knowledge-packs/omnibus/`
 
-The canon treats venture formulation as a systems problem: define the enterprise object, discipline inference under uncertainty, understand customer and market reality, construct the offer and commercial motion, assemble resources and governance, diagnose failure, and create measurement artifacts that make the venture steerable.
+The canon treats venture formulation as an inspectable systems discipline: define the six-frame enterprise object (`A-ONT`), discipline inference under Knightian uncertainty (`B-ASM`/`B-EVD`), map market power and customer reality (`C-MKT`, `D-DEM`), gate maturity states against premature scaling (`E-STG`), design the offer, unit economics, commercial motion, delivery physics, capital structure, and authority rights (`F-OFR` through `K-DRT`), secure institutional admissibility (`L-IAR`), diagnose structural pathology (`M-DXR`/`M-TRG`), and unify execution control and go/no-go steering (`N-CTL`/`N-GOV`).
 
 ---
 
 ## Start Here
 
-- [Canon Map](./canon-map.md) — report sequence, volume structure, and conceptual progression.
+- [Canon Map](./canon-map.md) — report sequence, volume structure, and artifact spine.
 - [How to Use This Canon](./how-to-use-this-canon.md) — workflows for humans, AI assistants, and RAG systems.
 - [Knowledge Packs](./knowledge-packs.md) — which upload format to use and why.
 
@@ -41,13 +41,13 @@ The canon treats venture formulation as a systems problem: define the enterprise
 
 ## Use as AI Knowledge Substrate
 
-This canon is designed to be useful when placed inside AI systems as structured knowledge. Possible uses include:
+This canon is designed to be useful when placed inside AI systems as structured knowledge. Core uses include:
 
 - loading compiled packs into an AI Project or custom assistant knowledge base
-- indexing source reports into a RAG pipeline with report-level metadata
-- attaching selected reports to venture-review, founder-coaching, strategy, or GTM workflows
+- indexing source reports into a RAG pipeline with report-level and Canon-ID metadata
+- attaching selected reports to venture-review, diligence, founder-coaching, strategy, or GTM workflows
 - loading the omnibus into strong long-context sessions for whole-canon synthesis
-- grounding agentic critique of business models, market assumptions, offer architecture, GTM motion, governance, and execution controls
-- giving AI systems stable terminology for venture formulation instead of generic startup advice
+- grounding agentic critique of business models, unit economics, market power, offer positioning, delivery bottlenecks, governance debt, and go/no-go stage gates
+- giving AI systems disciplined, unified venture doctrine instead of generic startup slogans
 
 For most uses, begin with the compiled packs. Use source reports when you need tighter retrieval boundaries or explicit source-level citation. Use the omnibus only when your tool handles large single-file knowledge sources cleanly.

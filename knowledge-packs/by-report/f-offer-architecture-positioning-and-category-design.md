@@ -1,246 +1,232 @@
 # F. Offer Architecture, Positioning, and Category Design
 
-**Market Legibility and Strategic Placement: A Doctrine on Venture Positioning and Category Design**
+## 1. Abstract
 
-The structural failure of a venture is rarely the result of a single tactical error; rather, it typically originates in a fundamental misalignment between the offer's architecture and its perceived place within the market landscape. While previous inquiries have established the nature of demand and the internal composition of an offer, the critical transition occurs when that offer must be made intelligible and preferable to a skeptical audience. This report defines the mechanics of positioning and category design as the structural foundation of venture formation. It addresses the central problem of how a venture secures a defensible mental and economic place in an environment where customers do not evaluate products in isolation, but through comparative frames, established categories, and cognitive shortcuts.
-
-## **Positioning as Comparative Structure**
-
-Positioning is a relational system, not an internal messaging exercise or a branding layer. It is the external comparison structure that exists in the mind of the customer, determining how an offer is understood relative to a field of alternatives.1 Traditional positioning theory, initiated by Al Ries and Jack Trout, posits that in an overstimulated, media-blitzed society, the mind acts as a filter, rejecting information that does not fit into existing cognitive slots.3 Consequently, positioning is the act of "manipulating what is already up there in the mind" rather than creating something entirely new and different.3
-
-### **The Relational Evaluation of Offers**
-
-An offer’s position is determined by three interacting forces: the current perceptions held by the prospect, the strengths and weaknesses of the competitive set, and the specific gaps or "open positions" within the market spectrum.4 This relational nature implies that a venture does not own its position in a vacuum; its place is defined by what it is compared against and the criteria of comparison that are made salient.1 If a venture fails to explicitly define these comparison points, the customer will default to the most convenient, and often least favorable, legacy frame.5
-
-The evolution of positioning indicates a shift from the "Product Era" of the 1950s—focused on functional features—to the "Positioning Era," where the goal is to occupy a specific "slot" in the mind.3 Contemporary operators like April Dunford argue that while the psychological principles of Ries and Trout remain valid, the digital age has made positioning an iterative process rather than a point-in-time marketing campaign.2 In this view, product features, onboarding experiences, and user interfaces act as signals that continuously validate or undermine the intended position.1
-
-| Perspective | Core Philosophy | Mechanism of Success | Risk Factor |
-| :---- | :---- | :---- | :---- |
-| Perception-First (Ries & Trout) | Positioning is a battle for the mind.4 | Discovering the "obvious" concept already in the prospect's head.3 | Being too late to the category; trying to attack a leader head-on.4 |
-| Process-First (Dunford) | Positioning is a cross-functional business strategy.1 | Iterative refinement of product and market boundaries in concert.2 | Messaging drift; product reality failing to match aspirational claims.5 |
-| Behavioral IO | Positioning exploits consumer cognitive biases.6 | Using price dispersion and rational inattention to manage perception.6 | Sophisticated consumers bypassing "shrouded" or biased cues.6 |
-
-### **Mapping the Competitive Field**
-
-To establish a defensible position, a venture must map the true field of alternatives. Strategic error often stems from a narrow definition of competition that ignores the "status quo" or indirect substitutes.7 Using the Jobs-to-be-Done (JTBD) framework, the competitive field is redefined not by product categories, but by the "job" the customer is hiring the solution to perform.9
-
-This lens reveals that competition is shape-shifting and includes non-traditional rivals such as manual workarounds, spreadsheets, or the decision to do nothing at all.10 A venture that positions itself against a direct competitor when the customer is actually struggling with an internal process failure commits a "false differentiation" error.7 The true set of alternatives is defined by the customer's "switch" behavior—what they were doing before and what they would do if the venture's offer disappeared.8
-
-| Alternative Type | Strategic Function | Example |
-| :---- | :---- | :---- |
-| Direct Competitor | Same category, similar mechanism. | Two competing CRM SaaS platforms. |
-| Indirect Competitor | Different category, same job. | A custom-built Excel sheet vs. an automated reporting tool.10 |
-| Latent Substitute | Unrelated category, competing for same resource. | A vacation vs. a home renovation (competing for discretionary budget). |
-| The Status Quo | Inaction, habit, or existing workaround. | Manual data entry; "how we've always done it".11 |
-
-## **Axes of Differentiation**
-
-Differentiation is the selection and emphasis of specific dimensions of comparison where the venture’s offer is meaningfully superior and where customers care enough to act.13 These axes are not fixed features of the market but are strategically selected to reframe the evaluation criteria in the venture's favor.15
-
-### **Reframing the Criteria of Success**
-
-Industrial organization (IO) literature suggests that firms compete through price or non-price mechanisms depending on market structure.16 Michael Porter's generic strategies identify cost leadership, differentiation, and focus as the primary routes to sustainable competitive advantage.17 In practice, ventures must choose which "Value Curve" to pursue—eliminating low-value factors and raising or creating new ones that unlock demand.15
-
-Ventures often choose between several primary axes:
-
-* **Performance and Speed:** Being the "fastest" or "most powerful".1  
-* **Convenience and Risk Reduction:** Reducing the "anxiety" of change through ease of use or performance guarantees.20  
-* **Vertical Specialization:** Being the "only" solution for a specific industry, which creates a structural advantage that generalists cannot easily copy.22  
-* **Status and Signaling:** Using premium pricing or exclusive access to offer social value.19
-
-Strong positioning depends on a "Design to Value" (DtV) approach, which maximizes the "Value Quotient"—perceived value divided by delivered cost.24 This requires the venture to "design customer-back," focusing differentiation where customers are willing to pay and standardizing where they do not notice or care.24
-
-## **Category, Perception, and Market Frames**
-
-Categories are the mental containers through which customers interpret offers and make comparisons.25 They determine what alternatives are considered, what expectations are applied, and what pricing norms are perceived as reasonable.26 A venture that is "un-categorized" is essentially invisible, as it fails to trigger the mental shortcuts people use to navigate choice.25
-
-### **Prototype Theory and Cognitive Efficiency**
-
-Prototype Theory in cognitive psychology suggests that categories are organized around "best examples" or prototypes rather than rigid definitions.28 When a new offer is introduced, the human brain matches it against the prototype to categorize it.28 Prototypical members (e.g., a "Robin" for the category "Bird") are identified faster and trusted more than peripheral members (e.g., a "Penguin").28
-
-In a market context, ventures that are "highly prototypical" of a successful category benefit from increased response to marketing communications, while "peripheral" members often suffer from "misrecognition" losses, where personalization and signaling backfire because the offer does not fit the customer's mental model.30
-
-### **The Economic Power of Category Design**
-
-Category design is the intentional discipline of inventing, developing, and dominating a new market category.25 The "Category King"—the firm that defines the category—typically captures 76% of the total market capitalization in that space.27 Successful category creation involves three distinct levers: product design, company design, and category design—the "Magic Triangle".25
-
-| Category Strategy | Structural Goal | Adoption Dynamics |
-| :---- | :---- | :---- |
-| **Enter Existing** | Displace the leader by being "better" or "cheaper".4 | Fast understanding; high comparison friction.8 |
-| **Redefine Boundary** | Create a sub-category that serves a niche better.8 | Moderate friction; high loyalty in the niche.22 |
-| **Create New** | Define a new problem and a new "container".25 | High friction/education cost; potential for "King" status.27 |
-
-## **Category Design and Manipulation**
-
-Category design allows a venture to change the terms of competition by reframing the problem the customer is trying to solve.32 This is often achieved through a "Point of View" (POV) that explains the ramifications of not solving the problem and presents a vision for the future where the venture's solution is the only logical choice.27
-
-### **Mechanisms of Category Manipulation**
-
-Ventures manipulate categories through several specific mechanisms:
-
-1. **Reframing the Problem:** Shifting focus from "speed" to "security" or "efficiency" to "growth".14  
-2. **Redefining the Unit of Value:** Changing how the customer pays (e.g., per-outcome vs. per-seat) to make direct comparison with incumbents impossible.24  
-3. **Combining Solution Domains:** Merging previously separate categories (e.g., "AI" + "Accounting") to create a "New Game".25  
-4. **The Lightning Strike:** Concentrated periods where all business functions work together to target the cognitive biases of the ecosystem and anchor the venture as the category leader.27
-
-Category creation is structurally justified when an existing category's constraints prevent the offer's unique value from being recognized.5 However, it results in adoption friction if the "new" category is merely a rebranded version of an old one without a fundamentally different "Magic Triangle".25
-
-## **Alignment with Offer Architecture**
-
-Positioning cannot compensate for structural misalignment in the offer itself.5 The "architecture" of the venture—including its technical foundation, brand structure, and economic model—must be consistent with the intended market position.37
-
-### **Structural Consistency as a Defensive Moat**
-
-A venture’s position is made credible by "structural advantages" that competitors cannot easily replicate.22 For example, in climate tech, a differentiator based on "verified carbon removal" is a structural advantage if it is built on years of MRV (Monitoring, Reporting, and Verification) infrastructure that a software-only competitor cannot bypass.22
-
-Alignment failures occur when:
-
-* **The Vehicle is Mismatched:** A "premium" position is supported by a "low-cost" operational structure, leading to quality breakdowns and loss of trust.24  
-* **Brand Architecture Confusion:** A "Branded House" (one master brand) is used for widely different categories, diluting the master brand's specialized meaning.37  
-* **Technical Constraint:** A venture positions itself as an "AI-first" company but utilizes legacy, non-native AI architectures that cannot deliver agentic outcomes.35
-
-| Alignment Layer | Structural Requirement | Failure Mode |
-| :---- | :---- | :---- |
-| **Technical** | Architecture must enable the "hero feature".24 | Feature is slow, buggy, or non-scalable.1 |
-| **Economic** | Unit of value must match the category norm.24 | Price is too high for the perceived "container".26 |
-| **Operational** | Service levels must match the "premium" vs "value" axis.40 | "Premium" brand with poor customer support.5 |
-
-## **Positioning Under Constraint**
-
-A venture's viable positioning strategies are limited by factors such as resource limitations, incumbency, and market maturity.41
-
-### **New Entrants vs. Incumbents**
-
-New entrants face massive capital requirements, distribution barriers, and the "slow pace of building brand loyalty".42 Incumbents benefit from economies of scale and "complementary assets" (e.g., established distribution channels).42 However, incumbents also suffer from "incumbency inertia," which may force them to focus on "rival markets" purely for defensive buyout strategies, inadvertently leaving room for entrants in non-rival niches.41
-
-Strategic positioning for entrants often requires a "Beachhead Market" approach:
-
-1. **Select a high-urgency segment** where the problem is most painful.22  
-2. **Verify budget availability** and decision-maker accessibility.22  
-3. **Prioritize structural differentiators** (e.g., regulatory certifications, technical moats) over easily-copied features.22
-
-### **Signaling and Proof**
-
-Signaling theory addresses the "asymmetric information" between a venture and its customers.23 To make a position credible, a venture must send "honest signals" that are costly for low-quality competitors to imitate.23
-
-* **Performance Guarantees:** Enforceable commitments that shift risk to the venture, signaling high confidence in outcomes.21  
-* **Social Proof Hierarchy:** Using client logos for instant credibility, detailed testimonials for trust, and case studies for conversion.47  
-* **Handicap Principle:** Engaging in "costly signals" (e.g., intensive R&D, rigorous 3rd-party validation) that competitors cannot easily match.23
-
-## **Positioning and Category Failure Modes**
-
-Ventures fail when they commit "structural sins" in positioning and category design.27 These failures lead to "confusion, weak preference formation, and inability to convert demand into selection".7
-
-### **Structural Failure Patterns (NFX / Eisenmann)**
-
-1. **The "False Start":** Building and launching a product without sufficient upfront customer discovery. The venture wastes its limited "pivots" on a product that is off-target.49  
-2. **The "False Positive":** Early success with niche early adopters leads to mobilizing the wrong resources for the mainstream. Metric deception occurs when early CAC (Customer Acquisition Cost) is zero due to referrals, but mainstream CAC skyrockets while LTV (Lifetime Value) drops.49  
-3. **The "Existing Market Trap":** Building something new but allowing the market to compare it to something old. The venture gets stuck in a "better" game it didn't design.27  
-4. **Mismatched Identity:** A company's "vision" and "identity" are inconsistent across platforms, confusing the audience and damaging trust.50
-
-| Failure Factor | Root Cause | Impact |
-| :---- | :---- | :---- |
-| **Vague Messaging** | Failure to define the "job" or the category.5 | Customers do not understand what the offer does.5 |
-| **Irrelevant Differentiation** | Choosing axes that customers do not care about.26 | Weak preference; refusal to switch from status quo.22 |
-| **Lack of Credible Proof** | Making claims without "costly" or "honest" signals.23 | High perceived risk; long sales cycles.47 |
-| **Category Over-reach** | Attempting category creation without a "different" product.8 | Confusion; inability to get "budget" approval from finance. |
-
-## **Positioning for Operators**
-
-For the venture builder, positioning is not an abstract exercise but a series of high-stakes decisions. The following doctrine provides a compact interpretive framework for strategic action.
-
-### **Compact Framework: Adoption Dynamics**
-
-Adoption probability ($P_a$) is a function of Category Clarity ($C$), Differentiation Strength ($D$), and the Reduction of Switch Friction ($F$):
-
-$P_a = \frac{C \times D}{F}$
-
-* **Category Clarity ($C$):** Does the customer know which "mental drawer" to put the offer in?.25  
-* **Differentiation Strength ($D$):** Is the offer's advantage on a salient axis (e.g., $10\times$ faster, $1/2$ the cost) undeniable?.17  
-* **Switch Friction ($F$):** Have the anxieties and habits of the status quo been mitigated by proof and onboarding design?.11
-
-### **Strategic Checklist for Venture Builders**
-
-1. **What is the Comparison Frame?** If we do not choose a category, the market will. Are we being compared to a tool (cost) or a result (value)?.25  
-2. **What are we being hired to do?** Define the competitive set by the "Job-to-be-Done," not the product type. Identify the status quo as a primary rival.9  
-3. **On what 1-2 dimensions do we win?** Avoid "feature stuffing." Choose axes that are structural moats (regulatory, data, architecture).22  
-4. **Are we easier or harder to understand?** Prototypicality breeds trust. If we are creating a category, are we using a "POV" to frame the problem first?.27  
-5. **What proof makes this claim credible?** Use the Signaling Theory framework. Is our proof "costly" enough to be believed?.23
-
-## **Boundary Conditions and Adjacent Domains**
-
-To maintain strategic focus, operators must distinguish positioning and category design from adjacent activities:
-
-* **Demand Definition:** Positioning addresses how demand is *situated* and *captured*, not whether the demand exists (the "Job" vs. the "Offer").9  
-* **Offer Design:** Offer architecture defines *what* the thing is; positioning defines *how* it is evaluated relative to alternatives.1  
-* **Go-To-Market (GTM):** GTM is the execution of reach and distribution. Positioning is the *foundation* that makes GTM execution effective by ensuring the message resonates with a specific ICP (Ideal Customer Profile).7  
-* **Operational Delivery:** Operations fulfill the promise made by the position. A failure in operations is a failure to *validate* the position.1
-
-## **Synthesis Table: Competitive Strategy and Category Choice**
-
-| Competitive Context | Recommended Positioning | Category Strategy | Differentiation Axis | Proof Mechanism |
-| :---- | :---- | :---- | :---- | :---- |
-| **Crowded Market w/ Leader** | "Anti-Leader" / Repositioning.3 | Sub-category.8 | Specific outcome vs. Generic feature.19 | Comparison benchmarks; 3rd party reviews.1 |
-| **Fragmented / Unmet Needs** | Solution for "Entire Job".9 | Redefine boundaries.25 | Integration and Convenience.20 | End-to-end case studies.47 |
-| **Disruptive Technology** | "New Game" Creation.25 | New Category.27 | Reframed Problem / Unit of Value.24 | Performance guarantees; Lightning Strikes.21 |
-| **High Barrier / Regulated** | Compliance/Trust Moat.22 | Existing or Sub-category. | Risk Reduction / Certifications.22 | Regulatory pre-certification; SLAs.22 |
-
-### **Conclusion: The Defensible Market Place**
-
-The legibility and preference of a venture are not accidental outcomes of "branding," but the result of intentional structural choices in positioning and category design. By understanding positioning as a relational system, mapping the true field of alternatives through the JTBD lens, and selecting differentiation axes that represent structural moats, a venture builder can secure a defensible mental and economic place in the market. This place is continuously validated by signaling theory—sending costly, honest signals of quality—and by ensuring that the internal architecture of the offer remains strictly aligned with its external market frame. Ventures fail when they lose this alignment, becoming either illegible to the market or incomparable in their value, ultimately failing to convert demand into sustainable selection.
-
-#### **Works cited**
-
-1. Positioning Is Not A Marketing Exercise - April Dunford, accessed April 12, 2026, [https://www.aprildunford.com/post/if-you-think-positioning-is-a-marketing-exercise-youre-doing-it-wrong](https://www.aprildunford.com/post/if-you-think-positioning-is-a-marketing-exercise-youre-doing-it-wrong)  
-2. Everything You Know About Positioning is Wrong | by April Dunford - Medium, accessed April 12, 2026, [https://medium.com/@aprildunford/everything-you-know-about-positioning-is-wrong-1e55d1f9c56e](https://medium.com/@aprildunford/everything-you-know-about-positioning-is-wrong-1e55d1f9c56e)  
-3. Positioning: The Battle for Your Mind [Book Notes] - Valchanova.me, accessed April 12, 2026, [https://valchanova.me/positioning-ries-trout-book-summary/](https://valchanova.me/positioning-ries-trout-book-summary/)  
-4. Positioning: The Battle for Your Mind by Al Ries - Goodreads, accessed April 12, 2026, [https://goodreads.com/book/show/760025.Positioning_The_Battle_for_Your_Mind_How_to_Be_Seen_and_Heard_in_the_Overcrowded_Marketplace](https://goodreads.com/book/show/760025.Positioning_The_Battle_for_Your_Mind_How_to_Be_Seen_and_Heard_in_the_Overcrowded_Marketplace)  
-5. We Explored 3 Product Positioning and Branding Failures. Here's What NOT to Do., accessed April 12, 2026, [https://openviewpartners.com/blog/classic-product-positioning-and-branding-failures-what-not-to-do/](https://openviewpartners.com/blog/classic-product-positioning-and-branding-failures-what-not-to-do/)  
-6. Behavioral industrial organization, firm strategy, and consumer ..., accessed April 12, 2026, [https://mpra.ub.uni-muenchen.de/4484/1/MPRA_paper_4484.pdf](https://mpra.ub.uni-muenchen.de/4484/1/MPRA_paper_4484.pdf)  
-7. 7 Common GTM Mistakes Startups Make (And How to Avoid Them) - Envizon, accessed April 12, 2026, [https://www.envizon.com/blog/7-common-gtm-mistakes-startups-make-and-how-to-avoid-them](https://www.envizon.com/blog/7-common-gtm-mistakes-startups-make-and-how-to-avoid-them)  
-8. Brand Positioning for Startups — Strategic Framework (2026) - Metabrand Branding Agency, accessed April 12, 2026, [https://www.metabrand.digital/guides/startup-branding-guide/brand-positioning](https://www.metabrand.digital/guides/startup-branding-guide/brand-positioning)  
-9. Jobs to Be Done (JTBD): The Original Framework by Tony Ulwick, accessed April 12, 2026, [https://strategyn.com/jobs-to-be-done/](https://strategyn.com/jobs-to-be-done/)  
-10. Jobs to Be Done Framework - Umbrex, accessed April 12, 2026, [https://umbrex.com/resources/frameworks/strategy-frameworks/jobs-to-be-done-framework/](https://umbrex.com/resources/frameworks/strategy-frameworks/jobs-to-be-done-framework/)  
-11. What is Job-to-be-Done Framework? Complete Guide - Arfadia, accessed April 12, 2026, [https://www.arfadia.com/glossary/EN/job-to-be-done-jtbd-framework](https://www.arfadia.com/glossary/EN/job-to-be-done-jtbd-framework)  
-12. Jobs to Be Done (JTBD) in UX Research - User Interviews, accessed April 12, 2026, [https://www.userinterviews.com/ux-research-field-guide-chapter/jobs-to-be-done-jtbd-framework](https://www.userinterviews.com/ux-research-field-guide-chapter/jobs-to-be-done-jtbd-framework)  
-13. Product Differentiation Strategy for Organizational Financial Profitability: Enchancing Market Share and Profitability- A Comprehensive Literature Review, accessed April 12, 2026, [https://jurnal.feb-umi.id/index.php/ATESTASI/article/download/821/638/2621](https://jurnal.feb-umi.id/index.php/ATESTASI/article/download/821/638/2621)  
-14. Competitive Positioning: Strategies for Market Success - Mailchimp, accessed April 12, 2026, [https://mailchimp.com/resources/competitive-positioning/](https://mailchimp.com/resources/competitive-positioning/)  
-15. Create New Market Space with Blue Ocean Value Curve - Umbrex, accessed April 12, 2026, [https://umbrex.com/resources/frameworks/marketing-frameworks/blue-ocean-strategy-value-curve/](https://umbrex.com/resources/frameworks/marketing-frameworks/blue-ocean-strategy-value-curve/)  
-16. Industrial Organization | Business and Management | Research Starters - EBSCO, accessed April 12, 2026, [https://www.ebsco.com/research-starters/business-and-management/industrial-organization](https://www.ebsco.com/research-starters/business-and-management/industrial-organization)  
-17. Porter's Generic Competitive Strategies (ways of competing), accessed April 12, 2026, [https://www.ifm.eng.cam.ac.uk/research/dstools/porters-generic-competitive-strategies/](https://www.ifm.eng.cam.ac.uk/research/dstools/porters-generic-competitive-strategies/)  
-18. Strategic Reframing Defined - The Achievement Centre, accessed April 12, 2026, [https://www.tacresults.com/blog/strategic-reframing-defined/](https://www.tacresults.com/blog/strategic-reframing-defined/)  
-19. Types of Positioning Strategies Explained (With Examples), accessed April 12, 2026, [https://chalifourconsulting.com/types-of-positioning-strategies-examples/](https://chalifourconsulting.com/types-of-positioning-strategies-examples/)  
-20. Jobs to Be Done Theory - Christensen Institute, accessed April 12, 2026, [https://www.christenseninstitute.org/theory/jobs-to-be-done/](https://www.christenseninstitute.org/theory/jobs-to-be-done/)  
-21. Performance Guarantees - Department of Energy, accessed April 12, 2026, [https://energy.gov/sites/prod/files/2016/07/f33/07_06_16-AG_Chap_9-2-Performance_Guarantees.pdf](https://energy.gov/sites/prod/files/2016/07/f33/07_06_16-AG_Chap_9-2-Performance_Guarantees.pdf)  
-22. Strategic Positioning for Startups: Navigating Competitive Landscapes, accessed April 12, 2026, [https://feeds.whatifdesign.co/blog/strategic-positioning-startup](https://feeds.whatifdesign.co/blog/strategic-positioning-startup)  
-23. Signaling Theory - Jean Pfiffelmann, accessed April 12, 2026, [https://www.jean-pfiffelmann.com/signaling-theory/](https://www.jean-pfiffelmann.com/signaling-theory/)  
-24. Funding smart product architecture through design-to-value | Kearney, accessed April 12, 2026, [https://www.kearney.com/service/product-excellence-and-renewal-lab/article/funding-smart-product-architecture-through-design-to-value](https://www.kearney.com/service/product-excellence-and-renewal-lab/article/funding-smart-product-architecture-through-design-to-value)  
-25. Defining Category Design & Why it's Important to Brand Positioning, accessed April 12, 2026, [https://agencymanagementinstitute.com/category-design-important-to-brand-positioning/](https://agencymanagementinstitute.com/category-design-important-to-brand-positioning/)  
-26. Positioning Statement Framework (For [target] who [need], our [brand] is…) - Umbrex, accessed April 12, 2026, [https://umbrex.com/resources/frameworks/marketing-frameworks/positioning-statement-framework-for-target-who-need-our-brand-is/](https://umbrex.com/resources/frameworks/marketing-frameworks/positioning-statement-framework-for-target-who-need-our-brand-is/)  
-27. The Play Bigger Book & Lightning Strike Mobilization Kit, accessed April 12, 2026, [https://www.playbigger.com/book](https://www.playbigger.com/book)  
-28. PROTOTYPE AP PSYCHOLOGY DEFINITION, accessed April 12, 2026, [https://e-tip.paacc.com/4sF/873/guide-7bf93m-prototype-ap-psychology-definition](https://e-tip.paacc.com/4sF/873/guide-7bf93m-prototype-ap-psychology-definition)  
-29. Prototype theory - Wikipedia, accessed April 12, 2026, [https://en.wikipedia.org/wiki/Prototype_theory](https://en.wikipedia.org/wiki/Prototype_theory)  
-30. Customer Prototypicality and the Effectiveness of Segment-Level ..., accessed April 12, 2026, [https://faculty.wharton.upenn.edu/wp-content/uploads/2026/02/ssrn-6139914.pdf](https://faculty.wharton.upenn.edu/wp-content/uploads/2026/02/ssrn-6139914.pdf)  
-31. Play Bigger | Category Design Book Summary & Toolkit, accessed April 12, 2026, [https://www.categorydesignadvisors.com/play-bigger/](https://www.categorydesignadvisors.com/play-bigger/)  
-32. Christopher Lochhead: How to Play Bigger and Dominate a Category | by Park Howell, accessed April 12, 2026, [https://medium.com/@parkhowell/christopher-lochhead-how-to-play-bigger-and-dominate-a-category-51d3dd7b6ed9](https://medium.com/@parkhowell/christopher-lochhead-how-to-play-bigger-and-dominate-a-category-51d3dd7b6ed9)  
-33. Topic 3 - Strategy Guide - Grand Canyon University, accessed April 12, 2026, [https://strategy-guide.gcu.edu/topics/topic-3](https://strategy-guide.gcu.edu/topics/topic-3)  
-34. Play Bigger - Christopher Lochhead Follow your Different., accessed April 12, 2026, [https://lochhead.com/play-bigger/](https://lochhead.com/play-bigger/)  
-35. Hyland to showcase the content-powered Agentic Enterprise at CommunityLIVE 2026, accessed April 12, 2026, [https://www.hyland.com/en/company/newsroom/hyland-showcase-content-powered-agentic-enterprise-communitylive-2026](https://www.hyland.com/en/company/newsroom/hyland-showcase-content-powered-agentic-enterprise-communitylive-2026)  
-36. Alignment Over Access: Gauging the Fit Between Alternative Investment Strategies and their Fund Structures | Portfolio for the Future | CAIA, accessed April 12, 2026, [https://caia.org/blog/2026/01/14/alignment-over-access-gauging-fit-between-alternative-investment-strategies-and](https://caia.org/blog/2026/01/14/alignment-over-access-gauging-fit-between-alternative-investment-strategies-and)  
-37. How Brand Architecture Strategy Builds Clarity During Growth Through M&A, accessed April 12, 2026, [https://willoughbydesign.com/brand-architecture-clarity-during-ma-growth/](https://willoughbydesign.com/brand-architecture-clarity-during-ma-growth/)  
-38. How to Develop an Effective Brand Architecture Strategy - HBS Online, accessed April 12, 2026, [https://online.hbs.edu/blog/post/brand-architecture-strategy](https://online.hbs.edu/blog/post/brand-architecture-strategy)  
-39. Forrester Opens Nominations For Its 2026 Global Technology Awards - Business Wire, accessed April 12, 2026, [https://www.businesswire.com/news/home/20260407900112/en/Forrester-Opens-Nominations-For-Its-2026-Global-Technology-Awards](https://www.businesswire.com/news/home/20260407900112/en/Forrester-Opens-Nominations-For-Its-2026-Global-Technology-Awards)  
-40. Chapter 22: Strategic Positioning and Differentiation - The Strategy Engine: Business Models, Unit Economics & Moats, accessed April 12, 2026, [https://strategy-engine.pages.dev/chapters/chapter-22-positioning/](https://strategy-engine.pages.dev/chapters/chapter-22-positioning/)  
-41. Start-up Acquisitions and the Entrant's and Incumbent's Innovation Portfolios - Index of /, accessed April 12, 2026, [https://papers.tinbergen.nl/23047.pdf](https://papers.tinbergen.nl/23047.pdf)  
-42. Why New Market Entrants Face Unprofitable Years Despite High Investment, accessed April 12, 2026, [https://www.advertisingbusiness.org/why-new-market-entrants-face-unprofitable-years-despite-high-investment/](https://www.advertisingbusiness.org/why-new-market-entrants-face-unprofitable-years-despite-high-investment/)  
-43. New Entrant or Incumbent Advantage in Light of Regulatory Change: A Multiple Case Study of the Swedish Life Insurance Industry - Stockholm School of Economics, accessed April 12, 2026, [https://research.hhs.se/esploro/outputs/journalArticle/New-Entrant-or-Incumbent-Advantage-in/991001480376806056](https://research.hhs.se/esploro/outputs/journalArticle/New-Entrant-or-Incumbent-Advantage-in/991001480376806056)  
-44. Signaling Theory: An Approach to Organizational Behavior Research - ResearchGate, accessed April 12, 2026, [https://www.researchgate.net/publication/386452284_Signaling_Theory_An_Approach_to_Organizational_Behavior_Research](https://www.researchgate.net/publication/386452284_Signaling_Theory_An_Approach_to_Organizational_Behavior_Research)  
-45. Signalling theory - Wikipedia, accessed April 12, 2026, [https://en.wikipedia.org/wiki/Signalling_theory](https://en.wikipedia.org/wiki/Signalling_theory)  
-46. Transfer Pricing Aspects of Performance Guarantees | Kluwer International Tax Blog, accessed April 12, 2026, [https://legalblogs.wolterskluwer.com/international-tax-law-blog/transfer-pricing-aspects-of-performance-guarantees/](https://legalblogs.wolterskluwer.com/international-tax-law-blog/transfer-pricing-aspects-of-performance-guarantees/)  
-47. Social Proof in Marketing: Description, Psychology, and Examples, accessed April 12, 2026, [https://www.leadalchemists.com/marketing-psychology/social-proof/](https://www.leadalchemists.com/marketing-psychology/social-proof/)  
-48. Insights from Interpretive Structural Modeling and Cross-Impact Matrix Multiplication - Semantic Scholar, accessed April 12, 2026, [https://pdfs.semanticscholar.org/1fb7/260efd93551989ad123cf8df60a6256bc3c8.pdf](https://pdfs.semanticscholar.org/1fb7/260efd93551989ad123cf8df60a6256bc3c8.pdf)  
-49. The Hidden Patterns of Startup Failure - NFX, accessed April 12, 2026, [https://www.nfx.com/post/hidden-patterns-startup-failure](https://www.nfx.com/post/hidden-patterns-startup-failure)  
-50. Startup Failure: The Branding Mistakes That Kill Early-Stage Firms - Arounda, accessed April 12, 2026, [https://arounda.agency/blog/startup-failure-the-branding-mistakes-that-kill-early-stage-firms](https://arounda.agency/blog/startup-failure-the-branding-mistakes-that-kill-early-stage-firms)  
-51. Mastering the Positioning Matrix - A Complete Guide for Strategic Growth - Become, accessed April 12, 2026, [https://become.team/blogs/mastering-the-positioning-matrix-a-complete-guide-for-strategic-growth](https://become.team/blogs/mastering-the-positioning-matrix-a-complete-guide-for-strategic-growth)
+Report F opens **Volume 2 (Core Operating Domains: Reports F–K)** by bridging demand reality (Report D) and commercial capture (Reports G–H). It unifies two tightly coupled disciplines that fail whenever separated: **Offer Architecture**—translating a validated customer struggle into a precisely scoped, low-friction, packaged value system—and **Positioning & Category Design**—placing that offer inside the comparative mental frames, differentiation axes, and credible proof signals that make skeptical buyers understand and choose it over existing workarounds or rivals.
 
 ---
+
+## 2. Inherited Foundations from Volume 1 (Reports A–E)
+
+- **From Report A (`A-ONT`):** An offer operationalizes Frame I (**Value Creation**: `WTP − SOC`) and Frame V (**Optimal Distinctiveness**: balancing category conformity with competitive differentiation).
+- **From Report B (`B-ASM` / `B-EVD`):** Offer and positioning hypotheses must be validated against revealed switching behavior (Tier 2–4), not internal message polish.
+- **From Report C (`C-MKT` / `C-PWR`):** Market structure, cross-elasticity, and switching barriers determine whether a differentiation axis creates durable pricing power or triggers instant commoditization.
+- **From Report D (`D-DEM` / `D-JTBD`):** Offer scope and positioning inherit directly from the customer's functional/emotional/social job, the Four Forces (`Push + Pull > Anxiety + Habit`), and the real hierarchy of substitutes (including manual workarounds and doing nothing).
+- **From Report E (`E-STG`):** Early states (State 1–2) demand a **Minimal Functional Unit** for one beachhead; crossing the Chasm (State 3) requires a **Whole Product** before attempting horizontal or multi-product expansion.
+
+---
+
+## 3. Governing Question and Foundational Thesis
+
+**Thesis:** Customers never evaluate an offer in isolation—they evaluate a concrete bundle of **scope, risk, effort, proof, and exchange terms** through **comparative market frames and category prototypes**. Positioning cannot rescue a structurally over-engineered or misaligned offer, and an exceptional offer fails silently if placed in a confusing or unfavorable mental container.
+
+**Governing Question:** *What exact minimal-to-whole offer configuration resolves the target job while minimizing switching friction, what real alternatives will buyers compare it against, which category frame and 1–2 salient differentiation axes maximize comparative preference, and what costly signals prove the claim?*
+
+---
+
+## 4. Offer Architecture: Translating Demand into Solution Reality
+
+An offer is not a feature list or a marketing slogan; it is a structured configuration of **utility, scope, risk transfer, onboarding effort, packaging, and exchange terms** built to convert validated demand into adoption.
+
+### The Value Stack and Precision Delivery
+Drawing on Almquist, Senior, and Bloch (2016) (*The Elements of Value*), offers deliver utility across four ascending layers—with higher layers functioning only when lower functional basics work reliably:
+1. **Functional Layer:** Saves time, reduces cost/effort, avoids risk, simplifies complexity, integrates workflows, or generates measurable revenue.
+2. **Emotional Layer:** Reduces operational anxiety, restores confidence and control, improves workplace or personal quality of life.
+3. **Life-Changing / Career Layer:** Elevates professional standing, expands strategic capability, creates belonging or affiliation.
+4. **Social Impact Layer:** Enables self-transcendence or external mission alignment (effective only after functional and economic closure are proven).
+
+**Precision Rule:** Replace vague capability promises (*"AI-powered efficiency"*) with explicit operational deltas—what exact metric improves (accuracy), shrinks (cycle time, error rate, anxiety), accelerates (**Time-to-First-Value**), or becomes newly possible.
+
+### Problem-Based Scoping: Minimal Functional Unit vs. Whole Product
+Effective scoping is strictly **problem-based** rather than feature-inventory-based:
+- **Minimal Functional Unit (State 1–2):** The smallest cohesive workflow slice that delivers complete end-to-end relief for one acute struggling moment without requiring the buyer to assemble three workarounds.
+- **Whole Product (State 3+ Chasm Crossing):** Everything a mainstream buyer requires to realize the promised outcome safely—core product plus integrations, data migration, training, documentation, security assurances, and support SLAs (Moore, 2014).
+- **Over-Engineering vs. Under-Engineering:** Over-engineering ("just-in-case" features for hypothetical future segments) delays feedback and piles up permanent maintenance drag (**cost of inheritance**). Under-engineering core reliability, safety, or interoperability shifts defects downstream where remediation and trust repair cost orders of magnitude more.
+
+### Engineering Out Adoption Friction and Packaging the Offer
+Because loss aversion weights switching downside roughly 2x against promised gain (Report D), offer architecture deliberately attacks **Anxiety** and **Habit**:
+- **Trialability & Sandboxes:** Read-only audits, interactive sandboxes, or scoped paid pilots that prove value on the buyer's real data before full cutover.
+- **Compatibility & Good Defaults:** Native connectors into existing systems of record and opinionated defaults that eliminate blank-page setup paralysis.
+- **Packaging & Bundling Mechanics:**
+  - *Pure Bundling:* Fixed single package maximizing simplicity, predictability, and buying velocity when needs are uniform.
+  - *Mixed Bundling & Tiering:* Core entry wedge paired with optional add-ons or tiered editions matching distinct behavioral segments (e.g., individual self-serve vs. governed enterprise)—avoiding artificial feature gating that cripples Time-to-First-Value.
+
+---
+
+## 5. Positioning as Comparative Structure
+
+Positioning is not copywriting; it is the **external comparison context** defining how buyers classify an offer, what alternatives they benchmark it against, and why its unique capabilities matter to a specific segment (Ries & Trout, 1981; Dunford, 2019).
+
+If a venture fails to declare its comparison frame explicitly, prospects automatically assign it to the most familiar—and usually least flattering—legacy slot, inheriting that slot's price anchors and feature expectations.
+
+### April Dunford's Five-Component Positioning Architecture
+Positioning operates as a tightly coupled cross-functional chain—changing one component forces recalculating the others:
+1. **Competitive Alternatives:** What target buyers would actually do if your offer vanished (manual spreadsheets, internal hires, status quo, legacy tools—*not* a curated slide of startups you admire).
+2. **Unique Attributes:** Concrete architectural, data, service, or business-model capabilities that those true alternatives lack.
+3. **Value (Customer Outcomes):** The measurable functional, emotional, or financial progress those unique attributes unlock for buyers.
+4. **Target Customer Characteristics:** The exact behavioral cluster (Report D) that cares intensely about that specific value right now.
+5. **Market Category (Frame of Reference):** The mental container that immediately communicates what the offer is, who buys it, and what budget pool funds it.
+
+| Positioning Tradition | Core Insight | Operational Strength | Primary Failure Risk |
+|---|---|---|---|
+| **Perception-First (Ries & Trout)** | The overwhelmed mind filters via pre-existing slots; own one crisp attribute first. | Prevents bloated multi-claim messaging and futile head-on attacks on entrenched leaders. | Static view can under-invest in product/architecture changes that unlock new slots. |
+| **Component-Process (Dunford)** | Positioning is an iterative cross-functional strategy anchored in real customer switch behavior. | Aligns product, pricing, sales, and marketing around actual buyer alternatives. | Messaging drifts ahead of delivered product reality if not re-verified at each stage. |
+| **Value-Curve Strategy (Kim & Mauborgne)** | Eliminate/reduce low-value industry norms while raising/creating ignored high-value factors. | Breaks out of zero-sum feature wars and opens uncontested comparison axes. | Creating novel curves buyers do not yet value enough to switch for. |
+
+---
+
+## 6. Axes of Differentiation and Design-to-Value
+
+Differentiation selects **1–2 decisive comparison dimensions** where the venture holds a real structural advantage *and* the target cluster cares strongly enough to pay:
+- **Speed / Throughput / Reliability:** Quantifiably faster cycle time or lower failure rate on a bottleneck workflow.
+- **Risk Reduction / Compliance / Assurance:** Eliminating audit, regulatory, or downtime downside in high-consequence arenas.
+- **Vertical Specialization:** Deep domain workflows, terminology, and integrations generalists cannot match without diluting their core.
+- **Economic / Business-Model Reframing:** Aligning exchange with outcomes or usage rather than punitive fixed overhead (connecting to Report G).
+- **Status / Craft / Trust Signaling:** High-integrity brand and execution where social job weight is decisive.
+
+**Design-to-Value (DtV) Discipline:** Concentrate engineering and operational cost aggressively on the 1–2 axes driving buyer selection (`WTP` drivers) while ruthlessly standardizing or simplifying low-salience attributes customers treat as table stakes.
+
+---
+
+## 7. Category Mechanics, Prototypicality, and Category Design
+
+Categories act as cognitive compression engines: once a buyer labels an offer (*"payroll software"*, *"cold-chain logistics"*, *"compliance copilot"*), they immediately infer its purpose, expected budget line, typical competitors, and evaluation criteria.
+
+### Prototype Theory and Cognitive Legibility (Rosch, 1975)
+Human categories organize around **central prototypes** rather than rigid logical definitions (*"robin"* is recognized faster as a bird than *"penguin"*). In markets, offers close to a known category prototype benefit from fast comprehension and low buyer friction, whereas ambiguous hybrids suffer **illegibility penalties**—prospects struggle to map them to an existing budget or problem owner.
+
+### Choosing a Category Strategy
+
+| Category Strategy | Structural Objective | Adoption Economics | When Warranted |
+|---|---|---|---|
+| **1. Head-to-Head (Enter Existing)** | Win an established category on clear superiority or disruptive cost/model. | Fast comprehension; intense incumbent comparison and price anchoring. | Only when holding a massive structural wedge (e.g., Counter-Positioning or 10x cost/performance leap). |
+| **2. Sub-Category / Niche Wedge (Big Fish, Small Pond)** | Carve a specialized segment inside a familiar category (*"CRM for commercial real estate"*). | High clarity + sharply reduced competition; fast budget mapping. | **Default optimal strategy for most early ventures** (States 1–3). |
+| **3. Create a New Category** | Define a new problem frame and container (*"Category Design"*). | Very high buyer-education cost, long sales cycles, budget-creation friction. | Justified **only** when existing categories actively misframe the offer's core value *and* capital runway supports sustained market education. |
+
+**Calibrating Category-Creation Hype:** Category-design literature (e.g., *Play Bigger*) highlights strong empirical market-cap skew toward category-defining winners in winner-take-most technology markets (often citing ~76% market-cap concentration in a sample of US venture-backed tech categories). Treat this as an **incentive for defensible framing where structural novelty is real**, never a license to invent buzzword categories for incremental products—premature category invention without an unmistakably different product and problem POV is one of the fastest ways to burn runway in confusion.
+
+---
+
+## 8. Alignment, Signaling Theory, and Adoption Pull
+
+### Structural Alignment Across Offer, Brand, and Operations
+Positioning fails immediately when the internal architecture contradicts the claimed frame:
+- **Delivery Mismatch:** Promising *"white-glove enterprise reliability"* atop understaffed self-serve support destroys trust on first incident.
+- **Pricing / Container Mismatch:** Positioning inside a `$20/month` utility drawer while demanding `$50,000/year` procurement contracts creates immediate sticker shock.
+- **Brand Architecture Drift:** Stretching a single master brand ("Branded House") across contradictory price tiers or unrelated trust domains dilutes category clarity.
+
+### Costly Honest Signals (Spence, 1973)
+Buyers face severe information asymmetry when evaluating new ventures. Cheap claims (*"best-in-class"*, *"enterprise-grade"*) carry zero credibility because low-quality rivals say the exact same words. Credible positioning relies on **costly signals** that poor performers cannot cheaply mimic:
+1. **Enforceable Risk Reversal:** SLA credits, outcome-tied milestones, or performance guarantees shifting failure cost onto the vendor.
+2. **Independent Third-Party Verification:** Audited security/quality attestations (SOC 2, ISO 27001, regulatory clearances, verifiable third-party benchmarks).
+3. **Verifiable Peer Proof:** Named vertical case studies with concrete pre/post deltas, transparent conditions of success, and direct reference calls.
+4. **Live Proof on Buyer Data:** Demonstrating measurable gain on the prospect's own real dataset during evaluation.
+
+### Directional Heuristic: Adoption Pull Leverage
+To diagnose why an offer converts or stalls, evaluate the directional balance among clarity, differentiation, proof, and switching friction:
+
+```text
+Directional Adoption Pull  ∝  (Category Clarity × Salient Differentiation × Proof Credibility) / Switching Friction
+
+Note: This is a directional diagnostic heuristic (not a bounded [0, 1] probability formula).
+Any numerator factor near zero collapses conversion; lowering denominator Switching Friction
+(Anxiety + Migration Effort) often multiplies conversion faster than adding features.
+```
+
+---
+
+## 9. RAG-Ready Operational Artifacts
+
+### Offer Architecture Specification (`F-OFR`)
+
+| Field | Format / Values | Example |
+|---|---|---|
+| `target_job_and_stage` | Linked `D-JTBD` job + `E-STG` state | `"Eliminate 3PL billing overcharges | State 2 (PMF)"` |
+| `scope_level` | `Minimal_Functional_Unit` \| `Whole_Product` \| `Multi-Product_Suite` | `Minimal_Functional_Unit → closing Whole Product SSO/audit gaps` |
+| `value_stack_delta` | Quantified Functional + Emotional + Social outcome | `"Recovers 2–4% freight leakage in <10 min/mo; eliminates CFO variance surprises"` |
+| `packaging_structure` | `Single_Core` \| `Pure_Bundle` \| `Mixed_Bundle_Tiered` | `Core historical audit wedge → tiered annual platform subscription` |
+| `friction_reducers` | Concrete Anxiety & Habit mitigations | `"Read-only CSV/API ingest; zero ERP write access; auto-imports legacy Excel rules"` |
+| `structural_alignment_check` | `Aligned` \| `Tech_Gap` \| `Ops_Gap` \| `Price_Container_Gap` | `Aligned for SMB; Ops/Security Gap (SOC 2) for enterprise tier` |
+
+### Competitive Positioning Canvas (`F-POS`)
+
+| Field | Format / Values | Example |
+|---|---|---|
+| `true_alternatives` | Real status-quo & indirect substitutes (not just startup peers) | `"Internal Excel macros; 25% contingency freight audit agencies; doing nothing"` |
+| `category_strategy` | `Head_to_Head` \| `Sub_Category_Wedge` \| `New_Category` | `Sub_Category_Wedge: "Automated Freight Invoice Recovery for Mid-Market E-Commerce"` |
+| `salient_axes_1_to_2` | Max 2 verifiable winning dimensions | `"1. Zero-integration 48-hr recovery speed; 2. Flat subscription vs. 25% contingency take"` |
+| `costly_proof_signals` | Hard-to-fake evidence deployed | `"Free read-only recovery audit on prior 90 days of invoices + named vertical references"` |
+| `illegibility_or_overreach_risk` | Specific framing hazard | `"Avoid calling it 'Autonomous Supply Chain OS' (triggers IT gatekeeper delay & unclear budget)"` |
+
+---
+
+## 10. Offer & Positioning Failure Modes and Repair Moves
+
+| Failure Mode | Mechanism | Observable Symptom | Targeted Repair Move |
+|---|---|---|---|
+| **Feature-Stuffing / Over-Engineering** | Building for hypothetical "what-ifs" instead of the acute struggling moment. | Bloated UI, slow release cycles, confusing demo, poor activation. | Strip back to the Minimal Functional Unit anchored in one core `D-JTBD` job. |
+| **Existing-Market Trap** | Letting buyers file a genuinely new mechanism inside a low-value legacy drawer. | Prospects say *"Why pay 5x more than [cheap commodity tool]?"* | Explicitly reframe the comparison anchor, value metric, or sub-category wedge. |
+| **Premature Category Creation** | Inventing abstract jargon categories without distinct product architecture or education budget. | Long bewildered sales calls; *"Which budget line pays for this?"* | Anchor inside an adjacent familiar sub-category first; earn category leadership through traction. |
+| **Irrelevant Differentiation** | Winning on an engineering dimension buyers do not value enough to switch. | Prospects admire the technical demo, then stay with their spreadsheet. | Re-map Dunford's 5 components directly from won-customer switch interviews. |
+| **Cheap-Talk Positioning** | Relying on superlatives without costly signals or risk reversal. | High buyer skepticism; stalled procurement; discounting pressure. | Replace adjectives with verifiable guarantees, live data proof, and third-party audits. |
+| **Promise–Delivery Misalignment** | Aspirational positioning outruns operational reliability or onboarding reality. | Solid initial close rate followed by brutal 90-day churn. | Tighten positioning strictly to verified live delivery capabilities (`I-OPM`). |
+
+---
+
+## 11. Assistant Imitation Patterns
+
+### Scenario 1: Startup Wants to "Create a New Category" at Seed Stage
+- **Naive AI Response:** *"Category Kings capture 76% of market value! Coin a bold new category name like 'Cognitive Revenue Mesh' and launch a PR blitz so investors see your huge vision."*
+- **VFC-Governed Response (Activating `F-POS` & `E-STG`):** *"Resist inventing a vague category at Seed (State 1–2). Without sustained market-education capital and unmistakable architectural novelty, a coined label creates **illegibility penalties**—buyers won't know what budget pays for it or what problem it replaces. Use a **Sub-Category Wedge** anchored in a familiar drawer (`[Known Category] purpose-built for [High-Pain Vertical]`), prove repeatable wins against their current manual workaround, and expand the category frame only after dominating a beachhead."*
+
+### Scenario 2: Adding Features to Fix Low Trial-to-Paid Conversion
+- **Naive AI Response:** *"If prospects aren't converting from your free trial, survey them for missing features and build the top five requests to increase product value."*
+- **VFC-Governed Response (Activating `F-OFR` & `F-POS`):** *"Before writing five new features, test whether conversion is choking on **Category Clarity, Proof Credibility, or Switching Friction** rather than missing functionality. Audit your trial against the directional Adoption Pull leverage: do trial users reach **Time-to-First-Value** inside their real workflow within minutes, or are they blocked by migration anxiety, blank-page setup, or unclear ROI versus their status quo? Lowering setup friction and adding a live proof-of-value step usually outperforms feature bloat."*
+
+---
+
+## 12. Boundary Discipline
+
+Report F governs **offer scoping, packaging, comparative positioning, category framing, and proof signaling**. It hands off cleanly to:
+- **Revenue models, pricing math, unit economics, and margin durability** → Report G (*Business Model Architecture*).
+- **Demand capture/creation, channel-model fit, sales motions, and retention engines** → Report H (*Go-to-Market Architecture*).
+- **Production workflows, capacity, and delivery reliability fulfilling the offer** → Report I (*Operating Model*).
+
+---
+
+## 13. Source Conflict and Trade-off Map
+
+- **Familiar Category Conformity (Ries & Trout / Rosch) vs. Radical Category Creation (*Play Bigger*):** Familiar slots slash buyer acquisition cost and sales-cycle education, but expose the venture to legacy price anchors and feature checklists; new categories escape legacy comparisons at the cost of heavy education burn. **VFC Integration:** Match category strategy strictly to stage (`E-STG`) and structural novelty—use familiar **Sub-Category Wedges** in Search/Early Takeoff unless legacy categories structurally block the offer's core value mechanism.
+- **Minimal Scope (Lean MVP) vs. Whole Product (Moore):** Under-scoping leaves mainstream pragmatists stranded; over-scoping wastes early runway. **VFC Integration:** Ship the **Minimal Functional Unit** for State 1–2 early adopters, then deliberately build the **Whole Product** for one vertical headpin when crossing into State 3.
+
+---
+
+## 14. Doctrine Capsule
+
+1. Treat the **offer** as a complete system of utility, scope, risk transfer, onboarding effort, packaging, and exchange—never a bare feature list.
+2. Scope from the **problem backward** (Minimal Functional Unit in Search; Whole Product at the Chasm), guarding against both over-engineering drag and under-engineered trust collapse.
+3. Define **competitive alternatives** by real buyer switch behavior (status quo and manual workarounds first), not rival startup pitch decks.
+4. Choose **1–2 structural differentiation axes** under Design-to-Value discipline—invest heavily where WTP rises and standardize everything else.
+5. Default to a sharp **Sub-Category Wedge** early; attempt full **Category Creation** only when legacy frames actively break value legibility and runway supports education.
+6. Replace cheap-talk marketing with **Spence costly signals** (risk reversal, live-data proof, third-party audits, named vertical case studies).
+7. Enforce **offer-to-delivery alignment**: never position an aspirational promise your current operating model (`I-OPM`) cannot fulfill consistently.
+
+---
+
+## 15. What Report F Gives the Canon
+
+Report F gives the canon its **value-translation and comparative-placement engine (`F-OFR` + `F-POS`)**, ensuring that validated customer struggle becomes a legible, low-friction, credibly differentiated offer. Report G next builds the **Business Model Architecture**—converting that offer into durable pricing logic, rigorous unit economics, positive working capital, and protected margins.
+
+---
+
+## Primary Anchor Bibliography
+
+- Ries, A., & Trout, J. (1981). *Positioning: The Battle for Your Mind*. McGraw-Hill.
+- Dunford, A. (2019). *Obviously Awesome: How to Nail Product Positioning so Customers Get It, Buy It, Love It*. Ambient Press.
+- Kim, W. C., & Mauborgne, R. (2005). *Blue Ocean Strategy: How to Create Uncontested Market Space and Make the Competition Irrelevant*. Harvard Business School Press.
+- Rosch, E. (1975). "Cognitive Representations of Semantic Categories." *Journal of Experimental Psychology: General*, 104(3), 192–233.
+- Spence, M. (1973). "Job Market Signaling." *Quarterly Journal of Economics*, 87(3), 355–374.
+- Almquist, E., Senior, J., & Bloch, N. (2016). "The Elements of Value." *Harvard Business Review*, 94(9), 47–53.
+- Ramadan, A., Peterson, D., Lochhead, C., & Maney, K. (2016). *Play Bigger: How Pirates, Dreamers, and Innovators Create and Dominate Markets*. HarperBusiness.
+- Moore, G. A. (2014). *Crossing the Chasm* (3rd ed.). HarperBusiness.
+- Osterwalder, A., Pigneur, Y., Bernarda, G., & Smith, A. (2014). *Value Proposition Design*. Wiley.

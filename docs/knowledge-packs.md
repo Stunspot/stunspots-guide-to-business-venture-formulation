@@ -1,6 +1,6 @@
 # Knowledge Packs — Stunspot's Guide to Business Venture Formulation
 
-*Stunspot's Guide to Business Venture Formulation* is available in multiple Markdown packaging formats for different AI/RAG platforms.
+*Stunspot's Guide to Business Venture Formulation* (**v1.1**) is available in multiple Markdown packaging formats for different AI/RAG platforms.
 
 The canonical source reports live in [`knowledge-packs/by-report/`](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/by-report). The bundled upload packs live in [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/compiled-packs) and [`knowledge-packs/omnibus/`](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/omnibus).
 
@@ -14,11 +14,11 @@ Use the **compiled packs** unless you have a specific reason not to.
 
 They give you three files grouped by the canon's natural architecture:
 
-1. **Vol. 1 A-E — Foundational Reality Layers**
-2. **Vol. 2 F-K — Core Operating Domains**
-3. **Vol. 3 L-N — Constraint, Legitimacy, and Control Layers**
+1. **Volume 1. A-E — Foundational Reality Layers**
+2. **Volume 2. F-K — Core Operating Domains**
+3. **Volume 3. L-N — Constraint, Legitimacy, and Control Layers**
 
-That usually works better for AI Projects and RAG systems than either uploading 14 individual reports or one giant omnibus file.
+That works cleanly for AI Projects and RAG systems without either managing 14 individual files or stuffing one giant omnibus file into a coarse chunker.
 
 ---
 
@@ -26,9 +26,9 @@ That usually works better for AI Projects and RAG systems than either uploading 
 
 | Pack | Files | Best Use | Link |
 |---|---:|---|---|
-| **Source Reports** | 14 | Best for precise indexing, report-level citation, selective loading, editing, and source navigation. | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/by-report) |
-| **Compiled Packs** | 3 | Recommended default. Good broad coverage with low upload friction and preserved structure. | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/compiled-packs) |
-| **Omnibus** | 1 | Best for archival, local search, one-file import, and tools that handle large single-file knowledge sources well. | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/omnibus) |
+| **Source Reports** | 14 | Precise indexing, report-level citation, selective loading, editing, and source navigation. | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/by-report) |
+| **Compiled Packs** | 3 | Recommended default: broad coverage with low upload friction and preserved volume structure. | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/compiled-packs) |
+| **Omnibus** | 1 | Archival reference, local search, one-file import, and strong long-context systems. | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/omnibus) |
 
 ---
 
@@ -53,13 +53,13 @@ That usually works better for AI Projects and RAG systems than either uploading 
 
 ### Compiled Packs
 
-- [Business Venture Formulation — Vol. 1 A-E Foundational Reality Layers](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/compiled-packs/knowledge-business-venture-formulation-vol-1-a-e-foundational-reality-layers.md)
-- [Business Venture Formulation — Vol. 2 F-K Core Operating Domains](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/compiled-packs/knowledge-business-venture-formulation-vol-2-f-k-core-operating-domains.md)
-- [Business Venture Formulation — Vol. 3 L-N Constraint, Legitimacy, and Control Layers](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/compiled-packs/knowledge-business-venture-formulation-vol-3-l-n-constraint-legitimacy-and-control-layers.md)
+- [Volume 1. A-E — Foundational Reality Layers](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/compiled-packs/knowledge-business-venture-formulation-vol-1-a-e-foundational-reality-layers.md)
+- [Volume 2. F-K — Core Operating Domains](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/compiled-packs/knowledge-business-venture-formulation-vol-2-f-k-core-operating-domains.md)
+- [Volume 3. L-N — Constraint, Legitimacy, and Control Layers](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/compiled-packs/knowledge-business-venture-formulation-vol-3-l-n-constraint-legitimacy-and-control-layers.md)
 
 ### Omnibus
 
-- [Business Venture Formulation — Omnibus](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/omnibus/knowledge-business-venture-formulation-omnibus.md)
+- [Stunspot's Guide to Business Venture Formulation — Complete Omnibus](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/omnibus/knowledge-business-venture-formulation-omnibus.md)
 
 ---
 
@@ -83,12 +83,12 @@ When indexing source reports, attach metadata such as:
 {
   "canon_title": "Stunspot's Guide to Business Venture Formulation",
   "canon_slug": "business-venture-formulation",
-  "version": "1.0",
+  "version": "1.1",
   "report_code": "A-N",
   "report_title": "...",
-  "volume": "Vol. 1 A-E | Vol. 2 F-K | Vol. 3 L-N",
+  "volume": "Volume 1 (A-E) | Volume 2 (F-K) | Volume 3 (L-N)",
   "source_path": "knowledge-packs/by-report/...",
-  "license": "CC BY-NC-SA 4.0"
+  "license": "CC BY 4.0"
 }
 ```
 
