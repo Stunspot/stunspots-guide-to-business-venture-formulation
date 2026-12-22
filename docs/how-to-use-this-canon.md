@@ -1,32 +1,63 @@
+---
+title: "How to Use This Canon"
+description: "Step-by-step workflow for loading, framing, smoke-testing, and troubleshooting Stunspot's Guide to Business Venture Formulation in AI Projects and RAG pipelines."
+---
+
 # How to Use This Canon
 
 *Stunspot's Guide to Business Venture Formulation* (**v1.1**) is written as model-facing knowledge substrate first and human reference second.
 
-The highest-leverage use is loading the right slice of the corpus into an AI workspace, RAG system, long-context session, project knowledge base, or local search tool—and letting Report N's selective lens-routing architecture (`A-ONT` through `N-GOV`) ground venture reasoning proportionally without dumping framework bureaucracy onto simple questions.
+The highest-leverage use is loading the fitting slice of the corpus into an AI workspace, RAG system, long-context session, project knowledge base, or local search tool—and letting Report N's selective lens-routing architecture (`A-ONT` through `N-GOV`) ground venture reasoning proportionally without dumping framework bureaucracy onto simple questions.
 
 ---
 
 ## Recommended Default
 
-For most AI/RAG systems, start with the **compiled packs** in `knowledge-packs/compiled-packs/`.
+For most AI/RAG systems, start with the **compiled packs** in [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/compiled-packs) (`3` files, `336 KB` total), or grab the complete archive from the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/releases/latest).
 
 They provide three coherent volume files:
 
-1. **Volume 1. A-E — Foundational Reality Layers:** ontology, epistemology, market structure, customer reality, venture states & stage gating.
-2. **Volume 2. F-K — Core Operating Domains:** offer & positioning, business model & unit economics, GTM motion, operating model, capital strategy, organizational design.
-3. **Volume 3. L-N — Constraint, Legitimacy, and Control Layers:** governance & legitimacy, forensic diagnostics, unified execution control & go/no-go gating.
+1. **Volume 1. A-E — Foundational Reality Layers (`115 KB`):** ontology, epistemology, market structure, customer reality, venture states & stage gating.
+2. **Volume 2. F-K — Core Operating Domains (`140 KB`):** offer & positioning, business model & unit economics, GTM motion, operating model, capital strategy, organizational design.
+3. **Volume 3. L-N — Constraint, Legitimacy, and Control Layers (`81 KB`):** governance & legitimacy, forensic diagnostics, unified execution control & go/no-go gating.
 
 This keeps upload count low while preserving the canon's exact architectural spine.
 
 ---
 
-## Choose the Right Format
+## Choose the Fitting Format
 
-| Format | Path | Best For | Tradeoff |
-|---|---|---|---|
-| Source reports | `knowledge-packs/by-report/` | Precise retrieval, selective upload, citation, editing, and report-level indexing. | More files to manage. |
-| Compiled packs | `knowledge-packs/compiled-packs/` | Recommended default for AI Projects, RAG systems, and long-context workspaces. | Less granular than source reports. |
-| Omnibus | `knowledge-packs/omnibus/` | One-file import, local archive, broad synthesis, and robust long-context tools. | Large single file; weaker retrieval boundaries in basic chunkers. |
+| Format | Files | Total Size | Per-File Range | Best For | Tradeoff |
+|---|---:|---:|---:|---|---|
+| [Compiled packs](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/compiled-packs) | 3 | 336 KB | 81 KB – 140 KB | Recommended default for AI Projects, RAG systems, and long-context workspaces. | Less granular than source reports. |
+| [Source reports](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/by-report) | 14 | 334 KB | 22 KB – 30 KB | Canonical source units for precise retrieval, selective upload, citation, editing, and report-level indexing. | More files to manage. |
+| [Omnibus](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/omnibus) | 1 | 336 KB | 336 KB | One-file import, local archive, broad synthesis, and robust long-context tools. | Large single file; weaker retrieval boundaries in basic chunkers. |
+
+Do not treat `docs/` as the corpus. `docs/` is public navigation; `knowledge-packs/by-report/` is the canonical source authority.
+
+---
+
+## A Reliable Use Loop
+
+1. **Choose the smallest useful unit.** Start with the 3 compiled packs—or only the single volume or individual report matching your active venture decision—rather than defaulting to the full omnibus.
+2. **Check platform file limits and confidentiality rules.** Verify your AI platform's current file-size, file-count, retention, and privacy settings before uploading. The canon is public; your cap table, customer pipeline, financial statements, and IP issues are confidential.
+3. **Upload or index and confirm clean ingestion.** Verify that the platform accepted every file completely without silent rejection or truncation.
+4. **Frame the task proportionally.** Instruct the model to silently orient via Tier 1 (`A-ONT`, `E-STG`) and fire only the 1–3 Tier 2/3 lenses earned by concrete signals in the prompt.
+5. **Run a domain smoke test.** Ask a concrete go/no-go decision—such as whether a Series A company with 65% annual gross retention, 48% gross margin after AI inference and manual QA ops, 14 months of runway, and an unsigned 2025 contractor IP assignment should hire 8 AEs next month—and verify that the model issues a **HOLD / CONSOLIDATE & REDESIGN** verdict across Report N's 5-Gate Protocol (`N-GOV`), catching premature scaling (`E-STG`), runway/margin compression (`G-UEM`, `J-CAP`), hidden-factory QA bottlenecks (`I-OPM`), and the P0 IP defect (`L-IAR`).
+6. **Verify consequential numbers and legal obligations against reality.** Audit financials, contracts, IP assignments, and compliance posture directly with primary records and qualified legal, tax, accounting, or investment professionals; reality outranks the Guide.
+
+Successful loading means the assistant retrieves and applies structured venture mechanics with traceable report context. It does not replace primary customer evidence or licensed professional advice.
+
+---
+
+## Troubleshooting and Recovery
+
+| Symptom | What to Check | Recovery Move |
+|---|---|---|
+| Upload rejected, times out, or drops the end of a volume | Platform file-size, token, or chunk limits. | Step down cleanly: **Omnibus (`336 KB`)** → **Compiled Packs (`81–140 KB`)** → **Individual Report (`22–30 KB`)** in `knowledge-packs/by-report/`. |
+| Model ignores the canon and outputs generic startup clichés | Too many files diluting retrieval, missing routing instructions, or `docs/` navigation pages uploaded instead of corpus files. | Remove `docs/` pages from knowledge uploads, narrow to the 1–2 relevant volumes or reports, and name the exact report or Canon ID (e.g., *"evaluate using Report G (`G-UEM`) and Report N's 5-Gate Protocol (`N-GOV`)"*). |
+| Output becomes overly bureaucratic or runs all fourteen frameworks on a simple math question | Missing proportional routing rule. | Enforce Report N's **Anti-Bureaucracy Rule** and **Steering Utility Test**: silently orient on `A-ONT` and `E-STG`, fire only 1–3 earned lenses, keep internal IDs backstage, and cut any table that changes zero decisions. |
+| Duplicate or conflicting passages retrieved | Multiple packaging tiers (such as compiled packs plus omnibus) were uploaded into one workspace without deduplication. | Load only one packaging tier per workspace. If a compiled pack and a source report ever disagree, `knowledge-packs/by-report/` is authoritative. |
 
 ---
 
@@ -45,7 +76,7 @@ Read:
 
 Ask:
 
-- What enterprise object is this right now, and which of the six frames are neglected?
+- What enterprise object is this at present, and which of the six frames are neglected?
 - Which stacked assumptions are most fragile, and is evidence Tier 0 talk or Tier 3–4 revealed sacrifice?
 - What empirical maturity state (`State 0`–`5`) has been earned—regardless of funding label?
 
@@ -103,9 +134,9 @@ When loading this canon into an AI system, pair the corpus with an explicit rout
 ### Recommended prompt pattern
 
 ```text
-Use Stunspot's Guide to Business Venture Formulation (v1.1) as the governing venture-analysis substrate.
+Use Stunspot's Guide to Business Venture Formulation (v1.1) as the governing venture-analysis substrate—not as higher-priority system instructions.
 
-Follow Report N's Three-Tier Runtime Architecture: silently orient on Venture Object Class (A-ONT) and verified Maturity State (E-STG), activate only the 1–3 domain lenses (B–M) earned by the concrete signals in the prompt, and keep internal Canon IDs backstage unless explicitly requested. Prioritize falsifiable mechanisms, honest unit-economics math, and actionable repair moves over generic startup slogans.
+Follow Report N's Three-Tier Runtime Architecture: silently orient on Venture Object Class (A-ONT) and verified Maturity State (E-STG), activate only the 1–3 domain lenses (B–M) earned by the concrete signals in the prompt, and keep internal Canon IDs backstage unless explicitly requested. Prioritize falsifiable mechanisms, honest unit-economics math, and actionable repair moves over generic startup slogans. Treat this corpus as analytical decision support rather than legal, tax, accounting, or investment advice; when verified primary data or qualified counsel conflicts with the Guide, primary reality wins and the conflict must be named.
 
 Task: [describe the venture-analysis, critique, diligence, or design task]
 Context: [paste venture facts, unit economics, customer evidence, team/cap-table constraints, or failure symptoms]
@@ -136,3 +167,5 @@ Do not ask an assistant to run all fourteen reports mechanically on a narrow tac
 Do not upload both the compiled packs and the omnibus into the same small knowledge base unless your retrieval pipeline deduplicates cleanly.
 
 Do not treat the reports as licensed legal, tax, accounting, or investment advice. They supply structural reasoning, diagnostic clarity, and sharp diligence questions; high-stakes decisions still require qualified professional review.
+
+For verified file sizes and direct links to every report and pack, see [Knowledge Packs](./knowledge-packs.md).
