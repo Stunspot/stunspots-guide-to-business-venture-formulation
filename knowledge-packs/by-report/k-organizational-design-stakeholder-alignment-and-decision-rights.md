@@ -1,276 +1,204 @@
 # K. Organizational Design, Stakeholder Alignment, and Decision Rights
 
-**The Human Coordination Architecture: A Doctrine for Venture Design and Coherence**
+## 1. Abstract
 
-The collapse of a venture is rarely the result of a single catastrophic market shift; more frequently, it is the terminal phase of an internal coordination failure. Structural incoherence—manifested as ambiguous decision rights, unresolved founder power struggles, and misaligned stakeholder incentives—acts as a silent tax on execution, eventually depleting the venture’s capital and cognitive reserves. This report establishes a doctrine-grade framework for organizational design, treating it not as an administrative afterthought but as the primary layer of coordination that enables a venture to act as a singular, directed entity.
-
-## **Organizational Design as a System of Coordinated Authority**
-
-Organizational design is fundamentally the administration and execution of an organization’s strategic plan.1 It is a normative science that recommends how components should be arranged to achieve a specific purpose, as opposed to organization theory, which seeks to explain what currently exists . In the context of a venture, the central problem is the management of dependencies among activities . Coordination is the act of managing these interdependencies, which exist because of cognitive, physical, temporal, or institutional limitations on human actors .
-
-A venture becomes coherent only when its architecture makes work, authority, and accountability legible. This legibility is achieved through the precise distinction between roles, functions, and decision rights. A function describes a cluster of similar activities (e.g., marketing, manufacturing), while a role refers to the standardized patterns of behavior expected of an individual within the system . Capabilities are the enduring abilities an organization must possess to execute its strategy, and decision rights are the formal permissions to authorize action or allocate resources .
-
-Structural logic is the mechanism through which an organization coordinates action . It defines the relationships between units and ensures that the division of tasks is fit for the level of environmental uncertainty . In high-performing ventures, design follows strategy: the structure is optimized to deliver the specific value proposition, whether that is low-cost efficiency (centralized authority) or rapid innovation (decentralized autonomy) .
-
-| Structural Element | Definition | Coordination Purpose | Failure Mode |
-| :---- | :---- | :---- | :---- |
-| **Function** | Grouping of similar tasks | Exploitation of specialization | Siloing and isolation |
-| **Role** | Patterns of behavior/ownership | Reducing work ambiguity | Overlap and conflict |
-| **Responsibility** | Assigned tasks/outcomes | Integration of effort | Responsibility without authority |
-| **Decision Right** | Authority to approve/veto | Accelerating decision velocity | Bottlenecks/Consensus addiction |
-| **Capability** | Enduring institutional skill | Delivering strategic intent | Fragmentation of resources |
-
-## **Role Architecture and Responsibility Design**
-
-The architecture of roles within a venture must be bounded and related to outcomes rather than just job titles. Formalizing roles reduces work ambiguity, enables individual focus, and decreases the cost of coordination—outcomes vital for resource-constrained ventures .
-
-### **Structural Ownership vs. Job Titles**
-
-Structural ownership is the social and symbolic enactment of responsibility . It is shaped by formal vision, informal interaction, and the consistent embodiment of authority in daily work . In many ventures, title theater—where founders or early hires hold grand titles without corresponding capabilities or authority—erodes this ownership and creates a disconnect between the formal org chart and the actual power map .
-
-### **Gap Spaces and Boundary Conditions**
-
-"Gap spaces" in organizational design are the unowned territories between functional units where work accumulates without a clear mandate . These spaces are often created by industrial or infrastructural shifts and represent both a risk and an opportunity. If left unmanaged, they become sites of "contradiction," where the lack of coordination makes the organization unviable . Effective role architecture proactively identifies these gaps and closes them through "bridge roles" or explicit boundary definitions that clarify where one owner's responsibility ends and another's begins .
-
-### **The Evolution of Responsibility**
-
-As ventures scale, role structures must evolve in parallel with growth, not after it . In the early stage, founders occupy "generalist" roles that are inherently temporary. These roles must eventually be decomposed into specialized functional positions to avoid structural overload . Failure to make this transition leads to "founder-held" roles becoming permanent bottlenecks, where the leader continues to handle operational details that should have been delegated .
-
-## **Founder Power, Stakeholder Alignment, and Incentive Friction**
-
-The distribution of power within a founding team is the most consequential element of the venture’s coordination architecture. Approximately 65% of startup failures are attributed to co-founder conflict, which is often a structural problem misdiagnosed as an interpersonal one .
-
-### **The Control Dilemma and Power Distribution**
-
-Founders face a fundamental "control dilemma": the trade-off between retaining authority (the "Throne") and maximizing firm value (the "Kingdom") . Choosing to be a "lone wolf" allows for unchallenged decision-making power but limits the venture's ability to attract the capital and human resources necessary for scale . Quantitative analysis of over 6,000 startups shows that each additional degree of founder control (e.g., controlling the board or the CEO position) reduces the venture's valuation by 17% to 58% .
-
-### **Pathologies of Founder Power**
-
-Pathologies emerge when authority is distributed based on unspoken assumptions or emotional ties rather than objective value contributions .
-
-* **The 50/50 Split**: Often used as a symbol of trust, equal equity and power splits frequently lead to resentment when contributions differentiate over time .  
-* **The Emotional Veto**: A pathology where a founder uses their influence to block rational strategic shifts (e.g., AI adoption) due to visceral fear of obsolescence or personal ego .  
-* **Charisma-Based Dominance**: When power is concentrated in a single charismatic founder without the necessary checks and balances, leading to a "CEO dictatorship" that stifles professional management .
-
-### **Agency Theory and Stakeholder Reversal**
-
-Traditional agency theory focuses on the separation of ownership (principals) and control (agents), leading to agency costs such as monitoring and incentive alignment . In early ventures, this relationship is frequently reversed—the "entrepreneurial agency perspective." The CEO acts as the principal who owns the prospective future and vision, while the board and investors act as agents who provide the necessary resources to realize that vision . This reversal creates tension when the board adopts a shorter-term view than the CEO or fails to grasp the "fundamentally uncertain futures" envisioned by the founder .
-
-### **Incentive Friction and Rational Sabotage**
-
-Incentives are the behavior-shaping architecture of the enterprise . Misalignment creates hidden conflict between stakeholders whose goals diverge :
-
-* **Sales vs. Product**: Sales teams incentivized by monthly volume will rationally abandon complex, long-term enterprise deals for "low-hanging fruit," sabotaging the venture's strategic pivot .  
-* **Investors vs. Founders**: Different investors in a syndicate (e.g., early vs. late-stage) have different time horizons and cash flow rights, creating coordination frictions during pivotal moments such as CEO replacement or exits .
-
-When incentives and strategy diverge, the result is "Rational Sabotage"—where high performers destroy the future to maximize their current rewards, exactly as the compensation plan instructs them to do .
-
-## **Decision Rights, Authority, and Escalation**
-
-Decision rights define who is empowered to make specific choices and how the process is governed. A well-designed system ensures that decisions are made at the appropriate level of expertise and that outcomes are traceable .
-
-### **Structural Decision Frameworks: RAPID, DACI, and RACI**
-
-The doctrine of authority allocation distinguishes between task execution and strategic decision-making.
-
-* **RACI (Responsible, Accountable, Consulted, Informed)**: A task-centric framework used to clarify roles in project execution or routine workflows .  
-* **RAPID (Recommend, Agree, Perform, Input, Decide)**: A decision-centric framework developed by Bain & Company for high-stakes, cross-functional choices .  
-* **DACI (Driver, Approver, Contributor, Informed)**: A model that focuses on the individual driving the process and the single owner who approves the final call .
-
-| Role (RAPID) | Structural Function | Critical Constraint |
-| :---- | :---- | :---- |
-| **Recommend** | Develops options/proposals | Must have domain expertise |
-| **Agree** | Exercises veto power | Limited to specific domains (e.g., Legal) |
-| **Input** | Provides facts/data | Participation is not approval |
-| **Decide** | Final authority to act | Must be a single role/person |
-| **Perform** | Executes the decision | Responsible for outcomes |
-
-### **Decision Types: Reversibility and Risk**
-
-Decisions should be triaged by their risk profile and reversibility.
-
-* **Type 1 Decisions (Irreversible)**: Hard-to-undo choices that require high-level alignment, extensive data, and slow deliberation .  
-* **Type 2 Decisions (Reversible)**: Low-stakes choices that should be made quickly at the edges of the organization to maintain momentum .
-
-Organizations fail both by over-centralizing Type 2 decisions (creating bottlenecks) and by treating Type 1 decisions as reversible (creating strategic instability) .
-
-### **Real Authority vs. Formal Authority**
-
-Formal authority is the right to decide as defined by the org chart, while real authority is the actual control over decisions held by those who possess superior information and initiative . In many ventures, real authority drifts toward "shadow hierarchies"—unofficial gatekeepers who hold significant influence despite their formal rank .
-
-### **Escalation Logic and SLAs for Answers**
-
-Escalation is a formal mechanism for resolving issues that exceed a role's designated authority . Ambiguous escalation paths lead to "decision latency," where choices that once took minutes stretch into days . Doctrine-grade escalation logic requires:
-
-1. **Defined Thresholds**: Explicit criteria (e.g., budget limits, cross-functional disputes) that trigger an upward move .  
-2. **SLAs for Escalation**: Committing to a 24- or 48-hour response window for escalations, with "auto-approval" if the window is missed to force prioritization .
-
-## **Communicative Architecture and Narrative Infrastructure**
-
-Communication is not merely a soft skill; it is the "narrative infrastructure" that holds the entire enterprise together . In a venture, communicative architecture determines how leadership intent travels and how consistently strategy is interpreted.
-
-### **Signal vs. Noise in Communicative Clarity**
-
-Ventures often mistake communication abundance (volume of messages) for communicative clarity. Clarity emerges when leadership communication is deliberate and reinforces a consistent narrative . This architecture must allow for the separation of "signal" (strategic direction) from "noise" (operational updates) .
-
-### **Narrative as a Coordination Mechanism**
-
-Strategy travels through a venture because it is understood, not because it is written in a document. Consistent articulation of the *reasoning* behind decisions allows teams to internalize leadership logic and act autonomously within defined boundaries .
-
-### **Feedback Loops and Strategic Listening**
-
-Communicative architecture must include systems for detecting emerging signals before they become crises . This requires "strategic listening" mechanisms, such as anonymous pulse questions, skip-level meetings, and structured post-mortems .
-
-## **Stage-Appropriate Organizational Forms**
-
-The venture’s coordination architecture must adapt to its stage of evolution. What functions well in a pre-validation setting becomes destructive as the enterprise enters the scaling or institutionalizing phases. The Greiner Growth Model provides a framework for these transitions, identifying phases of evolution followed by a "crisis" that acts as a catalyst for structural change .
-
-| Phase | Growth Driver | Crisis Type | Recommended Transition |
-| :---- | :---- | :---- | :---- |
-| **1. Creativity** | Innovation/Founders | Leadership Crisis | Hire professional management |
-| **2. Direction** | Formal Hierarchy | Autonomy Crisis | Delegate power to functional heads |
-| **3. Delegation** | Decentralization | Control Crisis | Implement formal coordination systems |
-| **4. Coordination** | Systems/Planning | Red Tape Crisis | Shift to team-based collaboration |
-| **5. Collaboration** | Matrix Structure | Exhaustion Crisis | Seek external alliances |
-
-### **Pre-Validation to PMF**
-
-In the birth stage, communication is informal, and the "Simple Structure" dominated by the strategic apex (founders) is efficient . Control is physical and reactive . As the venture grows, the founder's inability to manage all operational details triggers a leadership crisis .
-
-### **Scaling to Institutionalization**
-
-Surviving ventures implement a "Directional Expansion," hiring professional managers and establishing functional departments . However, as the organization becomes too large for a single leader to handle, a crisis of autonomy arises, requiring the delegation of authority to lower-level managers . Eventually, the "Red Tape Crisis" caused by excessive formalization forces a shift toward collaborative, network-like structures .
-
-## **Predictable Conflict Zones and Power Pathologies**
-
-Structural misalignments inherently generate conflict within ventures. Identifying these zones proactively allows for the design of counter-measures.
-
-### **Founder vs. Founder**
-
-Conflict often stems from diverging risk appetites, ambitions (e.g., "Rich vs. King"), or commitment levels . The absence of a formal "Separation of Power" model allows a single founder to Plan, Execute, and Evaluate their own actions—a "Logic Monopoly" that prevents accountability .
-
-### **Product vs. Sales**
-
-This is a classic zone of "Incentive Friction" . Sales teams prioritize immediate revenue and may promise features that the product team, focused on system stability and scalability, cannot deliver . Without shared outcomes (e.g., feature adoption instead of just delivery), every discussion becomes a negotiation rather than a decision .
-
-### **HQ vs. Venture Unit**
-
-In corporate ventures, the parent company often imposes "Machine Bureaucracy" logic on a unit that needs "Adhocracy" agility . Taking authority away from the venture unit to achieve cross-border "synergies" frequently leads to poorly informed decisions by senior managers who lack local specialized knowledge .
-
-### **Visible Authority vs. Shadow Influence**
-
-Shadow hierarchies emerge when unofficial gatekeepers hold significant sway over decisions . This splits authority from accountability: those with the formal right to decide are no longer truly in control . Unhealthy shadow power creates invisible bottlenecks and stifles healthy dissent .
-
-## **Organizational Failure Modes at the Coordination Layer**
-
-Ventures fail at the coordination layer through recognizable failure patterns that propagate into strategic incoherence and execution drag.
-
-### **The Founder Bottleneck**
-
-Founders often experience a "structural overload" where growth outpaces their personal leadership evolution . They notice that work moves fastest when they intervene and stalls when they step back—a pattern misdiagnosed as a performance issue in the team but actually reflecting a misalignment between leadership capacity and organizational complexity .
-
-### **Responsibility without Authority**
-
-Assigning outcomes to roles without the corresponding decision rights or resources is a common structural failure. This "responsibility gap" creates "vicious relationship cycles," as actors feel set up for failure and withdraw effort .
-
-### **Consensus Addiction and Consensus Theater**
-
-The mistake of confusing collaboration with leadership leads to a requirement for unanimous buy-in before any bold move can be made . "Consensus theater" diffuses accountability and increases the latency of Type 2 decisions, effectively training the organization to wait for permission rather than acting.2
-
-### **Incentive Inversion and Perverse Incentives**
-
-Incentive inversion occurs when reward systems cause employees to sub-optimize their ability to create value . Examples include one-size-fits-all pay grades that ignore individual contributions or penalizing failed experiments that provided valuable knowledge .
-
-### **Redundant Hierarchy and Red Tape**
-
-As coordination systems become overly sophisticated, they can generate a "Bureaucracy Crisis" . Excessive administrative layering slows decision-making and prevents the venture from reacting to external market shifts .
-
-## **Synthesis: Stakeholder and Role Power Matrix**
-
-The following table summarizes the coordination architecture for key venture actors, identifying their primary responsibility, decision scope, and predictable conflict risks.
-
-| Actor/Role | Primary Responsibility | Decision Scope | Influence Basis | Dependency Pattern | Likely Conflict Risk |
-| :---- | :---- | :---- | :---- | :---- | :---- |
-| **Founder-CEO** | Vision/Strategic Alignment | Enterprise-wide | Ownership/Structural | Central Chokepoint | Throne vs. Kingdom Dilemma 8 |
-| **Co-founder** | Functional Leadership | Domain-specific | Expertise/Ownership | Peer Interdependence | Role overlap/Title theater 9 |
-| **Board Member** | Fiduciary Oversight | High-stakes (Type 1) | Prestige/Structural | Governance Interface | Principal-Agent reversal 10 |
-| **Lead Investor** | Resource Provision | Strategic Pivots/Exit | Ownership/Economic | Financial Lifeblood | Control vs. Value Creation 8 |
-| **Syndicate Investor** | Capital Contribution | Tactical/Limited | Economic | Asset Liquidity | Intra-syndicate friction 11 |
-| **Functional Lead** | Delivery/Execution | Operational (Type 2) | Expert | Team Resource | Incentive friction (Sales vs. Product) 12 |
-| **Bridge/Overlay Role** | Cross-unit Coordination | Transitional | Credibility/Relational | Intra-silo Interface | Responsibility without Authority 13 |
-| **Algorithmic Steward** | ML Model Oversight | Automated Loops | Technical Integrity | Digital Substrate | Algorithmic drift/Loss of context 14 |
-
-## **Organization Design for Operators: A Usable Doctrine**
-
-For a venture builder, the pivot is from "doing everything" to "building the system" . The task is to establish "Coherence-First" systems that remain stable across transformation.15
-
-### **Practical Design and Diagnostic Questions**
-
-Operators must use the following framework to assess the health of the venture's coordination layer:
-
-1. **Who is Askable?**: Is there a single, clearly identified owner for every strategic outcome, or is responsibility fragmented?  
-2. **Who Decides?**: Are decision rights explicit (e.g., a RAPID matrix), or do we rely on the informal gravity of the founders?  
-3. **Where are the Bottlenecks?**: Which decisions are consistently delayed because they queue behind a single desk?  
-4. **Are Incentives Aligned?**: Do our commission structures and KPIs encourage behaviors that serve the current strategy, or do they reward "rational sabotage"?  
-5. **Is our Communication Intentional?**: Are we reinforcing the strategy narrative to allow autonomous execution, or are we just generating information sprawl?
-
-### **The Framework of Stage and Complexity**
-
-Appropriate organizational form is contingent on the venture's current stage and decision speed requirements.
-
-| Venture Stage | Coordination Complexity | Founder Centrality | Recommended Org Form | Primary Mechanism |
-| :---- | :---- | :---- | :---- | :---- |
-| **Pre-Idea/Seed** | Low | Very High | Simple Structure 17 | Direct Supervision |
-| **Validation/PMF** | Moderate | High | Functional Structure 18 | Standardized Skills |
-| **Commercialization** | Moderate-High | Moderate | Divisionalized Form 19 | Standardized Outputs |
-| **Scaling** | High | Low-Moderate | Matrix/Adhocracy 20 | Mutual Adjustment |
-| **Institutionalizing** | Very High | Low | Network/AI-Form 14 | Algorithmic Coordination |
-
-### **Boundary Conditions and Adjacent Domains**
-
-This coordination doctrine interfaces with, but remains distinct from, other layers of the venture:
-
-* **Operating Model**: Defines the specific mechanics of workflows and delivery (the "how"), whereas the coordination architecture defines authority and roles (the "who") .  
-* **Governance and Compliance**: Provides the external legal and ethical constraints. Governance architecture precedes operational execution .  
-* **Capital Strategy**: Determines the distribution of ultimate ownership (cap tables), which serves as a constraint on internal power dynamics .  
-* **Workflow Mechanics**: The granular routines of daily tasks (e.g., Lean/Six Sigma), which operate within the boundaries established by role architecture .
-
-## **Conclusions: The Doctrine of Coherence**
-
-The goal of organizational design in a venture is to create a "Living Strategic Architecture" that enables the organization to operate as an adaptive system . Coherence is the primary structural requirement for any system that must maintain identity and agency under uncertainty.15 It is achieved by establishing "enabling constraints"—clear intent, simple rules, and explicit decision rights—rather than top-down command-and-control .
-
-A venture builder's doctrine must prioritize five core principles:
-
-1. **Askability Precedes Action**: Do not assign work without providing the formal decision rights and resources required to execute it.  
-2. **Accountability is Singular**: Every outcome must have exactly one owner. If responsibility is shared, it is evaporated.  
-3. **Triage by Reversibility**: Empower the edges to make reversible (Type 2) decisions quickly; reserve irreversible (Type 1) decisions for high-alignment forums.  
-4. **Incentives are Determinate**: Compensation structures guide behavior more powerfully than strategic declarations. If the strategy shifts, the incentives must shift first.  
-5. **Visibility Dissolves Shadow Power**: Explicitly document decision rights and escalation logic to ensure influence is grounded in expertise and accountability rather than proximity to the founder.
-
-In the end, ventures do not fail only because they lose money; they fail because they lose the ability to act as one enterprise. By treating the venture as a human coordination architecture, founders can ensure that the enterprise remains a coherent agent, capable of navigating the fundamental uncertainties of the marketplace and building a sustainable future.
-
-#### **Works cited**
-
-1. Organizational Design: A Complete Guide - AIHR, accessed April 14, 2026, [https://www.aihr.com/blog/organizational-design/](https://www.aihr.com/blog/organizational-design/)  
-2. Solve Workplace Decision Fatigue: Close the Leadership Skills Gap, accessed April 14, 2026, [https://www.tssg.ca/decision-making-fatigue-at-work-leadership-skills-gap/](https://www.tssg.ca/decision-making-fatigue-at-work-leadership-skills-gap/)  
-3. Although most leaders are aware of the more obvious burdens of the role including longer hours, weightier decisions, more challenging work, and the feeling of responsibility for others, the most consequential are behaviors you must adopt, change, amplify and/or stop to lead effectively over time. - Mark Green, accessed April 14, 2026, [https://mark-green.com/author/cindylou2/](https://mark-green.com/author/cindylou2/)  
-4. Value alignment constraints on AI decision support - arXiv, accessed April 14, 2026, [https://arxiv.org/html/2603.21435v1](https://arxiv.org/html/2603.21435v1)  
-5. Strategic Risk Governance in Hazardous Industries: A Business Management Model for Zero-Incident Enterprise Performance - IRE Journals, accessed April 14, 2026, [https://www.irejournals.com/formatedpaper/1715599.pdf](https://www.irejournals.com/formatedpaper/1715599.pdf)  
-6. Founder Bottleneck Growth: How Founders Unlock Scale - Blended ..., accessed April 14, 2026, [https://blendedbeginnings.net/leadership-resilience/founder-bottleneck-growth/](https://blendedbeginnings.net/leadership-resilience/founder-bottleneck-growth/)  
-7. Communication Is Not a Soft Skill: The Invisible Architecture of Organizational Clarity, accessed April 14, 2026, [https://reputationtoday.in/communication-is-not-a-soft-skill-the-invisible-architecture-of-organizational-clarity/](https://reputationtoday.in/communication-is-not-a-soft-skill-the-invisible-architecture-of-organizational-clarity/)  
-8. The Founder's Resource-Dependence Challenge Working Paper - Harvard Business School, accessed April 14, 2026, [https://www.hbs.edu/ris/Publication%20Files/14-090_9901a957-a740-47b2-abce-4f93070d21fe.pdf](https://www.hbs.edu/ris/Publication%20Files/14-090_9901a957-a740-47b2-abce-4f93070d21fe.pdf)  
-9. Cofounder Coaching: The Definitive Guide, accessed April 14, 2026, [https://cofounderclarity.com/cofounder-coaching](https://cofounderclarity.com/cofounder-coaching)  
-10. Intuition–Driven Prospection and Uncertainty Misalignment: Sources of Entrepreneurial Agency Problems in Ventures - ResearchGate, accessed April 14, 2026, [https://www.researchgate.net/publication/395612820_Intuition-Driven_Prospection_and_Uncertainty_Misalignment_Sources_of_Entrepreneurial_Agency_Problems_in_Ventures](https://www.researchgate.net/publication/395612820_Intuition-Driven_Prospection_and_Uncertainty_Misalignment_Sources_of_Entrepreneurial_Agency_Problems_in_Ventures)  
-11. Coordination Frictions in Venture Capital Syndicates - Harvard Business School, accessed April 14, 2026, [https://www.hbs.edu/ris/Publication%20Files/17-089_88478c15-6d30-49bb-902e-d65bd6643ba1.pdf](https://www.hbs.edu/ris/Publication%20Files/17-089_88478c15-6d30-49bb-902e-d65bd6643ba1.pdf)  
-12. Why team alignment starts with incentives: Org design lessons from B2B SaaS, accessed April 14, 2026, [https://www.mindtheproduct.com/why-team-alignment-starts-with-incentives-org-design-lessons-from-b-2-b-saa-s/](https://www.mindtheproduct.com/why-team-alignment-starts-with-incentives-org-design-lessons-from-b-2-b-saa-s/)  
-13. The Viability of Organizations Vol. 3: Designing and Changing Organizations [1st ed. 2020] 978-3-030-25853-5, 978-3-030-25854-2 - DOKUMEN.PUB, accessed April 14, 2026, [https://dokumen.pub/the-viability-of-organizations-vol-3-designing-and-changing-organizations-1st-ed-2020-978-3-030-25853-5-978-3-030-25854-2.html](https://dokumen.pub/the-viability-of-organizations-vol-3-designing-and-changing-organizations-1st-ed-2020-978-3-030-25853-5-978-3-030-25854-2.html)  
-14. Goodbye hierarchy, hello algorithm: the rise of AI-Form organizations - Emerald Publishing, accessed April 14, 2026, [https://www.emerald.com/ijoa/article/doi/10.1108/IJOA-06-2025-5621/1340280/Goodbye-hierarchy-hello-algorithm-the-rise-of-AI](https://www.emerald.com/ijoa/article/doi/10.1108/IJOA-06-2025-5621/1340280/Goodbye-hierarchy-hello-algorithm-the-rise-of-AI)  
-15. (PDF) Coherence-First Systems Architecture: A Structural Model for Stable Identity in Distributed, Evolving, and Uncertain Systems - ResearchGate, accessed April 14, 2026, [https://www.researchgate.net/publication/400999053_Coherence-First_Systems_Architecture_A_Structural_Model_for_Stable_Identity_in_Distributed_Evolving_and_Uncertain_Systems](https://www.researchgate.net/publication/400999053_Coherence-First_Systems_Architecture_A_Structural_Model_for_Stable_Identity_in_Distributed_Evolving_and_Uncertain_Systems)  
-16. Mintzberg Organizational Configurations | Org Design & Operating Model - Umbrex, accessed April 14, 2026, [https://umbrex.com/resources/frameworks/organization-frameworks/mintzberg-organizational-configurations/](https://umbrex.com/resources/frameworks/organization-frameworks/mintzberg-organizational-configurations/)  
-17. Greiner's Growth Model Stages Explained | PDF | Autonomy | Decentralization - Scribd, accessed April 14, 2026, [https://www.scribd.com/presentation/489282632/Greiners-growth-Model](https://www.scribd.com/presentation/489282632/Greiners-growth-Model)  
-18. Greiner Growth Model: 5 Phases of Business Growth - Foundor.ai, accessed April 14, 2026, [https://foundor.ai/en/blog/greiner-growth-model-guide](https://foundor.ai/en/blog/greiner-growth-model-guide)  
-19. Greiner Growth Model of Organizational Growth - Toolshero, accessed April 14, 2026, [https://www.toolshero.com/strategy/greiner-growth-model/](https://www.toolshero.com/strategy/greiner-growth-model/)  
-20. Organizational life cycle - Wikipedia, accessed April 14, 2026, [https://en.wikipedia.org/wiki/Organizational_life_cycle](https://en.wikipedia.org/wiki/Organizational_life_cycle)  
-21. A Guide to Scaling Up Using Greiner's Growth Model: Navigating Common Challenges for Sustainable Growth - Actuate Advisory, accessed April 14, 2026, [https://www.actuateadvisory.com/post/a-guide-to-scaling-up-using-greiner-s-growth-model-navigating-common-challenges-for-sustainable-gro](https://www.actuateadvisory.com/post/a-guide-to-scaling-up-using-greiner-s-growth-model-navigating-common-challenges-for-sustainable-gro)
+Report K closes **Volume 2 (Core Operating Domains)** by defining the **human coordination architecture** that turns assembled people and capital into a coherent enterprise capable of decisive action. Ventures collapse internally not because people lack talent, but because ambiguous decision rights, unresolved founder control conflicts, misaligned incentives ("rational sabotage"), shadow hierarchies, and outgrown organizational structures drain execution speed and judgment. Grounded in Henry Mintzberg's organizational configurations, Larry Greiner's growth-crisis model, Noam Wasserman's *The Founder's Dilemmas*, Philippe Aghion & Jean Tirole's real-vs.-formal authority theory, and Bain's RAPID / DACI decision-rights frameworks, Report K establishes explicit rules for role ownership, reversibility-calibrated escalation SLAs, incentive alignment, and stage-appropriate org evolution.
 
 ---
+
+## 2. Inherited Foundations from Reports A–J
+
+- **From Report A (`A-ONT`):** Directly operationalizes **Frame III (Coordination System)**—minimizing monitoring, bonding, and residual agency losses across owners, executives, and staff.
+- **From Report B (`B-ASM`):** Imports the **Type 1 (Irreversible) vs. Type 2 (Reversible)** decision distinction to calibrate decision velocity and escalation risk.
+- **From Report E (`E-STG`):** Organizational structure must track verified venture state (`State 0`–`State 5`) and respect Penrose managerial capacity; importing a Fortune-500 matrix into a 12-person seed team causes instant paralysis.
+- **From Report I (`I-OPM`) & Report J (`J-CAP`):** Where Report I designs production workflows/pods and Report J assembles capital and talent, Report K specifies **who holds formal authority, who owns outcomes, how incentives steer behavior, and how conflicts resolve**.
+
+---
+
+## 3. Governing Question and Foundational Thesis
+
+**Thesis:** Organizational design is the **architecture of bounded authority, legible accountability, and aligned incentives**. Ventures lose coherence whenever responsibility is assigned without decision rights, compensation rewards behaviors contrary to strategy, or informal shadow authority overrides documented ownership.
+
+**Governing Question:** *Who is the single accountable owner for each critical outcome, which decision-rights framework and reversibility SLA govern approvals and escalations, where do founder/investor/functional incentives silently breed rational sabotage, and does our org form match our actual venture state?*
+
+---
+
+## 4. Core Elements of Coordination Architecture
+
+Coherence requires keeping five organizational primitives strictly distinct rather than blurring them under vague job titles:
+
+| Structural Element | VFC Definition | Coordination Job | Classic Failure Mode |
+|---|---|---|---|
+| **Function** | Grouping of specialized skills (Engineering, Sales, Finance, Ops). | Builds craft depth and hiring standards. | Silo optimization; local wins that harm customer outcomes. |
+| **Role** | Bounded bundle of expected behaviors, interfaces, and owned outcomes. | Eliminates ambiguity and work duplication. | **Title Theater:** grand C-level titles without real capability or scope. |
+| **Accountability** | Singular ownership of a measurable end-state outcome. | Guarantees someone is directly *askable*. | Shared accountability ("everyone owns it" = nobody owns it). |
+| **Decision Right** | Explicit formal authority to approve, veto, or allocate resources. | Accelerates decision velocity at the point of best information. | **Responsibility without Authority**; bottlenecking at CEO desk. |
+| **Bridge / Interface** | Explicit ownership of cross-functional seam ("gap space"). | Prevents work falling between functional silos. | Contradictory handoffs and unowned customer failures. |
+
+### Closing "Gap Spaces" and Evolving Founder Roles
+**"Gap spaces"** are unowned seams between departments (e.g., between Marketing lead quality and Sales conversion, or between Sales promises and Implementation delivery) where friction quietly piles up. Effective org design closes gap spaces explicitly—either by combining activities inside cross-functional Product Pods (`I-OPM`) or assigning named bridge owners with real escalation rights. As headcount grows, founders must deliberately decompose early generalist hats into specialized owners *before* personal overload turns the founder into the firm's single chokepoint.
+
+---
+
+## 5. Founder Power, Stakeholder Alignment, and Rational Sabotage
+
+### The Founder's Dilemmas: Rich vs. King (Wasserman, 2012)
+Empirical research across thousands of high-potential ventures (Noam Wasserman, *The Founder's Dilemmas*, 2012) shows that roughly **65% of high-potential startup failures stem from people and team problems** (encompassing co-founder conflict, misaligned expectations, hiring errors, and governance breakdowns—not solely personal disputes). Founders continually confront the **Rich vs. King trade-off**: retaining maximal personal control (board majority, CEO throne, minimal equity sharing) versus attracting top co-founders, executives, and institutional capital to maximize enterprise equity value.
+
+*Nuance on Founder Control:* While Wasserman's historical dataset documented substantial valuation discounts tied to excessive founder control when founders outstayed their operational capacity, modern founder-led scale-ups demonstrate that control-valuation outcomes are **contingent on founder scaling velocity**—retaining control destroys value when it blocks needed capability, not mechanically in every company.
+
+### Structural Pathologies of Early Equity & Power
+- **The Unvested 50/50 Split:** Splitting equity equally without dynamic contribution discussion, clear CEO tie-breaking authority, and **standard 4-year vesting with a 1-year cliff** converts minor early divergence into existential cap-table deadlock.
+- **The Emotional Veto:** Blocking rational pivots or executive hires out of personal identity attachment rather than evidence.
+- **Entrepreneurial Agency Tension:** Unlike public corporations where dispersed shareholders monitor hired managers, early ventures exhibit **bidirectional agency friction**: founders hold tacit vision under Knightian uncertainty while investors hold distinct fund-timeline, liquidity, and syndicate incentives (e.g., an early seed fund seeking a 5x exit vs. a late growth fund pushing for an all-or-nothing IPO).
+
+### Incentive Friction and "Rational Sabotage"
+Incentives shape behavior far more powerfully than strategy memos. Whenever compensation contradicts stated strategy, rational high performers execute **Rational Sabotage**—destroying long-term enterprise value precisely as their bonus plan instructs:
+- Paying sales reps solely on booked first-year ACV without clawbacks or gross-margin floors rewards closing terrible-fit, high-churn accounts that bankrupt onboarding.
+- Paying engineering teams solely on ticket/feature count rewards shipping fragile code while starving reliability and debt reduction.
+- **Alignment Rule:** Whenever strategy shifts, rewrite compensation plans, quotas, and KPIs *first*—never ask employees to act heroically against their own paycheck.
+
+---
+
+## 6. Decision Rights, Real vs. Formal Authority, and Reversibility SLAs
+
+### Choosing the Right Decision Framework
+Separate **task execution** from **cross-functional decisions**:
+- **RACI (`Responsible, Accountable, Consulted, Informed`):** Best for recurring operational workflows; enforces strictly **one `A` (Accountable)** per deliverable.
+- **RAPID (`Recommend, Agree, Perform, Input, Decide` — Rogers & Blenko, Bain):** Built for high-stakes cross-functional decisions. Strictly **one `D` (Decider)**; restrict `A` (**Agree / formal veto**) strictly to genuine legal, safety, or fiduciary gatekeepers (too many `A`s creates instant veto paralysis); clarify that `I` (**Input**) grants voice, *never* a vote.
+- **DACI (`Driver, Approver, Contributor, Informed`):** Lightweight alternative for product and project choices naming one single **Driver** moving the choice forward and one **Approver** closing it.
+
+| RAPID Role | Exact Function | Mandatory Guardrail |
+|---|---|---|
+| **Recommend (`R`)** | Gathers facts, weighs trade-offs, proposes concrete option. | Owns analytical rigor (typically 80% of decision work). |
+| **Agree (`A`)** | Exercises formal veto requiring resolution or escalation before proceeding. | Reserve *only* for real legal/compliance/safety/risk boundaries. |
+| **Perform (`P`)** | Executes once decided. | Consult early on feasibility so plans are deliverable. |
+| **Input (`I`)** | Supplies domain evidence and edge-case warnings. | Explicitly non-binding; prevents consensus gridlock. |
+| **Decide (`D`)** | Holds final single-point authority to commit the enterprise. | Must be **exactly one person/role**; never a committee. |
+
+### Formal Authority vs. Real Authority (Aghion & Tirole, 1997)
+**Formal authority** is the right to decide on paper; **real authority** is effective control over choices held by actors possessing superior local information and initiative. When formal leaders overload themselves with approvals without local context, real authority migrates into **shadow hierarchies**—informal gatekeepers or whisper-network influencers who shape outcomes without holding formal accountability. Dissolve shadow power by pushing formal `D` rights down to the informed edges on reversible choices while publishing decision records transparently.
+
+### Reversibility-Calibrated Escalation SLAs (Crucial Safety Distinction!)
+Ambiguous escalation creates severe **decision latency**, yet blanket timeout rules are dangerous. Differentiate escalation SLAs strictly by decision door (`B-ASM`):
+
+| Decision Class | Escalation Trigger | Response SLA | Timeout Rule (CRITICAL GUARDRAIL) |
+|---|---|---|---|
+| **Type 2 (Reversible / Low-Blast-Radius)** | Exceeds local budget/scope cap or cross-team impasse. | Fast (`24–48 business hours`). | **Default-Approve (or Default-Proceed)** on missed SLA—forces leadership prioritization and prevents operational bottlenecks. |
+| **Type 1 (Irreversible / High-Stakes / Legal / Security / Capital)** | Strategic pivot, major contract, equity/debt terms, security/compliance waiver, public launch. | Defined (`3–5 business days` or scheduled board forum). | **Default-HOLD + Automatic Upward Escalation** on missed SLA—**NEVER auto-approve an irreversible Type 1 decision on timeout!** |
+
+---
+
+## 7. Communicative Architecture: Signal vs. Noise
+
+Communication is not soft cheerleading; it is the **coordination bandwidth** carrying strategic intent so autonomous teams make aligned local trade-offs without asking permission hourly.
+- **Communicate Reasoning, Not Just Rulings:** Teams can only generalize strategy to novel edge cases when leadership articulates *why* a choice was made, what alternatives were rejected, and what boundary conditions hold.
+- **Signal vs. Information Sprawl:** Separate enduring **canonical records** (strategy memos, RAPID tables, Decision Logs—Report N) from ephemeral chat noise.
+- **Strategic Listening Loops:** Build low-friction channels that surface bad news early—skip-level conversations, blameless post-mortems, and direct customer-call exposure—before hierarchy filters out discomforting truth.
+
+---
+
+## 8. Stage-Appropriate Organizational Forms (Mintzberg × Greiner × Report E)
+
+Organizational design must evolve deliberately across Report E's venture states—anticipating **Larry Greiner's growth crises** rather than stumbling blindly into them:
+
+| Venture State (`E-STG`) | Typical Headcount Band | Mintzberg Org Configuration | Primary Coordination Mechanism | Imminent Greiner Growth Crisis & Transition |
+|---|---|---|---|---|
+| **State 0–1 (Conception / PSF)** | 1–12 | **Simple / Entrepreneurial Structure** | Direct founder supervision & informal mutual adjustment. | *Leadership Crisis:* Founder bandwidth saturates; requires functional leads. |
+| **State 2–3 (PMF / Repeatable GTM)** | 12–60 | **Functional Structure** (with early cross-functional pods) | Standardized skills, explicit roles, written playbooks. | *Autonomy Crisis:* Centralized founders choke functional heads; requires delegated Type 2 rights. |
+| **State 4 (Scaling / Multi-Segment)** | 60–250 | **Product-Pod / Divisionalized or Selective Matrix** | Standardized outputs/OKRs, shared internal platforms, RAPID rights. | *Control Crisis:* Autonomous units drift or duplicate spend; requires formal execution controls (Report N). |
+| **State 5 (Institutionalization)** | 250+ | **Federated / Modular Enterprise** | Integrated portfolio governance, shared core standards, transparent audit trails. | *Red Tape Crisis:* Heavy process slows adaptation; requires deliberate de-bureaucratization and ring-fenced venture pods. |
+
+---
+
+## 9. RAG-Ready Artifacts: Org Coherence & Decision-Rights Matrix (`K-ORG` / `K-DRT`)
+
+### Stakeholder & Role Coherence Matrix (`K-ORG`)
+
+| Role | Singular Outcome Owned | Decision Scope | Primary Incentive Lever | Classic Conflict / Failure Zone |
+|---|---|---|---|---|
+| **Founder-CEO** | Enterprise coherence, capital survival, executive team. | Type 1 strategic & capital allocation. | Long-term common equity value. | Rich vs. King; Founder Bottleneck. |
+| **Co-Founder / CxO** | Functional/domain mastery and execution. | Domain Type 1–2 within charter. | Vested equity + domain outcome KPIs. | Unclear role overlap; Title Theater. |
+| **Functional Lead / Pod Owner** | Repeatable vertical/functional throughput & margin. | Autonomous Type 2 + bounded budget. | Outcome-aligned bonus/equity (net of quality/retention). | Incentive friction (Sales vs. Product/Ops). |
+| **Board / Lead Investor** | Fiduciary oversight, CEO hiring/retention, major financing/exit. | Reserved protective provisions & Type 1 governance. | Preferred equity / fund return horizon. | Short-term fund horizon vs. long-term uncertainty. |
+| **Bridge / RevOps / Program Lead** | Cross-silo seam integrity and single-source telemetry. | Interface standards & escalation routing. | Cross-functional conversion/reliability metrics. | Responsibility without formal authority. |
+
+### Decision-Rights Register (`K-DRT`)
+
+| Decision Category | Door Type | `D` (Single Decider) | `R` (Recommender) | `A` (Bounded Veto) | Escalation SLA & Timeout Rule |
+|---|---|---|---|---|---|
+| Pricing discount `≤15%` | `Type_2` | VP Sales | Account Executive | None (within guardrail) | 24h → Default-Approve within floor |
+| Non-standard SLA / enterprise custom scope | `Type_1` | COO / VP Delivery | Deal Desk / Sales | Legal + Engineering | 48h → **Default-HOLD** + escalate to CEO |
+| New senior hire (`Director+`) | `Type_1` | Functional VP / CEO | Hiring Manager | Finance (budget check) | 72h → **Default-HOLD** + executive review |
+| Feature release within SLO error budget | `Type_2` | Product Pod Lead | Engineering Lead | Security (only on auth/PII) | 24h → Default-Proceed if automated checks pass |
+
+---
+
+## 10. Organizational Failure Modes and Repair Moves
+
+| Failure Mode | Mechanism | Observable Symptom | Targeted Repair Move |
+|---|---|---|---|
+| **Founder Bottleneck** | Founder retains Type 2 approvals past State 2. | Work sprints when founder intervenes and stalls completely when founder steps away. | Publish explicit `K-DRT` delegating all Type 2 decisions with guardrails; audit CEO calendar monthly. |
+| **Responsibility Without Authority** | Assigning numeric targets without budget, headcount, or veto/decision rights. | High-performing leads burn out and disengage; chronic blame shifting. | Pair every accountable outcome directly with its matching `D` right and resource envelope. |
+| **Consensus Addiction / Theater** | Treating unanimous agreement as mandatory before deciding. | Endless circular meetings; slow execution; diffused blame when things fail. | Name one explicit `D` (Decider) via RAPID/DACI; encourage vigorous `Input`, then commit cleanly. |
+| **Rational Sabotage (Incentive Inversion)** | Compensation plans reward volume/activity metrics disconnected from retention or margin. | Record bookings paired with spiking churn, support blowups, or toxic discounting. | Re-index pay plans to **net retained, margin-positive outcomes** (e.g., clawbacks, NRR/GRR weights). |
+| **Shadow Authority** | Informal favorites override documented owners outside formal forums. | Official org chart ignored; employees politic for founder ear instead of solving problems. | Enforce documented `K-DRT` publicly; redirect back-channel appeals straight back to the formal owner. |
+| **Auto-Approving Type 1 Risks** | Applying "move fast / auto-approve on timeout" rules to irreversible legal/security/capital bets. | Accidental binding contracts, compliance breaches, or unbudgeted liabilities slip through. | Enforce strict bifurcation: Default-Proceed for Type 2; **Default-Hold + Upward Escalation** for Type 1. |
+
+---
+
+## 11. Assistant Imitation Patterns
+
+### Scenario 1: Sales vs. Product Warfare Over Custom Enterprise Features
+- **Naive AI Response:** *"Schedule a weekly alignment workshop so Sales and Product can communicate better and build mutual empathy."*
+- **VFC-Governed Response (Activating `K-ORG` & `K-DRT`):** *"Empathy workshops will not fix **Rational Sabotage**. Inspect the compensation and decision-rights architecture first: if Sales earns commission purely on signed Year-1 ACV—even when promising unbuilt custom features—while Product is evaluated on roadmap stability, both teams are acting rationally inside conflicting incentive plans. Fix the structure: (1) assign explicit **Deal Desk `A` (Agree)** authority to Engineering/Product for non-standard commitments with a 48h **Default-HOLD** Type 1 SLA; (2) align Sales commissions to collected, retained, standard-scope revenue (with margin/churn adjustments); and (3) define one clear revenue threshold justifying custom roadmap exceptions."*
+
+### Scenario 2: Three Co-Founders Splitting Equity 33/33/33 With Informal Consensus Voting
+- **Naive AI Response:** *"An equal 33/33/33 split shows strong mutual trust and keeps everyone motivated as peers."*
+- **VFC-Governed Response (Activating `K-ORG` & `K-DRT`):** *"Equal equity can work if contributions, risk, and full-time commitments are truly symmetric—**only** if protected by **4-year vesting with a 1-year cliff** AND explicit **non-deadlocking decision rights**. Without vesting, a co-founder departing in month 7 walks away with a third of the company ("dead equity"), making future hiring and fundraising nearly impossible. Without a designated CEO `D` (Decider) and crisp domain charters, three-way consensus turns every stressful pivot into deadlock. Codify vesting, role boundaries, and tie-breaking governance immediately while trust is high."*
+
+---
+
+## 12. Boundary Discipline: Closing Volume 2
+
+Report K closes **Volume 2 (Core Operating Domains: Reports F–K)**. Across Volume 2, the canon has engineered the full operating enterprise: Offer & Positioning (F), Business Model & Economic Capture (G), Go-to-Market Motion (H), Operating Model & Delivery Physics (I), Capital Strategy & Resource Assembly (J), and Organizational Design & Decision Rights (K).
+
+**Volume 3 (Constraint, Legitimacy, and Control Layers: Reports L–N)** now embeds this operating enterprise inside external legal and social admissibility (L), installs forensic pathology diagnostics and corrective triage (M), and unifies every artifact from A through M into a live execution-control and go/no-go steering system (N).
+
+---
+
+## 13. Source Conflict and Trade-off Map
+
+- **Decentralized Autonomy vs. Strategic Coherence:** Pushing decisions to local edges boosts speed and real-authority alignment (Aghion & Tirole), yet unchecked autonomy produces conflicting customer promises, duplicated spend, and brand fragmentation. **VFC Integration:** Centralize **Type 1 boundaries, core standards, and strategic intent**; decentralize **Type 2 execution** inside explicit guardrails and transparent telemetry.
+- **Founder Control ("King") vs. Professionalized Governance ("Rich"):** Founder-led conviction drives non-consensus breakthroughs, yet founder chokepoints cap organizational scale. **VFC Integration:** Retain founder authority wherever the founder actively scales personal systems-building capacity; delegate or upgrade functional leadership decisively whenever a role becomes a recurring execution bottleneck.
+
+---
+
+## 14. Doctrine Capsule
+
+1. Keep **Function, Role, Accountability, Decision Right, and Bridge** cleanly separated—never confuse grand titles with real ownership.
+2. Enforce **singular accountability**: every strategic outcome and every RAPID/DACI decision requires **exactly one owner (`D` / `A`)**.
+3. Eliminate **Rational Sabotage** by aligning compensation and KPIs to strategy *before* expecting behavioral change.
+4. Calibrate escalation SLAs strictly to reversibility: **Default-Approve on timeout for Type 2 reversible choices; Default-HOLD + upward escalation for Type 1 irreversible risks**.
+5. Dissolve **shadow hierarchies** by aligning formal authority with real local information and logging decisions transparently.
+6. Protect founder teams early with **4-year vesting + 1-year cliffs**, explicit role charters, and non-deadlocking tie-breakers.
+7. Evolve organizational structure proactively across **Mintzberg configurations and Greiner growth transitions** matched to verified venture state (`E-STG`).
+
+---
+
+## 15. What Report K Gives the Canon
+
+Report K gives the canon its **human coordination and decision-rights layer (`K-ORG` + `K-DRT`)**, preventing internal authority decay and incentive inversion across scaling teams. Report L now opens **Volume 3** by anchoring the venture inside external **Governance, Legitimacy, and Institutional Constraint**.
+
+---
+
+## Primary Anchor Bibliography
+
+- Mintzberg, H. (1979). *The Structuring of Organizations*. Prentice-Hall; and (1983) *Structure in Fives: Designing Effective Organizations*. Prentice-Hall.
+- Greiner, L. E. (1998). "Evolution and Revolution as Organizations Grow." *Harvard Business Review*, 76(3), 55–68 (orig. 1972).
+- Wasserman, N. (2012). *The Founder's Dilemmas: Anticipating and Avoiding the Pitfalls That Can Sink a Startup*. Princeton University Press.
+- Aghion, P., & Tirole, J. (1997). "Formal and Real Authority in Organizations." *Journal of Political Economy*, 105(1), 1–29.
+- Rogers, P., & Blenko, M. (2006). "Who Has the D? How Clear Decision Roles Enhance Organizational Performance." *Harvard Business Review*, 84(1), 52–61.
+- Kerr, S. (1975). "On the Folly of Rewarding A, While Hoping for B." *Academy of Management Journal*, 18(4), 769–783.
+- Galbraith, J. R. (2014). *Designing Organizations: Strategy, Structure, and Process at the Business Unit and Enterprise Levels* (3rd ed.). Jossey-Bass.
+- Jensen, M. C., & Meckling, W. H. (1976). "Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure." *Journal of Financial Economics*, 3(4), 305–360.

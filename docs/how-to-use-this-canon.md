@@ -1,8 +1,8 @@
 # How to Use This Canon
 
-*Stunspot's Guide to Business Venture Formulation* is written as model-facing knowledge substrate first and human reference second.
+*Stunspot's Guide to Business Venture Formulation* (**v1.1**) is written as model-facing knowledge substrate first and human reference second.
 
-That means the best use is usually not casual reading from the GitHub UI. The best use is to load the right slice of the corpus into an AI workspace, RAG system, long-context session, project knowledge base, or local search tool and use it to ground venture reasoning.
+The highest-leverage use is loading the right slice of the corpus into an AI workspace, RAG system, long-context session, project knowledge base, or local search tool—and letting Report N's selective lens-routing architecture (`A-ONT` through `N-GOV`) ground venture reasoning proportionally without dumping framework bureaucracy onto simple questions.
 
 ---
 
@@ -10,13 +10,13 @@ That means the best use is usually not casual reading from the GitHub UI. The be
 
 For most AI/RAG systems, start with the **compiled packs** in `knowledge-packs/compiled-packs/`.
 
-They provide three coherent files:
+They provide three coherent volume files:
 
-1. **Vol. 1 A-E — Foundational Reality Layers**: ontology, epistemology, market/customer reality, venture stages.
-2. **Vol. 2 F-K — Core Operating Domains**: offer, business model, GTM, operating model, capital, organization.
-3. **Vol. 3 L-N — Constraint, Legitimacy, and Control Layers**: governance, diagnostics, execution control.
+1. **Volume 1. A-E — Foundational Reality Layers:** ontology, epistemology, market structure, customer reality, venture states & stage gating.
+2. **Volume 2. F-K — Core Operating Domains:** offer & positioning, business model & unit economics, GTM motion, operating model, capital strategy, organizational design.
+3. **Volume 3. L-N — Constraint, Legitimacy, and Control Layers:** governance & legitimacy, forensic diagnostics, unified execution control & go/no-go gating.
 
-This keeps upload count low while preserving the canon's conceptual architecture.
+This keeps upload count low while preserving the canon's exact architectural spine.
 
 ---
 
@@ -26,125 +26,113 @@ This keeps upload count low while preserving the canon's conceptual architecture
 |---|---|---|---|
 | Source reports | `knowledge-packs/by-report/` | Precise retrieval, selective upload, citation, editing, and report-level indexing. | More files to manage. |
 | Compiled packs | `knowledge-packs/compiled-packs/` | Recommended default for AI Projects, RAG systems, and long-context workspaces. | Less granular than source reports. |
-| Omnibus | `knowledge-packs/omnibus/` | One-file import, local archive, broad synthesis, and robust long-context tools. | Large single file; weaker retrieval boundaries in some tools. |
+| Omnibus | `knowledge-packs/omnibus/` | One-file import, local archive, broad synthesis, and robust long-context tools. | Large single file; weaker retrieval boundaries in basic chunkers. |
 
 ---
 
 ## Human Reader Workflow
 
-Use the canon as a diagnostic field manual rather than a motivational startup book. Enter through the layer where your current uncertainty lives.
+Use the canon as a diagnostic field manual rather than a motivational startup book. Enter through the layer where your live uncertainty or failure symptom sits.
 
-### To clarify what you are building
-
-Read:
-
-- A. Venture Ontology and Enterprise Reality
-- B. Operational Epistemology and Decision Logic
-- D. Customer Reality, Demand Formation, and Opportunity Intelligence
-
-Ask:
-
-- What kind of venture object is this: product, service, firm, platform, coordination system, institutional actor, or some unstable hybrid?
-- Which assumptions are fragile, important, observable, and reversible?
-- What evidence is revealed behavior rather than stated preference?
-
-### To design the commercial system
+### To test whether a venture thesis is real
 
 Read:
 
-- F. Offer Architecture, Positioning, and Category Design
-- G. Business Model Architecture and Economic Capture
-- H. Go-to-Market Architecture and Commercial Motion
-- I. Operating Model, Delivery Systems, and Capability Design
+- A. Venture Ontology and Enterprise Reality (`A-ONT`)
+- B. Operational Epistemology and Decision Logic (`B-ASM`, `B-EVD`)
+- D. Customer Reality, Demand Formation, and Opportunity Intelligence (`D-DEM`, `D-JTBD`)
+- E. Venture States, Stage Transitions, and Scaling Logic (`E-STG`)
 
 Ask:
 
-- What comparison frame will customers use by default?
-- Can the offer capture enough value to survive?
-- Does the GTM motion fit the price point, buyer risk, channel structure, and sales complexity?
-- Can the operating model actually deliver what positioning promises?
+- What enterprise object is this right now, and which of the six frames are neglected?
+- Which stacked assumptions are most fragile, and is evidence Tier 0 talk or Tier 3–4 revealed sacrifice?
+- What empirical maturity state (`State 0`–`5`) has been earned—regardless of funding label?
 
-### To evaluate institutional viability
+### To engineer the offer, economics, and operating engine
 
 Read:
 
-- C. Market Structure, Power, and Strategic Environment
-- J. Capital Strategy, Resource Assembly, and Strategic Resourcing
-- K. Organizational Design, Stakeholder Alignment, and Decision Rights
-- L. Governance, Legitimacy, and Institutional Constraint
+- F. Offer Architecture, Positioning, and Category Design (`F-OFR`, `F-POS`)
+- G. Business Model Architecture and Economic Capture (`G-BMA`, `G-UEM`)
+- H. Go-to-Market Architecture and Commercial Motion (`H-GTM`)
+- I. Operating Model, Delivery Systems, and Capability Design (`I-OPM`)
 
 Ask:
 
-- What market structures, incumbents, regulations, or social permissions constrain the venture?
-- What capital logic is appropriate for the venture's risk, timing, and control needs?
-- Who has decision rights, and how are conflicts resolved?
-- What legitimacy debt is accumulating before anyone has named it?
+- What real status-quo workaround is the offer replacing, and what costly proof cuts switching anxiety?
+- Do unit economics close honestly under true COGS, Gross-Churn + discount-rate LTV, and Cash Conversion Cycle?
+- Does ACV mathematically support the sales motion (Channel–Model Fit)?
+- Where is the active Goldratt delivery bottleneck, hidden factory, or Kingman utilization cliff?
 
-### To diagnose and steer execution
+### To evaluate power, capital, authority, and institutional viability
 
 Read:
 
-- M. Venture Diagnostics, Failure Modes, and Corrective Intervention
-- N. Execution Control, Measurement Systems, and Institutional Artifacts
+- C. Market Structure, Power, and Strategic Environment (`C-MKT`, `C-PWR`)
+- J. Capital Strategy, Resource Assembly, and Strategic Resourcing (`J-CAP`, `J-RES`)
+- K. Organizational Design, Stakeholder Alignment, and Decision Rights (`K-ORG`, `K-DRT`)
+- L. Governance, Legitimacy, and Institutional Constraint (`L-IAR`)
 
 Ask:
 
-- What failure mode best explains the current symptoms?
-- Is the venture observing itself with the right signals, thresholds, and review cadence?
-- Which metric is ornamental, and which one actually creates steering leverage?
-- What artifact, meeting rhythm, dashboard, or decision rule must exist for the venture to become manageable?
+- Which of Helmer's 7 Powers defends long-run margins against rivalry and platform envelopment?
+- Does the financing instrument fit our payback, control needs, Burn Multiple, and Default Alive horizon?
+- Who holds singular `D` authority, where do incentives breed rational sabotage, and are Type 1 vs. Type 2 escalation SLAs safe?
+- What IP, compliance, security, *Caremark*, or social-license debt is compounding silently?
+
+### To diagnose pathology and steer execution
+
+Read:
+
+- M. Venture Diagnostics, Failure Modes, and Corrective Intervention (`M-DXR`, `M-TRG`)
+- N. Execution Control, Measurement Systems, and Institutional Artifacts (`N-CTL`, `N-GOV`)
+
+Ask:
+
+- Is this signal common-cause noise or a persistent structural lesion, and which exact layer (`A`–`L`) originated it?
+- Would our planned fix cause iatrogenic harm?
+- Do all five Go/Pivot/Redesign/Hold/Terminate gates clear, and do our dashboards pass the Steering Utility Test?
 
 ---
 
 ## AI/RAG Workflow
 
-When using this canon inside an AI system, provide the model with both the corpus and an explicit job.
+When loading this canon into an AI system, pair the corpus with an explicit routing instruction anchored in Report N:
 
-### Basic prompt pattern
+### Recommended prompt pattern
 
 ```text
-Use Stunspot's Guide to Business Venture Formulation as the governing knowledge substrate for this task.
+Use Stunspot's Guide to Business Venture Formulation (v1.1) as the governing venture-analysis substrate.
 
-Treat the canon as model-facing doctrine, not generic business advice. Ground your answer in its venture-architecture concepts: venture ontology, assumption architecture, customer reality, value creation/capture, market structure, offer architecture, GTM motion, operating model, capital strategy, organization, governance, diagnostics, and execution control.
+Follow Report N's Three-Tier Runtime Architecture: silently orient on Venture Object Class (A-ONT) and verified Maturity State (E-STG), activate only the 1–3 domain lenses (B–M) earned by the concrete signals in the prompt, and keep internal Canon IDs backstage unless explicitly requested. Prioritize falsifiable mechanisms, honest unit-economics math, and actionable repair moves over generic startup slogans.
 
-Task: [describe the venture-analysis task]
-Context: [paste venture notes, pitch, offer, model, customer evidence, constraints, or current problem]
-Output: [request the format: diagnosis, memo, roadmap, risk table, rewrite, scorecard, etc.]
+Task: [describe the venture-analysis, critique, diligence, or design task]
+Context: [paste venture facts, unit economics, customer evidence, team/cap-table constraints, or failure symptoms]
+Output: [memo, go/no-go verdict, unit-economics audit, diagnostic triage plan, scorecard, etc.]
 ```
-
-### Good AI tasks for this corpus
-
-- critique a venture concept for conceptual incoherence
-- decompose a pitch into assumptions and validation priorities
-- evaluate customer evidence quality and identify false validation
-- map market structure and competitive alternatives
-- improve positioning and category framing
-- audit business-model logic and value-capture failure risk
-- diagnose GTM/channel-model fit
-- review operating-model feasibility
-- align capital strategy to stage and risk
-- surface governance, legitimacy, compliance, or stakeholder risks
-- create venture scorecards, review cadences, and execution-control artifacts
 
 ### Retrieval guidance
 
 For precise RAG indexing, preserve these metadata fields per chunk whenever your system supports them:
 
 - `canon_title`: `Stunspot's Guide to Business Venture Formulation`
+- `version`: `1.1`
 - `report_code`: `A` through `N`
 - `report_title`
-- `volume`: `Vol. 1 A-E`, `Vol. 2 F-K`, or `Vol. 3 L-N`
+- `canon_ids`: e.g., `["G-BMA", "G-UEM"]`
+- `volume`: `Volume 1 (A-E)`, `Volume 2 (F-K)`, or `Volume 3 (L-N)`
 - `source_path`
 - `section_heading`
 
-Prefer chunks that preserve tables, diagnostic checklists, and adjacent explanatory paragraphs together. Splitting a table from its interpretive paragraph makes the model dumber in a very avoidable way. Rude to everyone involved.
+Prefer heading-aware chunking that keeps RAG-Ready Artifact tables, failure-repair tables, and adjacent formula blocks intact. Splitting an equation's guardrail caveat from its formula makes the model dumber in a very avoidable way. Rude to everyone involved.
 
 ---
 
 ## What Not To Do
 
-Do not treat the canon as a source of generic startup slogans. Do not ask an AI to summarize the whole thing unless your goal is orientation. The value is in applying the doctrine to a specific venture, decision, artifact, or failure mode.
+Do not ask an assistant to run all fourteen reports mechanically on a narrow tactical question—follow Report N's Anti-Bureaucracy Rule.
 
-Do not upload both compiled packs and the omnibus into the same small knowledge base unless your retrieval system deduplicates well. That creates redundant retrieval and can dilute citation quality.
+Do not upload both the compiled packs and the omnibus into the same small knowledge base unless your retrieval pipeline deduplicates cleanly.
 
-Do not treat the reports as legal, financial, or investment advice. They are a knowledge canon for reasoning, design, diagnosis, and structured analysis. High-impact decisions still require qualified professional review.
+Do not treat the reports as licensed legal, tax, accounting, or investment advice. They supply structural reasoning, diagnostic clarity, and sharp diligence questions; high-stakes decisions still require qualified professional review.

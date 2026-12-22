@@ -1,214 +1,242 @@
 # G. Business Model Architecture and Economic Capture
 
-**Economic Architecture and Value Capture: A Doctrine on the Structural Logic of Venture Economics**
+## 1. Abstract
 
-The fundamental problem in venture formulation is the persistent confusion between the creation of utility and the capture of economic value. While the former focuses on the perceived benefit provided to a customer, the latter concerns the structural mechanisms by which a firm retains a portion of that benefit as profit. A venture may produce significant "use value"—the utility a customer derives—without ever achieving "exchange value" sufficient to sustain the enterprise.1 The distinction is critical: value creation is a function of product-market fit and customer psychology, whereas value capture is a function of industrial organization, contract theory, and the internal logic of the business model.1 Ventures frequently fail not from a lack of demand or weak positioning, but from an inability to capture value even when both exist. This failure is often a result of architectural flaws in the business model that remain hidden until scale magnifies them.3
-
-## **Value Flow and Economic Capture**
-
-The conversion of created value into captured profit is not a linear process but a system of feedback loops and potential leakages. To understand this flow, one must map the path from the initial generation of utility to the realization of revenue and finally to the retention of margin. Value creation is defined as the difference between a customer’s willingness-to-pay for a product or service and the opportunity cost of the resources used to produce it.5 Value capture, however, is the process of converting that created value into profit through pricing strategies and strategic market positioning.6
-
-A business model acts as a plan to create value, navigate competition, and structure relationships with stakeholders.4 The evolutionary trend of a new venture involves moving from an initial idea to the establishment of a viable commercial entity through waves of resource accumulation involving human, financial, and product dimensions.7 Within this evolution, the venture must manage the interaction between value creation and capture, ensuring that the pricing and cost structures accommodate sufficient retention.1 If the value created by a private enterprise is not sufficiently captured, there is no long-term viability for the offering.1
-
-A critical risk in this flow is the "commodity trap," characterized by low value creation and low value capture.1 To avoid this, a venture must either become a low-price champion through continuous cost innovation or focus on superior customer value to command high prices.1 In both cases, the business model serves as the mechanism that defines how the enterprise converts payments into profit.4
-
-### **Revenue Leakage and Value Optimization**
-
-Even when value is created and priced appropriately, economic capture often fails due to structural leakage. In large enterprises, revenue leakage is frequently the result of poor execution of otherwise sound contracts.8 This gap between contractually entitled revenue and actual collections can account for 1% to 5% of realized earnings before interest, taxes, and amortization (EBITA) annually.9 Leakage often remains invisible because leadership makes strategic decisions based on incomplete financial signals.8 Addressing these issues requires a transition toward a "Value Optimization Culture," where internal incentives are aligned to monitor and prevent value leakage at every node of the value network.10
-
-| Leakage Category | Primary Causal Mechanism | Economic Consequence |
-| :---- | :---- | :---- |
-| **Contractual Non-compliance** | Unenforced price escalations, missed renewals, and untracked amendments.8 | Long-term contracts continue at outdated, lower rates, eroding margins over time. |
-| **Operational Misalignment** | Disconnected systems between sales, finance, and operations.8 | Services are delivered beyond scope without additional billing; discounts persist indefinitely. |
-| **Billing & Invoicing Errors** | Manual processes leading to duplicate invoices or missed billing cycles.9 | Direct loss of topline revenue; increased administrative cost for correction. |
-| **Unintentional Churn** | Failed credit card transactions and expired payment methods.9 | Interruption of recurring revenue streams despite continued customer demand. |
-| **Policy Laxity** | Failure to discontinue promotions or discounts after specified introductory periods.9 | Significant erosion of net revenue despite healthy gross billing. |
-| **System Inefficiency** | Integration gaps between software platforms causing data to fall through the cracks.11 | Missed billing for additional work performed outside the original scope. |
-
-## **The Unit of Value and the Unit of Pricing**
-
-A foundational architectural decision is the selection of the "unit of value"—the specific metric that most closely aligns with the benefit the customer receives.12 A mismatch between the unit of value and the unit of pricing creates structural friction that either leaves money on the table or causes customer resistance. Pricing should be tied directly to the value customers derive from the product.12
-
-### **The Price per License Fallacy**
-
-Many Software-as-a-Service (SaaS) ventures default to "per-seat" or "per-license" pricing as an industry convention. However, if the value delivered is independent of the number of users, this model fails to capture the true economic upside.12 For example, an e-commerce middleware company may find that the number of seats is the wrong unit of value because two customers might pay the same amount despite one having significantly higher Gross Merchandise Volume (GMV) flowing through the platform.12 In this scenario, the customer with high volume captures all the additional value created, while the provider captures none.12
-
-When a customer on an "unlimited" package increases usage significantly while the price stays the same, all additional value created is captured by the customer.12 Finding the right unit of value is non-trivial and requires continuous monitoring of market and customer behavior.12
-
-| Pricing Model | Economic Logic | Alignment Characteristic |
-| :---- | :---- | :---- |
-| **Flat Rate** | Simple, predictable cost for the customer. | High risk of misalignment if usage varies significantly across the cohort.13 |
-| **Tiered Pricing** | Offers different feature sets at different price points. | Allows for segmentation but can lead to "feature bloat" in higher tiers.13 |
-| **Usage-Based** | Fees scale directly with the volume of activity. | High alignment with value delivery; reduces entry barriers.13 |
-| **Outcome-Based** | Pricing tied to a specific result (e.g., cost savings). | Highest alignment; requires high transparency and verification of results. |
-| **Volume Pricing** | Cost per unit decreases as purchase volume increases. | Incentivizes buyers to increase purchase volume while allowing bulk savings.15 |
-
-## **Revenue Architecture and Monetization Logic**
-
-Revenue architecture is the structural design of how money enters the system. It is not merely a choice of monetization (e.g., subscription vs. transaction) but a definition of the relationship between the customer’s budget, the timing of cash flows, and the venture’s predictability.5
-
-### **Structural Logic of Business Models**
-
-The literature distinguishes between four primary ways firms create and appropriate value 5:
-
-1. **Value Chain:** Value is created through the transformation of inputs into a physical product. Appropriation occurs by embedding technology in the product or achieving cost advantages through standardized manufacturing.5  
-2. **Value Shop:** Value is generated by resolving unique customer problems using high-intensity knowledge and resources (e.g., consulting firms). Capture is secured through status, reputation, and intellectual property.5  
-3. **Value Network:** Value is created by linking nodes (customers, things) to provide networking services. Appropriation is driven by "lock-in" and network externalities, often resulting in winner-take-all dynamics.5  
-4. **Value Access (Shared Resources):** Value is created by offering access to a shared pool of resources. Appropriation is a "scale and platform game," driving down costs through massive volume and reliability.5
-
-### **The Impact of AI on Revenue Logic**
-
-The emergence of AI-native ventures is shifting revenue logic from selling "seats" (software budgets) to selling "outcomes" or "labor" (labor budgets).14 Traditional SaaS captures value by providing tools that make humans more efficient, resulting in high gross margins (70% to 85%).16 In contrast, agentic AI ventures that replace human labor often face structurally lower gross margins (40% to 60%) due to significant recurring costs like compute, inference, and model licensing.16
-
-## **Cost Structure and Margin Formation**
-
-Margin formation is the process by which revenue is defended against the costs of production and delivery. A venture’s cost structure determines its resilience and its ability to reinvest in growth. Fixed costs remain constant regardless of sales volume, while variable costs change in proportion to production.17
-
-### **Operating Leverage and Complexity**
-
-Operating leverage is defined by the balance between fixed and variable costs.17 High operating leverage means that every new customer is almost pure profit once baseline expenses are covered.17 It measures how sensitive operating income is to changes in revenue.18
-
-The Degree of Operating Leverage (DOL) is calculated as:
-
-**DOL = Percentage Change in Operating Income / Percentage Change in Sales**
-
-Alternatively, for a more granular view: **DOL = [Quantity * (Price - Variable Cost per Unit)] / [[Quantity * (Price - Variable Cost per Unit)] - Total Fixed Costs]** 19
-
-While high operating leverage allows for rapid scaling, it also increases risk: if revenue falls, fixed costs remain high, leading to accelerated losses.17 Furthermore, complexity emerges when growth outpaces structure, introducing "complexity costs" such as redundant roles, slower decision cycles, and margin leakage.20 Diseconomies of scale occur when a business becomes too large and average costs begin to rise due to communication breakdowns and bureaucracy.22
-
-## **Unit Economics and Break-Even Dynamics**
-
-Unit economics focuses on the profitability of the business at the smallest meaningful level—the customer or the transaction.23 If a venture cannot generate profit on a single unit, it is merely scaling a loss-making machine.26
-
-### **The Core Engine: LTV and CAC**
-
-The relationship between Customer Lifetime Value (LTV) and Customer Acquisition Cost (CAC) is the definitive measure of unit-level health. LTV represents the total gross profit a customer generates over their entire relationship with the firm.26
-
-**LTV = (Average Revenue Per Account * Gross Margin Percentage) / Customer Churn Rate**
-
-CAC represents the total cost of acquiring a customer, including marketing spend and sales salaries.26 The LTV to CAC ratio is the most important unit economics metric, with a healthy target typically being 3:1 or higher.26
-
-| Metric | Benchmark / Healthy State | Strategic Implication |
-| :---- | :---- | :---- |
-| **LTV:CAC Ratio** | 3:1 or higher.26 | Value captured is three times the cost of acquisition. |
-| **CAC Payback** | Under 12 to 18 months.26 | Time required to recover acquisition costs and begin generating free cash flow. |
-| **Gross Margin** | 70% to 85% for SaaS.26 | Essential for covering operating expenses and acquisition costs. |
-| **Churn Rate** | Low single digits (Monthly). | High churn mathematically caps LTV, making high CAC unsustainable.29 |
-
-## **Economic Durability and Capture Moats**
-
-Durability is the ability to maintain profit margins in the face of competition. Hamilton Helmer’s "7 Powers" identifies structural sources of persistent differential returns.30
-
-| Power | Definition | Benefit (Value Capture) | Barrier (Defensibility) |
-| :---- | :---- | :---- | :---- |
-| **Scale Economies** | Per-unit costs decline as volume increases.30 | Reduced unit costs. | Prohibitive costs for a challenger to gain equivalent share.30 |
-| **Network Economies** | Value to each user increases as user base grows.30 | Ability to charge premium prices. | Hard for entrants to attract users without a network.30 |
-| **Counter-Positioning** | A newcomer adopts a model incumbents cannot mimic.30 | Lower costs or higher prices. | Incumbents fear cannibalizing high-margin business.30 |
-| **Switching Costs** | Customers face high costs to switch providers.30 | Ability to maintain high prices/low churn. | Competitors must compensate customer for pain of moving.30 |
-| **Branding** | Higher perceived value due to historical trust.30 | Price premium over utility value. | Long duration (hysteresis) required to build reputation.30 |
-| **Cornered Resource** | Exclusive access to a coveted asset.30 | Incremental value others cannot access. | Legal protection (fiat) prevents others from obtaining it.35 |
-| **Process Power** | Complex processes driving efficiency.30 | Lower costs or superior quality. | Significant time and investment needed to replicate.30 |
-
-Helmer expresses the fundamental strategy equation as: **Value = Market Scale * Power**.36
-
-## **Model–Market Fit and Failure Modes**
-
-Economic architecture must align with industry realities. Porter’s Five Forces—threat of new entrants, bargaining power of suppliers/buyers, threat of substitutes, and intensity of rivalry—determine industry profit potential.38
-
-### **Negative Working Capital as a Structural Advantage**
-
-Certain business models (e.g., Netflix, Amazon) operate with negative working capital, receiving cash from customers long before paying suppliers.40 This is measured by the Cash Conversion Cycle (CCC):
-
-**CCC = Days Inventory Outstanding + Days Sales Outstanding - Days Payable Outstanding**
-
-A negative CCC provides a "free loan" from suppliers and customers to fund growth without equity dilution.40
-
-### **Economic Failure Modes**
-
-Ventures often fail at the architectural level:
-
-* **Premature Scaling:** Expanding operations before establishing a sustainable revenue model.43  
-* **High Revenue / No Margin:** Scaling a product where the cost to acquire and serve a customer exceeds their lifetime value.26  
-* **The Icarus Paradox:** Success leading to overconfidence and investment in elementally inoperative activities .  
-* **Complexity Overload:** Growth introducing coordination challenges faster than efficiencies can keep up.21
-
-## **Business Model for Operators: A Doctrine**
-
-To build a sustainable enterprise, operators must adopt a managerial accounting mindset focusing on internal decision-making and forecasting.46
-
-### **Operational Framework for Economic Capture**
-
-1. **Where does money enter?** Identify if you are selling into software, labor, or transactional budgets.16  
-2. **Where does money leave?** Distinguish between costs that scale with volume and those that provide leverage.18  
-3. **What determines margin?** Ensure pricing units match value units and monitor for contract leakage.8  
-4. **How does this scale?** Monitor if increasing revenue drives profit growth faster than costs.20  
-5. **Is capture durable?** Build structural barriers (Powers) to prevent competitive arbitrage.30
-
-### **Synthesis: Venture Economic Architecture Mapping**
-
-| Business Model Logic | Revenue Logic | Cost Structure | Scaling Behavior | Margin Profile |
-| :---- | :---- | :---- | :---- | :---- |
-| **Traditional SaaS** | Recurring Subscription.16 | High Fixed, Low Variable.18 | High Operating Leverage.17 | High Gross (70-85%).27 |
-| **Agentic AI** | Outcome/Labor Based.16 | High Variable (Compute).16 | High Volume Requirement.16 | Moderate Gross (40-60%).16 |
-| **Marketplace** | Transactional Take Rate.50 | Low Asset Intensity.51 | Network Economies.30 | Variable; Volume-dependent. |
-| **Value Shop** | Project-based; Services.5 | High Variable (Labor).49 | Linear (Diseconomies).22 | High net, low leverage. |
-| **Shared Resource** | Usage/Access.5 | High Fixed (Assets).52 | Economies of Scale.41 | Thin Gross; Volume-driven. |
-
-Durable enterprise value emerges only when the venture builds structural barriers that protect the margins formed by efficient unit economics. Operators must resist growth-at-all-costs narratives and focus on whether the venture is a real, self-sustaining economic system.
-
-#### **Works cited**
-
-1. Are You Creating or Capturing Value? A dynamic framework for ..., accessed April 12, 2026, [https://www.hks.harvard.edu/sites/default/files/centers/mrcbg/files/Verdin_final.pdf](https://www.hks.harvard.edu/sites/default/files/centers/mrcbg/files/Verdin_final.pdf)  
-2. Value Creation and Capture Overview | PDF - Scribd, accessed April 12, 2026, [https://www.scribd.com/document/932789292/4-VALUE-CREATION-AND-VALUE-CAPTURE-A-MULTILEVEL-PERSPECTIVE-AMR](https://www.scribd.com/document/932789292/4-VALUE-CREATION-AND-VALUE-CAPTURE-A-MULTILEVEL-PERSPECTIVE-AMR)  
-3. Value Creation != Value Capture - Matt Sencenbaugh, accessed April 12, 2026, [https://www.mattsencenbaugh.com/value-creation-value-capture/](https://www.mattsencenbaugh.com/value-creation-value-capture/)  
-4. Business Model as a Base for Building Firms' Competitiveness - MDPI, accessed April 12, 2026, [https://www.mdpi.com/2071-1050/12/21/9278](https://www.mdpi.com/2071-1050/12/21/9278)  
-5. Chapter 6: Value Creation, Business Models and Organization ..., accessed April 12, 2026, [https://www.scup.com/doi/10.18261/9788215031583-2018-07](https://www.scup.com/doi/10.18261/9788215031583-2018-07)  
-6. What is the difference between value creation and value capture? - Farrelly Mitchell, accessed April 12, 2026, [https://farrellymitchell.com/faq/what-is-the-difference-between-value-creation-and-value-capture/](https://farrellymitchell.com/faq/what-is-the-difference-between-value-creation-and-value-capture/)  
-7. Failure to advance: resource logic for early venture failure - ScienceOpen, accessed April 12, 2026, [https://www.scienceopen.com/hosted-document?doi=10.1080/08109021003668620](https://www.scienceopen.com/hosted-document?doi=10.1080/08109021003668620)  
-8. Revenue Leakage: How Poor Contract Management Quietly ... - Sirion, accessed April 12, 2026, [https://www.sirion.ai/library/contract-obligations/revenue-leakage/](https://www.sirion.ai/library/contract-obligations/revenue-leakage/)  
-9. Using a Revenue Management System to Reduce Revenue Leakage - BillingPlatform, accessed April 12, 2026, [https://billingplatform.com/blog/revenue-management-system](https://billingplatform.com/blog/revenue-management-system)  
-10. How to Prevent Value Leakage ( The Greatest threat to Business Value Realization)- ? - TaUB Solutions, accessed April 12, 2026, [https://taubsolutions.com/prevent-value-leakage-greatest-threat-business-value-realization/](https://taubsolutions.com/prevent-value-leakage-greatest-threat-business-value-realization/)  
-11. What is Revenue Leakage and How to Prevent it - Icertis, accessed April 12, 2026, [https://www.icertis.com/learn/revenue-leakage/](https://www.icertis.com/learn/revenue-leakage/)  
-12. “Unit of Value” and Finding the Right Pricing Model for SaaS ..., accessed April 12, 2026, [https://medium.com/hackernoon/unit-of-value-and-finding-the-right-pricing-model-for-a-saas-start-ups-6563467483e0](https://medium.com/hackernoon/unit-of-value-and-finding-the-right-pricing-model-for-a-saas-start-ups-6563467483e0)  
-13. What is a Pricing Structure? - DealHub.io, accessed April 12, 2026, [https://dealhub.io/glossary/pricing-structure/](https://dealhub.io/glossary/pricing-structure/)  
-14. Insights - Primary Venture Partners, accessed April 12, 2026, [https://www.primary.vc/insights](https://www.primary.vc/insights)  
-15. What is Volume Pricing? Models, Benefits, & Best Practices - BillingPlatform, accessed April 12, 2026, [https://billingplatform.com/blog/what-is-volume-pricing](https://billingplatform.com/blog/what-is-volume-pricing)  
-16. The Real Economics of SaaS versus AI Companies, accessed April 12, 2026, [https://www.thesaascfo.com/the-real-economics-of-saas-versus-ai-companies/](https://www.thesaascfo.com/the-real-economics-of-saas-versus-ai-companies/)  
-17. Operating Leverage: Understanding How Cost Structure Drives Profits - Social Cat, accessed April 12, 2026, [https://thesocialcat.com/guides/operating-leverage](https://thesocialcat.com/guides/operating-leverage)  
-18. How Operating Leverage Impacts Startup Profitability & Growth - Kruze Consulting, accessed April 12, 2026, [https://kruzeconsulting.com/blog/operating-leverage/](https://kruzeconsulting.com/blog/operating-leverage/)  
-19. Operating and Financial leverage - University of West Georgia, accessed April 12, 2026, [https://www.westga.edu/~bquest/1998/leverage.html](https://www.westga.edu/~bquest/1998/leverage.html)  
-20. Scaling: The Fine Line Between Operating Leverage and Chaos - Humatica, accessed April 12, 2026, [https://www.humatica.com/insights/scaling-the-fine-line-between-operating-leverage-and-chaos/](https://www.humatica.com/insights/scaling-the-fine-line-between-operating-leverage-and-chaos/)  
-21. The Cost of Complexity in Growing Companies | by Scott Sylvan Bell | Feb, 2026 | Medium, accessed April 12, 2026, [https://medium.com/@scottsylvanbell/the-cost-of-complexity-in-growing-companies-f7ce9b7cb19d](https://medium.com/@scottsylvanbell/the-cost-of-complexity-in-growing-companies-f7ce9b7cb19d)  
-22. What Are Diseconomies of Scale, and Why Do Large Firms Sometimes Struggle With Rising Costs? - Revision Dojo, accessed April 12, 2026, [https://www.revisiondojo.com/blog/what-are-diseconomies-of-scale-and-why-do-large-firms-sometimes-struggle-with-rising-costs](https://www.revisiondojo.com/blog/what-are-diseconomies-of-scale-and-why-do-large-firms-sometimes-struggle-with-rising-costs)  
-23. Unit Economics Explained: What They Are & Why They Matter - fusepoint, accessed April 12, 2026, [https://fusepointinsights.com/blog/unit-economics-explained/](https://fusepointinsights.com/blog/unit-economics-explained/)  
-24. Understanding Unit Economics: The Building Blocks of Business Profitability - Monetizely, accessed April 12, 2026, [https://www.getmonetizely.com/articles/understanding-unit-economics-the-building-blocks-of-business-profitability](https://www.getmonetizely.com/articles/understanding-unit-economics-the-building-blocks-of-business-profitability)  
-25. Unit Economics SaaS: A Founder's Guide to Profit, accessed April 12, 2026, [https://www.hubifi.com/blog/unit-economics-saas-guide](https://www.hubifi.com/blog/unit-economics-saas-guide)  
-26. Unit Economics for SaaS: The Numbers That Drive Valuation - ScaleWithCFO, accessed April 12, 2026, [https://www.scalewithcfo.com/post/unit-economics-saas-guide](https://www.scalewithcfo.com/post/unit-economics-saas-guide)  
-27. The Silent Killer of SaaS Growth: Neglecting Unit Economics - Monetizely, accessed April 12, 2026, [https://www.getmonetizely.com/articles/the-silent-killer-of-saas-growth-neglecting-unit-economics](https://www.getmonetizely.com/articles/the-silent-killer-of-saas-growth-neglecting-unit-economics)  
-28. Complete Unit Economics Guide for Startups: 2026 Edition, accessed April 12, 2026, [https://www.milapchavda.com/unit-economics-guide/](https://www.milapchavda.com/unit-economics-guide/)  
-29. From Unit Economics To Negative Churn: Hitchhiking To SaaS Growth - Chargebee, accessed April 12, 2026, [https://www.chargebee.com/blog/saas-unit-economics-negative-churn/](https://www.chargebee.com/blog/saas-unit-economics-negative-churn/)  
-30. 7 Powers: The Foundations of Business Strategy by Hamilton Helmer - Abi Tyas Tunggal, accessed April 12, 2026, [https://tyastunggal.com/p/7-powers-the-foundations-of-business](https://tyastunggal.com/p/7-powers-the-foundations-of-business)  
-31. Book Summary: 7 Powers — The Foundations of Business Strategy | by Tom | Medium, accessed April 12, 2026, [https://medium.com/@tomlente/book-summary-7-powers-the-foundations-of-business-strategy-4ede89dfdec7](https://medium.com/@tomlente/book-summary-7-powers-the-foundations-of-business-strategy-4ede89dfdec7)  
-32. Notes on 7 Powers - Attempts at long form, accessed April 12, 2026, [https://jacobwallenberg.com/posts/notes-on-7-powers](https://jacobwallenberg.com/posts/notes-on-7-powers)  
-33. 7 Powers - Hamilton Helmer - Book Summary — charliecowan.ai, accessed April 12, 2026, [https://charliecowan.ai/blog/7-powers-hamilton-helmer-book-summary](https://charliecowan.ai/blog/7-powers-hamilton-helmer-book-summary)  
-34. Financial Contracting Theory Meets the Real World: An Empirical ..., accessed April 12, 2026, [https://www.hhs.se/contentassets/662e98040ed14d6c93b1119e5a9796a4/kaplanstrombergres2003-published-version.pdf](https://www.hhs.se/contentassets/662e98040ed14d6c93b1119e5a9796a4/kaplanstrombergres2003-published-version.pdf)  
-35. 7 Powers: The Foundations of Business Strategy by Hamilton Helmer - The Rabbit Hole, accessed April 12, 2026, [https://blas.com/7-powers/](https://blas.com/7-powers/)  
-36. 7 Powers: Hamilton Helmer's Strategy Framework - Aydoo, accessed April 12, 2026, [https://aydoo.services/en/articles/7-powers-hamilton-helmer/](https://aydoo.services/en/articles/7-powers-hamilton-helmer/)  
-37. Mastering the 7 POWERS: Essential Strategies for Business Success - Future Ventures Corp, accessed April 12, 2026, [https://www.futureventures.ca/insights/mastering-the-7-powers-essential-strategies-for-business-success](https://www.futureventures.ca/insights/mastering-the-7-powers-essential-strategies-for-business-success)  
-38. The Five Forces - Institute For Strategy And Competitiveness - Harvard Business School, accessed April 12, 2026, [https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx](https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx)  
-39. Porter's Five Forces: A Framework for Competitive Strategy Analysis - Harding Loevner, accessed April 12, 2026, [https://www.hardingloevner.com/porters-five-forces-a-framework-for-competitive-strategy-analysis/](https://www.hardingloevner.com/porters-five-forces-a-framework-for-competitive-strategy-analysis/)  
-40. Negative Working Capital: A Complete Analysis For Businesses - Allianz Trade, accessed April 12, 2026, [https://www.allianz-trade.com/en_US/insights/negative-working-capital.html](https://www.allianz-trade.com/en_US/insights/negative-working-capital.html)  
-41. Negative Working Capital: Strength or Warning Sign? | CFI - Corporate Finance Institute, accessed April 12, 2026, [https://corporatefinanceinstitute.com/resources/financial-modeling/negative-working-capital-analysis/](https://corporatefinanceinstitute.com/resources/financial-modeling/negative-working-capital-analysis/)  
-42. Negative Working Capital Made Easy – The Ultimate Guide - Finance|able, accessed April 12, 2026, [https://finance-able.com/negative-working-capital/](https://finance-able.com/negative-working-capital/)  
-43. Breaking Down the Financial Challenges of Startups: A Comprehensive Study of Failures, accessed April 12, 2026, [https://www.preprints.org/manuscript/202505.1576/v1](https://www.preprints.org/manuscript/202505.1576/v1)  
-44. Heavy Is the Head That Wears the Crown - by Dan Gray, accessed April 12, 2026, [https://blog.joinodin.com/p/heavy-is-the-head-that-wears-the](https://blog.joinodin.com/p/heavy-is-the-head-that-wears-the)  
-45. Diseconomies of scale - Wikipedia, accessed April 12, 2026, [https://en.wikipedia.org/wiki/Diseconomies_of_scale](https://en.wikipedia.org/wiki/Diseconomies_of_scale)  
-46. Managerial Accounting vs Financial Accounting: Overview & Differences, accessed April 12, 2026, [https://www.pacificabs.com/knowledge-center/blog/managerial-accounting-vs-financial-accounting-explained/](https://www.pacificabs.com/knowledge-center/blog/managerial-accounting-vs-financial-accounting-explained/)  
-47. LO 1.2 Distinguish between Financial and Managerial Accounting, accessed April 12, 2026, [https://spscc.pressbooks.pub/spsccmgracctg/chapter/distinguish-between-financial-and-managerial-accounting/](https://spscc.pressbooks.pub/spsccmgracctg/chapter/distinguish-between-financial-and-managerial-accounting/)  
-48. Managerial accounting vs. financial accounting: What works? - Zeni AI, accessed April 12, 2026, [https://www.zeni.ai/blog/managerial-accounting-vs-financial-accounting](https://www.zeni.ai/blog/managerial-accounting-vs-financial-accounting)  
-49. Operating Leverage: Meaning, Formulas, and Example Calculations, accessed April 12, 2026, [https://breakingintowallstreet.com/kb/financial-statement-analysis/operating-leverage/](https://breakingintowallstreet.com/kb/financial-statement-analysis/operating-leverage/)  
-50. A Guide to Marketplaces - Version One Ventures, accessed April 12, 2026, [https://versionone.vc/wp-content/uploads/2015/11/Marketplace-Handbook-11-08-2015.pdf](https://versionone.vc/wp-content/uploads/2015/11/Marketplace-Handbook-11-08-2015.pdf)  
-51. Bill Gurley Investments: What the Uber Backer Teaches About Market Analysis Done Right, accessed April 12, 2026, [https://www.hustlefund.vc/post/angel-squad-bill-gurley-investments-what-the-uber-backer-teaches-about-market-analysis-done-right](https://www.hustlefund.vc/post/angel-squad-bill-gurley-investments-what-the-uber-backer-teaches-about-market-analysis-done-right)  
-52. How to Leverage Economies of Scale to Grow Your Platform Business - HBS Online, accessed April 12, 2026, [https://online.hbs.edu/blog/post/economies-of-scale](https://online.hbs.edu/blog/post/economies-of-scale)
+Report G establishes the **economic engine** of the Venture Formulation Canon. Many ventures achieve real customer utility (Report D) and sharp positioning (Report F) yet fail catastrophically because their business model cannot convert created value into durable, cash-generating margin. Synthesizing value-based strategy (Brandenburger & Stuart), business-model configurations (Stabell & Fjeldstad; Osterwalder & Pigneur), managerial unit economics, operating leverage, Cash Conversion Cycle dynamics, revenue-leakage controls, and moat-backed margin protection (inheriting `C-PWR`), Report G formalizes exact financial equations—including crucial unit-economics guardrails against LTV division-by-zero errors and unallocated COGS illusions—so operators and AI assistants audit economic viability without spreadsheet theater.
 
 ---
+
+## 2. Inherited Foundations from Reports A–F
+
+- **From Report A (`A-ONT`):** Inherits the exact economic identity `Total Value Created = WTP − SOC = (WTP − P) + (P − C) + (C − SOC)` and `Firm Capture Ratio = (P − C) / (WTP − SOC)`. Value creation is positive-sum; value capture determines enterprise survival.
+- **From Report C (`C-MKT` / `C-PWR`):** Inherits market pricing-power bounds, `DOL = Contribution Margin / EBIT`, cross-elasticity ceilings, and Helmer's 7 Powers as the structural guardrails protecting long-run margins.
+- **From Report E (`E-STG`):** Unit economics must turn structurally positive on core cohorts *before* scaling fixed acquisition and delivery spend (States 3–4).
+- **From Report F (`F-OFR` / `F-POS`):** Offer packaging, bundling, and category framing determine the price anchor and comparison budget pool (software budget vs. labor budget vs. capital budget).
+
+---
+
+## 3. Governing Question and Foundational Thesis
+
+**Thesis:** A business model is not a revenue label ("SaaS", "marketplace", "AI"); it is the **structural architecture linking value configuration, pricing metric, cost behavior, unit economics, working-capital timing, and competitive margin protection**. Revenue is merely throughput—economic viability exists only when each incremental customer unit recovers acquisition cost within capital bounds, throws off durable contribution margin, prevents contract leakage, and resists competitive arbitrage.
+
+**Governing Question:** *How does value enter as cash, which cost drivers scale variably versus fixedly, do unit economics (`LTV`, `CAC`, `Payback`, `Contribution Margin`) close rigorously under honest churn and discount assumptions, does working capital fund or drain growth, and what structural barriers protect margins against erosion?*
+
+---
+
+## 4. Value Configuration Logic and Revenue Architecture
+
+Stabell and Fjeldstad (1998) demonstrate that enterprises do not all create and capture value via linear factory chains. Four distinct **value configurations** impose radically different cost curves, margin ceilings, and scaling laws:
+
+| Value Configuration | Core Mechanism | Typical Revenue Logic | Cost & Margin Behavior | Primary Capture Moat |
+|---|---|---|---|---|
+| **1. Value Chain** | Transforms physical or digital inputs sequentially into standardized output (manufacturing, retail, traditional packaged software). | Unit sales, subscriptions, tiered licenses. | High upfront R&D/CapEx; declining unit cost with volume (Scale Economies). | Scale Economies, Process Power, IP, Branding. |
+| **2. Value Shop** | Mobilizes specialized expertise to resolve unique, asymmetric customer problems (consulting, custom engineering, legal, specialized healthcare). | Time & materials, retainers, outcome/contingency fees. | High variable labor cost; linear scaling; prone to diseconomies of coordination. | Reputation/Brand, Talent Density, Proprietary Methods. |
+| **3. Value Network** | Mediates direct or cross-side exchanges among linked participants (marketplaces, payments rails, exchanges, social/comms networks). | Transaction take rate, listing fees, interchange, spread. | Low asset intensity per transaction; heavy upfront liquidity/trust investment. | Network Economies, Switching Costs, Liquidity Depth. |
+| **4. Shared-Resource / Platform Access** | Pools capital-intensive infrastructure or compute and rents elastic access (cloud IaaS, logistics networks, equipment pools, API platforms). | Usage/metered billing, hybrid base + overage. | Heavy fixed utilization requirement; thin margins at low utilization, strong operating leverage at density. | Scale Economies, Utilization Density, Ecosystem Lock-in. |
+
+### The Shift from Seat Budgets to Outcome & Labor Budgets (AI-Era Economics)
+Traditional B2B SaaS sold productivity tools into software budgets with near-zero marginal serving costs, commonly sustaining **70%–85% GAAP gross margins**. AI-native and agentic ventures that execute workflows directly often target far larger **labor or services budgets**, but carry meaningful recurring **variable inference, compute, orchestration, data-licensing, and human-in-the-loop verification costs**—frequently producing **40%–65% gross margins** until model routing, caching, and workflow automation compress marginal serving cost. Mistaking a 50%-margin AI-service business for an 80%-margin SaaS business distorts valuation, pricing, and sustainable CAC budgets immediately.
+
+---
+
+## 5. Unit of Value vs. Unit of Pricing (Pricing Architecture)
+
+The highest-leverage architectural choice in monetization is aligning the **pricing metric (unit of price)** tightly with the **value metric (unit of value)**—the observable unit by which customer utility actually scales.
+
+- **The Per-Seat Fallacy:** Defaulting to per-user pricing when value scales with transaction volume, processed records, risk covered, or automated tasks breaks alignment in two fatal directions: (1) high-value customers capture massive surplus without expanding revenue, and (2) **automation cannibalization** occurs—the better an automated or AI tool eliminates manual labor, the *fewer* human seats the customer needs!
+- **Selecting a Sound Value Metric:** A strong pricing metric (a) scales proportionally with realized customer value, (b) is easily understood and budgeted by the buyer, (c) is auditable without disputes, and (d) grows organically as the customer succeeds (powering Net Revenue Retention).
+
+| Pricing Structure | Economic Mechanics | Best Structural Fit | Primary Failure Mode |
+|---|---|---|---|
+| **Flat / Unlimited** | Fixed fee regardless of consumption. | Homogeneous small-variance cohorts prioritizing budget simplicity. | Heavy users destroy margin; zero natural expansion upside. |
+| **Seat / User-Based** | Scales with active human accounts. | Collaborative human workflows where value rises with team participation. | Seat sharing; automation directly shrinks your revenue base. |
+| **Tiered Good-Better-Best** | Segments buyers by feature depth, governance, or volume bands. | Multi-segment markets with clear WTP dispersion across sizes. | Bloated top tiers or crippling core value in entry tier. |
+| **Usage / Metered** | Charges directly per API call, transaction, GB, or task completed. | Variable consumption, infrastructure, AI inference, high-variance demand. | Buyer budget unpredictability ("meter anxiety") slows procurement. |
+| **Hybrid (Base Platform + Usage)** | Predictable base fee covering fixed value/access + usage band scaling. | **Dominant resilient model** for modern B2B & AI platforms. | Overly complex rate cards that confuse buyers and billing ops. |
+| **Outcome / Gain-Share** | Fee tied directly to verified savings, revenue lift, or resolved cases. | High-trust, cleanly attributable financial outcomes (e.g., chargeback recovery). | Attribution disputes, audit overhead, delayed cash collection. |
+
+---
+
+## 6. Cost Structure, Margin Formation, and Unit Economics Math
+
+### GAAP Gross Margin vs. True Contribution Margin
+Never evaluate unit viability on revenue alone—and never confuse optimistic accounting classifications with real variable economics:
+
+```text
+Gross Margin %        = (Revenue − COGS) / Revenue
+  COGS includes: hosting/cloud, AI model inference, payment processing, third-party data/API fees,
+                 direct delivery/implementation labor, and customer support tied directly to serving.
+
+Contribution Margin   = Revenue − All Variable Costs (COGS + variable sales commissions/shipping/fulfillment)
+Contribution Margin % = Contribution Margin / Revenue
+```
+
+### Rigorous Unit Economics: LTV, CAC, and Payback Guardrails
+Unit economics tests whether acquiring and serving one marginal customer generates net present value:
+
+```text
+1. Fully Loaded CAC:
+   CAC = (Total Sales & Marketing Spend: salaries, commissions, benefits, ads, tools, agency fees,
+          allocated S&M overhead) / New Customers Acquired in Matched Cohort Window
+
+2. Standard Gross-Margin LTV (Finite-Churn Case — MUST match time units, e.g., Monthly / Monthly):
+   Simple LTV      = (ARPA × Gross Margin %) / Gross Revenue Churn Rate
+   Discounted LTV  = (ARPA × Gross Margin %) / (Gross Revenue Churn Rate + Period Discount Rate r)
+
+   CRITICAL GUARDRAIL — Why Never Divide by Net Churn:
+   If Net Revenue Retention (NRR) ≥ 100%, Net Churn ≤ 0%, causing `1 / Net Churn` to explode
+   to infinity or flip negative! For high-NRR businesses, ALWAYS compute LTV using either:
+     (a) Gross Revenue Churn + WACC/discount rate `r` (conservative floor), OR
+     (b) Explicit multi-year cohort DCF (typically capped at 5–7 years) modeling actual expansion
+         and gross logo decay.
+
+3. CAC Payback Period (Months):
+   CAC Payback = Fully Loaded CAC / (Monthly ARPA × Gross Margin %)
+   (For businesses with meaningful variable fulfillment outside COGS, use Monthly Contribution Margin.)
+```
+
+| Unit Metric | Healthy Indicative Range (Context-Dependent) | What Breakage Signals |
+|---|---|---|
+| **LTV : CAC Ratio** | `≥ 3 : 1` (using Gross Margin & realistic churn/discounting). | `< 2 : 1` signals structural capture failure; `> 8 : 1` may signal under-investment in growth. |
+| **CAC Payback Period** | `< 12 months` (SMB/Mid-Market); `< 18–24 months` (high-retention Enterprise). | Long payback traps cash in working capital and explodes funding needs as growth accelerates. |
+| **Gross Margin %** | `70%–85%` (pure SaaS); `40%–65%` (AI-native / managed); `20%–50%` (commerce/hardware). | Declining GM% with scale exposes hidden manual labor or unpriced variable compute. |
+| **Gross Revenue Retention (GRR)** | `≥ 85%–90%` (B2B Enterprise); `≥ 75%–85%` (SMB). | Low GRR cannot be hidden forever by expansion; indicates shaky core fit. |
+
+### Operating Leverage (`DOL`) and Diseconomies of Complexity
+Inheriting Report C's exact identity (`DOL = Contribution Margin / EBIT`), high fixed-cost leverage amplifies EBIT rapidly past break-even—**until complexity costs strike**. When rapid growth outpaces systems and coordination, **diseconomies of scale** (bureaucratic layers, rework, exceptions, coordination drag) convert supposedly fixed overhead into runaway step-fixed expenses.
+
+---
+
+## 7. Working Capital Dynamics and Revenue Leakage
+
+### The Cash Conversion Cycle (CCC)
+Profitable P&Ls still go bankrupt if cash leaves faster than it arrives. The **Cash Conversion Cycle** measures how many days cash sits trapped in operations:
+
+```text
+CCC = DIO (Days Inventory Outstanding) + DSO (Days Sales Outstanding) − DPO (Days Payable Outstanding)
+```
+
+- **Positive CCC (`CCC > 0`):** Growth *consumes* working capital—you pay suppliers and payroll before customers pay invoices (common in hardware, wholesale, net-60 B2B services). Fast growth without working-capital financing can trigger cash insolvency right in the middle of a sales boom!
+- **Negative CCC (`CCC < 0`) & Negative Working Capital:** Customers pay upfront before suppliers or ongoing delivery costs are paid—creating a structural **self-funding growth engine** that minimizes equity dilution. In commerce and hardware, canonical negative-CCC models include **Amazon, Costco, and classic build-to-order Dell** (`DPO > DIO + DSO`). In **annual-prepaid B2B SaaS**, upfront 12-month billing creates **Deferred Revenue** liabilities that generate structural **Negative Net Working Capital** ahead of delivery (by contrast, content-heavy subscription platforms like Netflix face large multi-year upfront content cash outlays despite monthly subscriber prepayments).
+
+### Revenue Leakage Audit
+Even sound pricing architectures lose an estimated **1%–5% of entitled revenue (often 5%–20%+ of EBITDA/EBITA)** in scaling firms through unmonitored operational leakage:
+
+| Leakage Mechanism | Root Operational Cause | Structural Control |
+|---|---|---|
+| **Unenforced Price Escalations / Renewals** | Legacy contracts roll over automatically at outdated rates without CLM alerts. | Automated contract-lifecycle renewal and CPI/uplift triggers. |
+| **Scope Creep & Unbilled Overages** | Delivery teams perform out-of-scope work or ignore usage caps without billing sync. | Automated metering tied directly to invoicing; formal change-order gates. |
+| **Zombie Discounts** | Introductory promotional discounts never expire in billing systems. | Time-bound coupon expiry enforced programmatically in billing engine. |
+| **Involuntary Churn** | Expired cards, soft bank declines, broken dunning workflows. | Automated smart retries, account-updater rails, proactive pre-expiry alerts. |
+| **Billing & ERP Disconnection** | Manual spreadsheet handoffs between CRM, usage logs, and invoicing. | Single source of truth linking CPQ/CRM → Metering → Billing → GL. |
+
+---
+
+## 8. Durable Margin Protection: Connecting `G-BMA` to `C-PWR`
+
+Unit economics measures **current** capture efficiency; **durability** measures whether margins survive three years of competitive entry. Inheriting Helmer's 7 Powers (`C-PWR`) and Fundamental Equation of Strategy:
+
+```text
+Helmer's Fundamental Equation of Strategy:
+  Enterprise Value = M_0 × g × s × m
+  Where M_0 = current market size, g = market growth factor, s = long-run market share,
+        m = differential operating margin (driven structurally by Power).
+  Conceptually: Value = Market Scale × Power.
+```
+
+Audit how the business model actively **compiles** margin into Power rather than merely hoping margins hold:
+- Does growing volume lower unit COGS materially (**Scale Economies**)?
+- Does each new customer lift retention or WTP for existing customers (**Network Economies**)?
+- Does billing/workflow integration deepen migration barriers (**Switching Costs**)?
+- Does our pricing/cost structure force incumbents to destroy core profits to match us (**Counter-Positioning**)?
+
+---
+
+## 9. RAG-Ready Operational Artifacts
+
+### Business Model & Unit Economics Ledger (`G-BMA` / `G-UEM`)
+
+| Field | Format / Values | Example |
+|---|---|---|
+| `value_configuration` | `Value_Chain` \| `Value_Shop` \| `Value_Network` \| `Shared_Access` \| `Hybrid` | `Value_Chain (SaaS) + AI Inference Variable Layer` |
+| `budget_pool_targeted` | `Software/IT` \| `Labor/Services` \| `COGS/Procurement` \| `Discretionary` | `COGS/Procurement (recovered freight overcharges)` |
+| `unit_of_value_vs_price` | Alignment audit (`Aligned` \| `Partially_Aligned` \| `Inverted`) | `Aligned: Base platform fee + tiered annual freight-spend band` |
+| `gross_and_contribution_margin` | Exact GAAP GM% + Variable Contribution Margin% (dated) | `GM: 74% (after 11% AI/cloud + 15% onboarding/support COGS)` |
+| `ltv_cac_payback` | Fully loaded CAC, Gross-Churn-discounted LTV, LTV:CAC, Payback mos | `CAC $9,600; Monthly ARPA $1,500; GM 74% → Payback 8.6 mos; 12% ann. gross churn + 15% disc → LTV $49.3k (5.1:1)` |
+| `dol_and_ccc` | Operating leverage profile + Working Capital / CCC posture | `High DOL; Structural Negative Net Working Capital via annual upfront invoicing (deferred revenue)` |
+| `leakage_and_moat_status` | Active leakage gaps + linked `C-PWR` margin defense | `"Leakage: 8% unbilled tier overages (fix via billing sync); Moat: Switching Costs"` |
+
+---
+
+## 10. Economic Failure Modes and Repair Moves
+
+| Failure Mode | Mechanism | Observable Symptom | Targeted Repair Move |
+|---|---|---|---|
+| **High Revenue / Negative Margin** | Scaling customer acquisition where `P < Variable Cost` or LTV < CAC. | Exploding top-line ARR paired with accelerating cash burn per customer. | Freeze paid growth; re-price, strip variable serving costs, or pivot segment. |
+| **LTV Infinity / Net-Churn Illusion** | Dividing ARPA × GM by Net Churn (≤0%) or unverified 2-month early churn. | Spreadsheet claims "infinite LTV" or "18:1 LTV:CAC" on 6 months of data. | Enforce **Gross Revenue Churn + discount rate `r`** (or capped 5-yr DCF) and matched cohort windows. |
+| **Pricing–Value Inversion** | Charging per human seat for a product whose core value eliminates human seats. | Customer success reduces seat count and triggers contraction churn. | Migrate pricing metric to **Hybrid Base + Value/Usage Unit** (tasks, volume, savings). |
+| **Working-Capital Squeeze (Growth Bankruptcy)** | Rapid revenue growth with `CCC >> 0` drains cash faster than profit arrives. | Profitable P&L running out of cash to meet payroll or inventory POs. | Shift to upfront deposits/annual prepay, negotiate supplier DPO, or secure dedicated working-capital credit. |
+| **The Icarus Paradox (Miller, 1990)** | Over-extending the exact capability or margin engine that drove early success into rigid obsession. | Incumbent or scale-up doubles down on legacy pricing/margin model while counter-positioned rivals steal the market. | Run periodic Value-Curve & Counter-Positioning reviews (`C-PWR`, `F-POS`) before margins peak. |
+| **Unpriced Compute / Services Creep** | Treating recurring AI inference, data APIs, or human onboarding labor as "R&D" instead of COGS. | Artificially inflated 80% deck GM% hiding real 45% contribution margin. | Reclassify all delivery-linked variable compute and labor honestly into COGS/Contribution Margin. |
+
+---
+
+## 11. Assistant Imitation Patterns
+
+### Scenario 1: AI Startup Reporting "82% SaaS Gross Margin" and "Infinite LTV"
+- **Naive AI Response:** *"An 82% gross margin and 115% Net Revenue Retention giving infinite LTV puts you in top-decile SaaS territory—aggressively increase CAC spend up to $40k per customer."*
+- **VFC-Governed Response (Activating `G-BMA` / `G-UEM`):** *"Audit two dangerous accounting illusions before raising CAC spend: (1) **COGS Classification Check:** Are LLM inference bills, vector hosting, and the customer-onboarding engineers currently parked in R&D instead of COGS? Reclassifying them often drops true AI gross margin into the 45%–60% range, slashing affordable CAC immediately. (2) **LTV Guardrail:** Never divide by negative Net Churn (`NRR = 115%`) to claim infinite LTV. Recalculate LTV using **Gross Revenue Churn + a 12%–20% discount rate** (or a capped 5-year cohort DCF) and verify **CAC Payback** stays within your cash runway."*
+
+### Scenario 2: Fast-Growing Physical / Managed Venture Running Out of Cash Despite 30% Gross Margin
+- **Naive AI Response:** *"Since your business is profitable on paper, cut marketing spend slightly and wait for profits to accumulate."*
+- **VFC-Governed Response (Activating `G-UEM`):** *"This is a **Cash Conversion Cycle (`CCC = DIO + DSO − DPO`)** trap, not merely a profitability issue. Paying suppliers in 15 days while carrying 45 days of inventory and collecting Net-60 customer invoices leaves cash trapped for 90 days on every dollar of growth—so growing faster actually accelerates cash exhaustion. Attack the CCC directly: require upfront customer deposits or milestone billing (cut DSO), negotiate Net-45/60 supplier terms (extend DPO), tighten inventory turns (cut DIO), and separate working-capital credit from equity burn."*
+
+---
+
+## 12. Boundary Discipline
+
+Report G governs **value configuration, monetization logic, pricing metrics, cost structure, unit economics, working capital, and margin durability**. It hands off cleanly to:
+- **Customer acquisition channels, sales motions, Magic Number, and retention execution** → Report H (*Go-to-Market Architecture*).
+- **Delivery capacity, queueing bottlenecks, and production operations** → Report I (*Operating Model*).
+- **Equity/debt financing instruments, dilution, Burn Multiple, and resource assembly** → Report J (*Capital Strategy*).
+- **Financial distress diagnostics and turnaround triage** → Report M (*Venture Diagnostics*).
+
+---
+
+## 13. Source Conflict and Trade-off Map
+
+- **Subscription Predictability vs. Usage-Based Value Alignment:** Fixed subscriptions please enterprise CFOs and maximize upfront negative working capital (annual prepay), while pure usage pricing maximizes value alignment and NRR expansion at the cost of revenue volatility and buyer "meter anxiety." **VFC Integration:** Use **Hybrid Base + Committed Usage Bands** whenever consumption varies materially across accounts—capturing upfront predictability *and* automatic expansion.
+- **High Early Margin Capture vs. Penetration / Network Liquidity:** Extracting maximum price early maximizes immediate unit margin (`P − C`), but can starve network liquidity or slow adoption in winner-take-most categories. **VFC Integration:** Subsidize early pricing *only* with an explicit, dated path to positive unit economics (`G-UEM`) and verified `C-PWR` lock-in; never confuse subsidized volume with organic unit viability.
+
+---
+
+## 14. Doctrine Capsule
+
+1. Separate **value creation (`WTP − SOC`)** from **value capture (`P − C`)**—revenue without positive contribution margin is merely subsidized throughput.
+2. Classify the venture's true **value configuration** (Chain, Shop, Network, Shared Access) so margin ceilings and scaling curves match structural reality.
+3. Align the **unit of price** directly to the **unit of value**; avoid per-seat traps where automation cannibalizes revenue.
+4. Compute unit economics honestly: **Fully Loaded CAC**, true **COGS/Contribution Margin** (including AI inference and serving labor), and **Gross-Churn + Discount-Rate LTV** (never divide by negative Net Churn!).
+5. Manage the **Cash Conversion Cycle (`DIO + DSO − DPO`)** deliberately—negative working capital funds growth without dilution; positive CCC can bankrupt profitable fast growers.
+6. Audit **revenue leakage** (unbilled overages, zombie discounts, involuntary churn, missed escalations) before chasing expensive new logos.
+7. Tie margin protection explicitly to **Helmer's 7 Powers (`C-PWR`)** and guard against **The Icarus Paradox** of over-extending yesterday's winning model.
+
+---
+
+## 15. What Report G Gives the Canon
+
+Report G gives the canon its **economic-capture and unit-economics engine (`G-BMA` + `G-UEM`)**, converting offer value into honest financial physics. Report H next designs **Go-to-Market Architecture and Commercial Motion**—how attention, channels, sales motions, onboarding velocity, and expansion loops convert that economic model into repeatable commercial throughput.
+
+---
+
+## Primary Anchor Bibliography
+
+- Osterwalder, A., & Pigneur, Y. (2010). *Business Model Generation*. Wiley.
+- Stabell, C. B., & Fjeldstad, Ø. D. (1998). "Configuring Value for Competitive Advantage: On Chains, Shops, and Networks." *Strategic Management Journal*, 19(5), 413–437.
+- Brandenburger, A. M., & Stuart, H. W. (1996). "Value-Based Business Strategy." *Journal of Economics & Management Strategy*, 5(1), 5–24.
+- Helmer, H. (2016). *7 Powers: The Foundations of Business Strategy*. Deep Strategy.
+- Miller, D. (1990). *The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall*. HarperBusiness.
+- Nagle, T. T., Müller, G., & Gruyaert, E. (2023). *The Strategy and Tactics of Pricing* (7th ed.). Routledge.
+- Damodaran, A. (2012). *Investment Valuation* (3rd ed.). Wiley.
+- Mauboussin, M. J. (2012). "The True Measures of Success." *Harvard Business Review*, 90(10), 46–56.
+- Mauboussin, M. J., & Callahan, D. (2016 [orig. 2002]). *Measuring the Moat: Assessing the Magnitude and Sustainability of Value Creation*. Credit Suisse Global Financial Strategies.
+- FASB Accounting Standards Codification (ASC 606 — *Revenue from Contracts with Customers*).
