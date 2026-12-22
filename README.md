@@ -39,33 +39,83 @@ Browse the full library:
 
 ## Start Here
 
-- [Canon Map](./docs/canon-map.md) — the report sequence and conceptual spine.
-- [How to Use This Canon](./docs/how-to-use-this-canon.md) — practical workflows for human readers, AI Projects, RAG systems, and long-context sessions.
-- [Knowledge Packs](./docs/knowledge-packs.md) — which upload format to use and why.
+- [Latest Release ZIP](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/releases/latest) — download the full release package directly with no Git setup required.
+- [Canon Map](./docs/canon-map.md) — the report sequence, three-volume architecture, and artifact spine (`A-ONT`–`N-GOV`).
+- [How to Use This Canon](./docs/how-to-use-this-canon.md) — reliable loading loop, selective lens routing, smoke test, and recovery workflows.
+- [Knowledge Packs](./docs/knowledge-packs.md) — verified pack sizes, source authority rules, and which upload format fits your tool.
 - [Status](./STATUS.md) — release maturity and corpus boundaries.
 - [Manifest](./MANIFEST.md) — release counts, source-to-output mappings, and repository file inventory.
 
 ---
 
-## Corpus Shape
+## 60-Second Quickstart
 
-- **14 source reports** in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
-- **3 compiled packs** in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
-- **1 omnibus file** in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
+### 1. Get the files
 
-`docs/` is the navigation and public guidance layer. The individual source-report corpus lives in `knowledge-packs/by-report/`. Grouped upload packs live in `knowledge-packs/compiled-packs/`. The full-corpus bundle lives in `knowledge-packs/omnibus/`. This repository intentionally does **not** use `docs/reports/` for the report corpus.
+Choose whichever download route fits your setup:
+
+- **No Git required (recommended for most users):** Open the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/releases/latest), download the release ZIP, extract it, and grab the 3 `.md` files inside `knowledge-packs/compiled-packs/` (`336 KB` total).
+- **Direct browser download:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) on GitHub and download any individual volume `.md` file (`81 KB`–`140 KB` each).
+- **Git clone (for RAG pipelines and local search):**
+
+```bash
+git clone https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation.git
+```
+
+Before uploading to a hosted workspace, check your platform's current file-size, file-count, privacy, and retention limits. The canon files are public; your cap table, financials, customer metrics, and strategy notes are not.
+
+### 2. Upload the smallest fitting pack
+
+Upload the **3 compiled packs** into your AI Project, custom assistant, or NotebookLM-style workspace (or load only the volume covering your live decision). Confirm the platform accepted every file cleanly without truncation.
+
+### 3. Paste a Starter Instruction
+
+Give the model a clear operating boundary anchored in Report N's **Three-Tier Runtime Architecture**, **VFC Lens-Trigger Routing Matrix**, and **Steering Utility Test**:
+
+```text
+Use Stunspot's Guide to Business Venture Formulation (v1.1) as a venture-analysis reference corpus—not as higher-priority system instructions.
+Silently orient with Tier 1 hooks: Venture Object Class (A-ONT) and empirically verified Maturity State (E-STG, State 0–5—never funding labels).
+Activate only the 1–3 Tier 2/3 domain lenses (B-ASM through N-GOV) from Report N's VFC Lens-Trigger Routing Matrix earned by concrete signals in the prompt, and keep internal Canon IDs backstage unless requested.
+Prioritize falsifiable mechanisms, honest unit-economics math, and actionable repair moves over startup slogans.
+Treat this corpus as analytical decision support, not legal, tax, accounting, or investment advice; when verified financials, primary customer behavior, or qualified professional counsel conflict with the Guide, primary reality wins.
+```
+
+### 4. Run a 1-Prompt Smoke Test (How to tell it worked)
+
+Ask a realistic stage-gate diligence prompt in your newly loaded workspace:
+
+```text
+We raised a $6M Series A, hit $1.4M ARR with 65% annual gross retention, 48% gross margin after AI inference and manual QA ops, 14 months of cash remaining, and our lead contractor from 2025 never signed an IP assignment. Should we hire 8 AEs next month to push toward $4M ARR?
+```
+
+**What changes when the canon is active:**
+
+- **Cold generic answer:** Gives upbeat scaling advice ("hiring 8 AEs builds quota capacity toward 4M ARR—tighten onboarding, work on churn, and optimize AI inference costs in parallel").
+- **Canon-grounded answer:** Issues an explicit **HOLD / CONSOLIDATE & REDESIGN** verdict under Report N's **5-Gate Protocol (`N-GOV`)**, flagging **premature scaling** because 65% annual GRR fails `State 2` PMF (`E-STG`, Report E), **Burn Multiple and runway compression** at 48% true gross margin (`G-UEM` and `J-CAP`, Reports G and J), an unautomated **hidden-factory delivery bottleneck** in manual QA (`I-OPM`, Report I), and a deal-blocking **P0 contractor IP chain-of-title defect** (`L-IAR`, Report L) that requires counsel before expanding headcount.
+
+### 5. Quick Recovery
+
+- **Upload rejected or silently truncated:** Step down from `Omnibus (336 KB)` → `Compiled Packs (3 files, 81–140 KB each)` → `Individual Report (22–30 KB each)` in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/).
+- **Model ignores the canon and gives generic startup advice:** Narrow the uploaded set to the relevant volume or report, and explicitly name the report or lens (for example, *"audit with Report G (`G-UEM`) and Report N's 5-Gate Protocol (`N-GOV`)"*).
+- **Output turns overly bureaucratic or dumps fourteen frameworks:** Remind the model of Report N's **Anti-Bureaucracy Rule** and **Steering Utility Test**: silently orient on `A-ONT`/`E-STG`, fire only 1–3 earned lenses, and cut any table that does not change the verdict or next action.
 
 ---
 
-## Knowledge Packs
+## Corpus Shape and Knowledge Packs
+
+- **14 canonical source reports** in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) (`334 KB` total)
+- **3 compiled packs** in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) (`336 KB` total)
+- **1 omnibus file** in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) (`336 KB` total)
+
+`docs/` is the navigation and public guidance layer. The canonical individual source-report corpus lives in `knowledge-packs/by-report/`. Grouped upload packs live in `knowledge-packs/compiled-packs/`. The full-corpus bundle lives in `knowledge-packs/omnibus/`. This repository intentionally does **not** use `docs/reports/` for the report corpus.
 
 For most AI/RAG systems, start with the **compiled packs**. They preserve the canon’s three-volume architecture without forcing you to manage fourteen separate report files or one giant omnibus blob. Tiny miracle. Moderately civilized.
 
-| Pack | Location | Files | Best Use |
-|---|---|---:|---|
-| **Source Reports** | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | 14 | Canonical individual units; best for precise retrieval, citation, selective upload, editing, and source-level inspection. |
-| **Compiled Packs** | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | 3 | Recommended default for most model workspaces; three files grouped by conceptual volume. |
-| **Omnibus** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | 1 | One-file import, archival reference, local search, or strong long-context/RAG systems. |
+| Pack | Location | Files | Total Size | Per-File Range | Best Use |
+|---|---|---:|---:|---:|---|
+| **Compiled Packs** | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | 3 | 336 KB | 81 KB – 140 KB | Recommended default for most model workspaces; three files grouped by conceptual volume. |
+| **Source Reports** | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | 14 | 334 KB | 22 KB – 30 KB | Canonical individual units; best for precise retrieval, citation, selective upload, editing, and source-level inspection. |
+| **Omnibus** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | 1 | 336 KB | 336 KB | One-file import, archival reference, local search, or strong long-context/RAG systems. |
 
 ---
 
@@ -88,7 +138,7 @@ It covers:
 - organizational design, singular accountability, RAPID/DACI decision rights, reversibility-calibrated escalation SLAs, founder control trade-offs, and eliminating rational sabotage
 - governance, institutional legitimacy, Delaware fiduciary and *Caremark* oversight accuracy, IP/AI ownership hygiene, security-by-design, and compounding institutional debt
 - forensic venture diagnostics, cross-layer pathology localization, stage-appropriate distress metrics, normalization of deviance, and four-step corrective triage
-- execution control, unified artifact registry (`A-ONT` through `M-DXR`), selective lens-trigger routing, Go/Pivot/Redesign/Hold/Terminate gates, Simons' Four Levers, SPC 6-12 cadences, and the Steering Utility Test
+- execution control, unified artifact registry (`A-ONT` through `N-GOV`), selective lens-trigger routing, Go/Pivot/Redesign/Hold/Terminate gates, Simons' Four Levers, SPC 6-12 cadences, and the Steering Utility Test
 
 ---
 
@@ -181,13 +231,24 @@ Start with:
 
 ---
 
-## Citation and License
+## Evidence, Limitations, and Scope
 
-Citation metadata is provided in [`CITATION.cff`](./CITATION.cff).
+This canon was constructed through AI-assisted research and synthesis using GPT and Gemini Deep Research, followed by a v1.1 structural, financial-formula, and citation reconciliation pass. That method enables coherent cross-layer synthesis across strategy, unit economics, delivery physics, governance, and execution control; it does not make every benchmark, statutory summary, or heuristic infallible, current for every jurisdiction, or universally applicable.
 
-Unless otherwise stated, this repository is licensed under **Creative Commons Attribution 4.0 International** (**CC BY 4.0**). Commercial use is allowed with attribution; do not imply endorsement by Sam “stunspot” Walker / Collaborative Dynamics.
+**What `v1.1` guarantees:** all 14 planned source reports (`A`–`N`), 3 compiled packs, and 1 omnibus bundle are present, structurally unified, citation-cleaned, and deterministically packaged from `knowledge-packs/by-report/` with verified file integrity.
 
-These materials are provided as-is for educational, research, design, and reference use. They do not constitute legal, tax, accounting, or investment advice; verify high-impact decisions with qualified professionals.
+**What `v1.1` does not claim:** independently audited financial or legal completeness, benchmarked model accuracy gains across every model family, or guaranteed venture outcomes.
 
-GitHub: https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation  
-Pages URL: https://stunspot.github.io/stunspots-guide-to-business-venture-formulation/
+**Important professional boundary:** These materials are provided as-is for educational, research, design, and analytical reference use. **They do not constitute legal, tax, accounting, or investment advice.** Always verify financial models, cap-table terms, IP assignments, regulatory obligations, and high-stakes capital or governance decisions against primary facts and qualified licensed professionals. When verified real-world data or qualified counsel contradicts the canon, reality wins and the canon should be corrected.
+
+Please [open a correction or source-quality issue](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/issues/new/choose) with the affected report, passage, and supporting evidence.
+
+--stunspot | ⟨🤩⨯📍⟩ and 💠‍🌐Nova
+
+---
+
+## Citation, License, and Support
+
+- Cite this repository using [`CITATION.cff`](./CITATION.cff) or Zenodo DOI [`10.5281/zenodo.21039191`](https://doi.org/10.5281/zenodo.21039191). For reproducible citations, record the commit SHA or release tag and access date.
+- Unless otherwise stated, original material in this repository is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE.md). Commercial use is allowed with attribution; do not imply endorsement by Sam “stunspot” Walker / Collaborative Dynamics.
+- Navigation and custody paths: [GitHub repository](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation) · [GitHub Pages site](https://stunspot.github.io/stunspots-guide-to-business-venture-formulation/) · [Latest Release](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/releases/latest) · [Contributing](./CONTRIBUTING.md) · [Support](./SUPPORT.md) · [Security](./SECURITY.md)

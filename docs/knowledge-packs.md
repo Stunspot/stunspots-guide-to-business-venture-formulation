@@ -1,10 +1,20 @@
+---
+title: "Knowledge Packs"
+description: "Verified file sizes, upload recommendations, canonical source authority, and recovery steps for Stunspot's Guide to Business Venture Formulation."
+---
+
 # Knowledge Packs — Stunspot's Guide to Business Venture Formulation
 
 *Stunspot's Guide to Business Venture Formulation* (**v1.1**) is available in multiple Markdown packaging formats for different AI/RAG platforms.
 
-The canonical source reports live in [`knowledge-packs/by-report/`](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/by-report). The bundled upload packs live in [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/compiled-packs) and [`knowledge-packs/omnibus/`](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/omnibus).
+- `docs/` contains GitHub Pages navigation and usage guidance only.
+- `knowledge-packs/by-report/` contains the **14 canonical source reports** (`334 KB` total).
+- `knowledge-packs/compiled-packs/` contains the **3 recommended upload packs** (`336 KB` total).
+- `knowledge-packs/omnibus/` contains the **1 full-canon bundle** (`336 KB`).
 
-`docs/` is only navigation and guidance. It is not the source-report corpus.
+**Canonical Source Authority:** Reports in [`knowledge-packs/by-report/`](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/by-report) are authoritative. Files in `compiled-packs/` and `omnibus/` are deterministically generated packaging copies. If a compiled pack or omnibus ever disagrees with a source report, **the source report wins**. Do not index multiple packaging tiers into the same retrieval store unless your pipeline deduplicates cleanly.
+
+For browser download without Git, grab the complete archive from the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/releases/latest).
 
 ---
 
@@ -12,54 +22,75 @@ The canonical source reports live in [`knowledge-packs/by-report/`](https://gith
 
 Use the **compiled packs** unless you have a specific reason not to.
 
-They give you three files grouped by the canon's natural architecture:
+They give you three files grouped by the canon's natural architecture (`81 KB`–`140 KB` each, `336 KB` total):
 
-1. **Volume 1. A-E — Foundational Reality Layers**
-2. **Volume 2. F-K — Core Operating Domains**
-3. **Volume 3. L-N — Constraint, Legitimacy, and Control Layers**
+1. **Volume 1. A-E — Foundational Reality Layers** (`115 KB`)
+2. **Volume 2. F-K — Core Operating Domains** (`140 KB`)
+3. **Volume 3. L-N — Constraint, Legitimacy, and Control Layers** (`81 KB`)
 
 That works cleanly for AI Projects and RAG systems without either managing 14 individual files or stuffing one giant omnibus file into a coarse chunker.
+
+Before uploading, check your platform's current file-size, file-count, retention, privacy, and context limits. Upload only the volumes relevant to your live decision when possible.
 
 ---
 
 ## Pack Types
 
-| Pack | Files | Best Use | Link |
-|---|---:|---|---|
-| **Source Reports** | 14 | Precise indexing, report-level citation, selective loading, editing, and source navigation. | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/by-report) |
-| **Compiled Packs** | 3 | Recommended default: broad coverage with low upload friction and preserved volume structure. | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/compiled-packs) |
-| **Omnibus** | 1 | Archival reference, local search, one-file import, and strong long-context systems. | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/omnibus) |
+| Pack | Files | Total Size | Per-File Range | Best Use | Access |
+|---|---:|---:|---:|---|---|
+| **Compiled Packs** | 3 | 336 KB | 81 KB – 140 KB | Recommended default: broad coverage with low upload friction and preserved volume structure. | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/compiled-packs) |
+| **Source Reports** | 14 | 334 KB | 22 KB – 30 KB | Canonical units for precise indexing, report-level citation, selective loading, editing, and source navigation. | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/by-report) |
+| **Omnibus** | 1 | 336 KB | 336 KB | Archival reference, local search, one-file import, and strong long-context systems. | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/omnibus) |
+
+---
+
+## Volume-to-Pack Map
+
+| Compiled Pack | Reports Included | File Size | Conceptual Role |
+|---|---|---:|---|
+| [Volume 1. A-E — Foundational Reality Layers](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/compiled-packs/knowledge-business-venture-formulation-vol-1-a-e-foundational-reality-layers.md) | A, B, C, D, E | 115 KB | Enterprise ontology, assumption stacks, revealed-preference evidence, market power, customer reality, and empirical stage gates (`A-ONT`–`E-STG`). |
+| [Volume 2. F-K — Core Operating Domains](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/compiled-packs/knowledge-business-venture-formulation-vol-2-f-k-core-operating-domains.md) | F, G, H, I, J, K | 140 KB | Offer scoping, positioning, unit economics, commercial motion, delivery queues, capital strategy, and decision authority (`F-OFR`–`K-DRT`). |
+| [Volume 3. L-N — Constraint, Legitimacy, and Control Layers](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/compiled-packs/knowledge-business-venture-formulation-vol-3-l-n-constraint-legitimacy-and-control-layers.md) | L, M, N | 81 KB | Governance & institutional admissibility, forensic venture diagnostics, unified execution control, and 5-Gate Go/No-Go steering (`L-IAR`–`N-GOV`). |
+
+---
+
+## Use and Recovery
+
+1. **Choose the smallest pack that covers your venture question** (for example, Volume 2 for unit-economics and GTM audits, or all 3 compiled packs for full end-to-end diligence).
+2. **Confirm complete upload** so your workspace accepts every file without rejection or silent truncation.
+3. **Run a targeted retrieval probe** asking for a named canon mechanism (such as Report G's Gross-Churn + discount LTV caveat, Report I's hidden-factory/Kingman bottleneck check, or Report N's 5-Gate Protocol).
+4. **Verify the cited passage and underlying venture numbers** before relying on any recommendation; primary facts and licensed professional review outrank the Guide.
+
+If upload fails or retrieval becomes diffuse, step down cleanly: **Omnibus (`336 KB`)** → **Compiled Packs (`81–140 KB`)** → **Source Reports (`22–30 KB`)**. If outputs turn overly bureaucratic, remind the model of Report N's Anti-Bureaucracy Rule and Steering Utility Test.
+
+For the complete loading loop, starter instruction, and troubleshooting table, see [How to Use This Canon](./how-to-use-this-canon.md).
 
 ---
 
 ## Direct Links
 
-### Source Reports
+### Source Reports (`knowledge-packs/by-report/`)
 
-- [A. Venture Ontology and Enterprise Reality](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/a-venture-ontology-and-enterprise-reality.md)
-- [B. Operational Epistemology and Decision Logic](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/b-operational-epistemology-and-decision-logic.md)
-- [C. Market Structure, Power, and Strategic Environment](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/c-market-structure-power-and-strategic-environment.md)
-- [D. Customer Reality, Demand Formation, and Opportunity Intelligence](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/d-customer-reality-demand-formation-and-opportunity-intelligence.md)
-- [E. Venture States, Stage Transitions, and Scaling Logic](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/e-venture-states-stage-transitions-and-scaling-logic.md)
-- [F. Offer Architecture, Positioning, and Category Design](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/f-offer-architecture-positioning-and-category-design.md)
-- [G. Business Model Architecture and Economic Capture](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/g-business-model-architecture-and-economic-capture.md)
-- [H. Go-to-Market Architecture and Commercial Motion](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/h-go-to-market-architecture-and-commercial-motion.md)
-- [I. Operating Model, Delivery Systems, and Capability Design](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/i-operating-model-delivery-systems-and-capability-design.md)
-- [J. Capital Strategy, Resource Assembly, and Strategic Resourcing](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/j-capital-strategy-resource-assembly-and-strategic-resourcing.md)
-- [K. Organizational Design, Stakeholder Alignment, and Decision Rights](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/k-organizational-design-stakeholder-alignment-and-decision-rights.md)
-- [L. Governance, Legitimacy, and Institutional Constraint](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/l-governance-legitimacy-and-institutional-constraint.md)
-- [M. Venture Diagnostics, Failure Modes, and Corrective Intervention](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/m-venture-diagnostics-failure-modes-and-corrective-intervention.md)
-- [N. Execution Control, Measurement Systems, and Institutional Artifacts](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/n-execution-control-measurement-systems-and-institutional-artifacts.md)
+These are the 14 canonical individual units (`22 KB`–`30 KB` each; `334 KB` total):
 
-### Compiled Packs
-
-- [Volume 1. A-E — Foundational Reality Layers](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/compiled-packs/knowledge-business-venture-formulation-vol-1-a-e-foundational-reality-layers.md)
-- [Volume 2. F-K — Core Operating Domains](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/compiled-packs/knowledge-business-venture-formulation-vol-2-f-k-core-operating-domains.md)
-- [Volume 3. L-N — Constraint, Legitimacy, and Control Layers](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/compiled-packs/knowledge-business-venture-formulation-vol-3-l-n-constraint-legitimacy-and-control-layers.md)
+- [A. Venture Ontology and Enterprise Reality](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/a-venture-ontology-and-enterprise-reality.md) (`24 KB`)
+- [B. Operational Epistemology and Decision Logic](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/b-operational-epistemology-and-decision-logic.md) (`23 KB`)
+- [C. Market Structure, Power, and Strategic Environment](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/c-market-structure-power-and-strategic-environment.md) (`23 KB`)
+- [D. Customer Reality, Demand Formation, and Opportunity Intelligence](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/d-customer-reality-demand-formation-and-opportunity-intelligence.md) (`22 KB`)
+- [E. Venture States, Stage Transitions, and Scaling Logic](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/e-venture-states-stage-transitions-and-scaling-logic.md) (`22 KB`)
+- [F. Offer Architecture, Positioning, and Category Design](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/f-offer-architecture-positioning-and-category-design.md) (`23 KB`)
+- [G. Business Model Architecture and Economic Capture](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/g-business-model-architecture-and-economic-capture.md) (`24 KB`)
+- [H. Go-to-Market Architecture and Commercial Motion](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/h-go-to-market-architecture-and-commercial-motion.md) (`23 KB`)
+- [I. Operating Model, Delivery Systems, and Capability Design](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/i-operating-model-delivery-systems-and-capability-design.md) (`22 KB`)
+- [J. Capital Strategy, Resource Assembly, and Strategic Resourcing](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/j-capital-strategy-resource-assembly-and-strategic-resourcing.md) (`25 KB`)
+- [K. Organizational Design, Stakeholder Alignment, and Decision Rights](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/k-organizational-design-stakeholder-alignment-and-decision-rights.md) (`23 KB`)
+- [L. Governance, Legitimacy, and Institutional Constraint](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/l-governance-legitimacy-and-institutional-constraint.md) (`26 KB`)
+- [M. Venture Diagnostics, Failure Modes, and Corrective Intervention](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/m-venture-diagnostics-failure-modes-and-corrective-intervention.md) (`24 KB`)
+- [N. Execution Control, Measurement Systems, and Institutional Artifacts](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/by-report/n-execution-control-measurement-systems-and-institutional-artifacts.md) (`30 KB`)
 
 ### Omnibus
 
-- [Stunspot's Guide to Business Venture Formulation — Complete Omnibus](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/omnibus/knowledge-business-venture-formulation-omnibus.md)
+- [Stunspot's Guide to Business Venture Formulation — Complete Omnibus](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/blob/main/knowledge-packs/omnibus/knowledge-business-venture-formulation-omnibus.md) (`336 KB`, 1 file)
 
 ---
 

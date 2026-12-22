@@ -1,3 +1,8 @@
+---
+title: "Canon Map"
+description: "Report sequence (A–N), three-volume structure, and unified Canon Artifact IDs (A-ONT through N-GOV) for Stunspot's Guide to Business Venture Formulation."
+---
+
 # Canon Map — Stunspot's Guide to Business Venture Formulation
 
 **The Venture Formulation Canon (v1.1)** maps the path from raw venture thesis to an institutionally steerable enterprise system.
