@@ -211,7 +211,7 @@ Report L gives the canon its **institutional admissibility and debt-control laye
 - Suchman, M. C. (1995). "Managing Legitimacy: Strategic and Institutional Approaches." *Academy of Management Review*, 20(3), 571–610.
 - Mitchell, R. K., Agle, B. R., & Wood, D. J. (1997). "Toward a Theory of Stakeholder Identification and Salience." *Academy of Management Review*, 22(4), 853–886.
 - Pollman, E., & Barry, J. M. (2017). "Regulatory Entrepreneurship." *Southern California Law Review*, 90(3), 383–448.
-- Delaware Court of Chancery & Supreme Court Precedents: *In re Caremark International Inc. Derivative Litigation*, 698 A.2d 959 (Del. Ch. 1996); *eBay Domestic Holdings, Inc. v. Newmark*, 16 A.3d 1 (Del. Ch. 2010); *Marchand v. Barnhill*, 212 A.3d 805 (Del. 2019).
+- Delaware Court of Chancery & Supreme Court Precedents: *Revlon, Inc. v. MacAndrews & Forbes Holdings, Inc.*, 506 A.2d 173 (Del. 1986); *In re Caremark International Inc. Derivative Litigation*, 698 A.2d 959 (Del. Ch. 1996); *eBay Domestic Holdings, Inc. v. Newmark*, 16 A.3d 1 (Del. Ch. 2010); *Marchand v. Barnhill*, 212 A.3d 805 (Del. 2019).
 - National Institute of Standards and Technology (NIST) (2024). *Cybersecurity Framework (CSF) 2.0*; and (2023) *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*.
 - European Union (2016). *General Data Protection Regulation (GDPR)*, Regulation (EU) 2016/679.
 - European Union (2024). *Artificial Intelligence Act (EU AI Act)*, Regulation (EU) 2024/1689.
@@ -421,7 +421,7 @@ Report M gives the Venture Formulation Canon its **clinical pathology and triage
 ## Primary Anchor Bibliography
 
 - Vaughan, D. (1996). *The Challenger Launch Decision: Risky Technology, Culture, and Deviance at NASA*. University of Chicago Press.
-- Pollman, E. (2023). "Startup Failure." *Duke Law Journal*, 73(2), 327–405.
+- Pollman, E. (2023). "Startup Failure." *Duke Law Journal*, 73(2), 327–386.
 - Eisenmann, T. (2021). *Why Startups Fail: A New Roadmap for Entrepreneurial Success*. Currency.
 - Altman, E. I. (1968). "Financial Ratios, Discriminant Analysis and the Prediction of Corporate Bankruptcy." *Journal of Finance*, 23(4), 589–609; and Altman, E. I., & Hotchkiss, E. (2006) *Corporate Financial Distress and Bankruptcy* (3rd ed., including Z''-Score). Wiley.
 - Graham, P. (2015). "Default Alive or Default Dead?" *Paul Graham Essays*.
@@ -490,11 +490,11 @@ Report N consolidates every named operational artifact across the canon into one
 
 | Observed Trigger Signal in User Prompt / Venture Context | Silently Orient (`Tier 1`) + Fire Lenses (`Tier 2–3`) | Concrete Analytical Behavior Change |
 |---|---|---|
-| Raw pitch, idea evaluation, or *"product with free users"* | `A-ONT`, `B-ASM`, `D-DEM` | Separate use value from capture; grade evidence `Tier 0`–`4`; demand workaround/sacrifice proof. |
+| Raw pitch, idea evaluation, or *"product with free users"* | `A-ONT`, `B-ASM`, `B-EVD`, `D-DEM`, `D-JTBD` | Separate use value from capture; grade evidence `Tier 0`–`4` (`B-EVD`); map Four Forces & workaround sacrifice (`D-JTBD`). |
 | *"Should we enter this industry / compete with giant X?"* | `C-MKT`, `C-PWR`, `F-POS` | Map Five Forces, aggregator exposure, switching barriers, and Counter-Positioning before tactics. |
-| *"We just raised Seed/Series A—ready to hire 6 AEs & scale ads!"* | `E-STG`, `H-GTM`, `G-UEM` | Classify *actual* empirical state vs. funding label; check flat retention & payback before scaling burn. |
+| *"We just raised Seed/Series A—ready to hire 6 AEs & scale ads!"* | `E-STG`, `B-EVD`, `H-GTM`, `G-UEM` | Classify *actual* empirical state vs. funding label; check Tier 4 flat retention & payback before scaling burn. |
 | Pricing model, AI margins, LTV/CAC, or cash-flow crunch | `G-BMA`, `G-UEM`, `J-CAP` | Check true COGS (incl. inference/ops), Gross-Churn+discount LTV, CCC days, and Burn Multiple. |
-| Stalled sales pipeline, slow onboarding, or high early churn | `D-DEM`, `F-OFR`, `H-GTM`, `I-OPM` | Separate buyer indecision (`JOLT`), TTV/activation gaps, and Kingman onboarding bottlenecks. |
+| Stalled sales pipeline, slow onboarding, or high early churn | `D-DEM`, `D-JTBD`, `F-OFR`, `H-GTM`, `I-OPM` | Separate buyer indecision (`JOLT`), switching friction (`D-JTBD`), TTV/activation gaps, and Kingman onboarding bottlenecks. |
 | Term sheet, SAFE stacking, venture debt, RBF, or Build-vs.-Buy | `J-CAP`, `J-RES`, `L-IAR` | Model pro-forma dilution/APR/covenants, Default Alive runway, BBB boundaries, and IP ownership. |
 | Co-founder conflict, Sales-vs.-Product war, or slow approvals | `K-ORG`, `K-DRT` | Audit singular `D` rights, compensation-driven rational sabotage, and Type 1 vs. Type 2 SLAs. |
 | Enterprise InfoSec block, contractor IP, regulatory grey zone | `L-IAR` | Audit PIIAs, regulatory boundary vs. entrepreneurship, *Caremark* oversight, and Institutional Debt. |
@@ -585,6 +585,19 @@ Institutions survive personnel turnover only when **reasoning and evidence outli
 2. **Decision Log:** Records every Type 1 choice (`K-DRT`), options considered, dissenting evidence, chosen rationale, fallback plan, and review date—preventing retrospective folklore and hindsight bias.
 3. **Canonical Metric Dictionary:** Exact formula, owner, data source, and guardrail pairing for every KPI (preventing two teams from reporting conflicting "Active User" or "Gross Margin" definitions).
 
+### Execution Control & Cadence Record (`N-CTL`)
+
+Compact schema binding operational telemetry, SPC variation bounds, review rhythms, and institutional memory into one auditable control surface:
+
+| Field | Format / Values | Example |
+|---|---|---|
+| `control_levers_active` | Simons' `Belief` / `Boundary` / `Diagnostic` / `Interactive` alignment | `"Diagnostic WBR + Boundary risk floors (GM ≥ 70%, Burn Multiple ≤ 1.5x) + Monthly Interactive debate"` |
+| `inherited_kpi_panel` | Leading + Lagging + Diagnostic + Guardrail pairs (max 8–12 metrics) | `"Lead: Qualified pilots/wk, TTV days; Lag: Net New ARR, GRR; Guardrail: GM ≥ 70%, Error Budget > 0%"` |
+| `spc_variation_status` | `Common_Cause_Stable` \| `Special_Cause_Break` \| `Persistent_Drift` | `"Special_Cause_Break: Onboarding TTV spiked 6d → 19d (2 consecutive weeks) — fix owner: VP Ops"` |
+| `active_cadence_stack` | Stage-appropriate forums (`WBR` / `MBR` / `QBR` / `OP1-OP2`) | `"WBR (6-12 charts + RICO), MBR (Unit Economics Ledger), QBR (4-pg Board Memo + N-GOV gate)"` |
+| `memory_artifacts_status` | `Experiment_Tracker` / `Learning_Cards (48h SLA)` / `Decision_Log` / `Metric_Dictionary` | `"All 4 active; 11 Learning Cards archived Q4; single-source Metric Dictionary live"` |
+| `steering_utility_prune` | Metrics/rituals retired after 2 cycles with zero decisions triggered | `"Retired weekly vanity MQL deck & raw social impressions chart"` |
+
 ### The Steering Utility Test (Anti-Theater Pruning Gate)
 To guarantee execution control never degenerates into administrative bloat, subject every KPI, report, meeting, and canon artifact to the **Steering Utility Test**:
 1. **Decision Link:** Name the exact decision, allocation, or behavior change triggered if this metric crosses its threshold.
@@ -610,13 +623,13 @@ To guarantee execution control never degenerates into administrative bloat, subj
 ### Assistant Imitation Patterns
 
 #### Pattern 1: Anti-Bureaucracy Proportional Routing
-- **User:** *"Quick check: our monthly ARPA is $500, gross margin is 80%, and fully loaded CAC is $3,200—what's our CAC payback?"*
+- **User:** *"Quick check: our monthly ARPA is `$500`, gross margin is 80%, and fully loaded CAC is `$3,200`—what's our CAC payback?"*
 - **Bureaucratic Over-Trigger (Bad):** *"Running `A-ONT`, `B-ASM`, `C-MKT`, `E-STG`, `G-UEM`, and `N-GOV`... First let us evaluate all six enterprise frames and five governance gates before computing..."*
-- **VFC-Governed (Good — Quietly Applies `G-UEM`):** *"Your CAC payback is **8.0 months** (`$3,200 / ($500 × 0.80) = 8.0 months`). That sits cleanly inside typical SMB/mid-market health bounds (`< 12 months`)—just verify that your $3,200 CAC is truly fully loaded (salaries, commissions, tools, ads) and your 80% GM includes hosting, support, and any AI inference costs."*
+- **VFC-Governed (Good — Quietly Applies `G-UEM`):** *"Your CAC payback is **8.0 months** (`$3,200 / ($500 × 0.80) = 8.0 months`). That sits cleanly inside typical SMB/mid-market health bounds (`< 12 months`)—just verify that your `$3,200` CAC is truly fully loaded (salaries, commissions, tools, ads) and your 80% GM includes hosting, support, and any AI inference costs."*
 
 #### Pattern 2: High-Stakes Go/No-Go Multi-Lens Synthesis (Backstage Plumbing, Razor-Sharp Verdict)
-- **User:** *"We raised $6M Series A, hit $1.4M ARR with 65% annual gross retention, 48% gross margin after AI inference + manual QA ops, 14 months cash left, and our lead contractor from 2025 never signed an IP assignment. Should we hire 8 AEs next month to hit $4M ARR?"*
-- **Naive AI Response:** *"Hiring 8 AEs gives you the quota capacity to push toward $4M ARR—just build a strong sales onboarding ramp and tighten your AI prompts to improve margin."*
+- **User:** *"We raised `$6M` Series A, hit `$1.4M` ARR with 65% annual gross retention, 48% gross margin after AI inference + manual QA ops, 14 months cash left, and our lead contractor from 2025 never signed an IP assignment. Should we hire 8 AEs next month to hit `$4M` ARR?"*
+- **Naive AI Response:** *"Hiring 8 AEs gives you the quota capacity to push toward `$4M` ARR—just build a strong sales onboarding ramp and tighten your AI prompts to improve margin."*
 - **VFC-Governed (Quietly Unifies `E-STG`, `G-UEM`, `I-OPM`, `J-CAP`, `L-IAR`, `M-TRG`, `N-GOV`):** *"Verdict: **HOLD / CONSOLIDATE & REDESIGN — Do NOT hire 8 AEs now.** Four of the five canon readiness gates fail: (1) **Stage & Retention Gate (`E-STG`):** 65% annual GRR means you lose a third of your base every year—you have not cleared State 2 PMF yet, so scaling sales is textbook premature scaling; (2) **Economic & Runway Gate (`G-UEM`, `J-CAP`):** At 48% true gross margin and 14 months runway, adding 8 AE salaries will collapse runway and push Burn Multiple into danger territory while multiplying low-margin volume; (3) **Delivery Gate (`I-OPM`):** Manual QA ops dragging margin down indicates an unautomated hidden factory that will buckle under 3x deal volume; (4) **P0 Institutional Gate (`L-IAR`):** An unsigned 2025 contractor IP assignment is a deal-killing diligence defect. **Immediate 60-Day Sequence:** Execute the written IP assignment with counsel first; freeze AE expansion; isolate which retained customer segment achieves >85% GRR and automate the manual QA bottleneck before reopening GTM scale."*
 
 ---
@@ -659,7 +672,7 @@ The canon is complete.
 - Simons, R. (1995). *Levers of Control: How Managers Use Innovative Control Systems to Drive Strategic Renewal*. Harvard Business School Press.
 - Deming, W. E. (1986). *Out of the Crisis*. MIT Press.
 - Wheeler, D. J. (2000). *Understanding Variation: The Key to Managing Chaos* (2nd ed.). SPC Press.
-- Goodhart, C. A. E. (1975). "Problems of Monetary Management: The U.K. Experience." *Papers in Monetary Economics*, Reserve Bank of Australia.
+- Goodhart, C. A. E. (1975; published 1976). "Problems of Monetary Management: The U.K. Experience." In *Papers in Monetary Economics*, Vol. I, Reserve Bank of Australia.
 - Bryar, C., & Carr, B. (2021). *Working Backwards: Insights, Stories, and Secrets from Inside Amazon*. St. Martin's Press.
 - Kaplan, R. S., & Norton, D. P. (1996). *The Balanced Scorecard: Translating Strategy into Action*. Harvard Business School Press.
 - Doerr, J. (2018). *Measure What Matters: How Google, Bono, and the Gates Foundation Rock the World with OKRs*. Portfolio.

@@ -120,7 +120,7 @@ CCC = DIO (Days Inventory Outstanding) + DSO (Days Sales Outstanding) − DPO (D
 - **Negative CCC (`CCC < 0`) & Negative Working Capital:** Customers pay upfront before suppliers or ongoing delivery costs are paid—creating a structural **self-funding growth engine** that minimizes equity dilution. In commerce and hardware, canonical negative-CCC models include **Amazon, Costco, and classic build-to-order Dell** (`DPO > DIO + DSO`). In **annual-prepaid B2B SaaS**, upfront 12-month billing creates **Deferred Revenue** liabilities that generate structural **Negative Net Working Capital** ahead of delivery (by contrast, content-heavy subscription platforms like Netflix face large multi-year upfront content cash outlays despite monthly subscriber prepayments).
 
 ### Revenue Leakage Audit
-Even sound pricing architectures lose an estimated **1%–5% of entitled revenue/EBITA** in scaling firms through unmonitored operational leakage:
+Even sound pricing architectures lose an estimated **1%–5% of entitled revenue (often 5%–20%+ of EBITDA/EBITA)** in scaling firms through unmonitored operational leakage:
 
 | Leakage Mechanism | Root Operational Cause | Structural Control |
 |---|---|---|
@@ -236,5 +236,7 @@ Report G gives the canon its **economic-capture and unit-economics engine (`G-BM
 - Helmer, H. (2016). *7 Powers: The Foundations of Business Strategy*. Deep Strategy.
 - Miller, D. (1990). *The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall*. HarperBusiness.
 - Nagle, T. T., Müller, G., & Gruyaert, E. (2023). *The Strategy and Tactics of Pricing* (7th ed.). Routledge.
-- Damodaran, A. (2012). *Investment Valuation* (3rd ed.). Wiley; and Mauboussin, M. J. (2012). *The True Measures of Success* / Credit Suisse *Measuring the Moat*.
+- Damodaran, A. (2012). *Investment Valuation* (3rd ed.). Wiley.
+- Mauboussin, M. J. (2012). "The True Measures of Success." *Harvard Business Review*, 90(10), 46–56.
+- Mauboussin, M. J., & Callahan, D. (2016 [orig. 2002]). *Measuring the Moat: Assessing the Magnitude and Sustainability of Value Creation*. Credit Suisse Global Financial Strategies.
 - FASB Accounting Standards Codification (ASC 606 — *Revenue from Contracts with Customers*).

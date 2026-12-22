@@ -366,7 +366,7 @@ CCC = DIO (Days Inventory Outstanding) + DSO (Days Sales Outstanding) − DPO (D
 - **Negative CCC (`CCC < 0`) & Negative Working Capital:** Customers pay upfront before suppliers or ongoing delivery costs are paid—creating a structural **self-funding growth engine** that minimizes equity dilution. In commerce and hardware, canonical negative-CCC models include **Amazon, Costco, and classic build-to-order Dell** (`DPO > DIO + DSO`). In **annual-prepaid B2B SaaS**, upfront 12-month billing creates **Deferred Revenue** liabilities that generate structural **Negative Net Working Capital** ahead of delivery (by contrast, content-heavy subscription platforms like Netflix face large multi-year upfront content cash outlays despite monthly subscriber prepayments).
 
 ### Revenue Leakage Audit
-Even sound pricing architectures lose an estimated **1%–5% of entitled revenue/EBITA** in scaling firms through unmonitored operational leakage:
+Even sound pricing architectures lose an estimated **1%–5% of entitled revenue (often 5%–20%+ of EBITDA/EBITA)** in scaling firms through unmonitored operational leakage:
 
 | Leakage Mechanism | Root Operational Cause | Structural Control |
 |---|---|---|
@@ -482,7 +482,9 @@ Report G gives the canon its **economic-capture and unit-economics engine (`G-BM
 - Helmer, H. (2016). *7 Powers: The Foundations of Business Strategy*. Deep Strategy.
 - Miller, D. (1990). *The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall*. HarperBusiness.
 - Nagle, T. T., Müller, G., & Gruyaert, E. (2023). *The Strategy and Tactics of Pricing* (7th ed.). Routledge.
-- Damodaran, A. (2012). *Investment Valuation* (3rd ed.). Wiley; and Mauboussin, M. J. (2012). *The True Measures of Success* / Credit Suisse *Measuring the Moat*.
+- Damodaran, A. (2012). *Investment Valuation* (3rd ed.). Wiley.
+- Mauboussin, M. J. (2012). "The True Measures of Success." *Harvard Business Review*, 90(10), 46–56.
+- Mauboussin, M. J., & Callahan, D. (2016 [orig. 2002]). *Measuring the Moat: Assessing the Magnitude and Sustainability of Value Creation*. Credit Suisse Global Financial Strategies.
 - FASB Accounting Standards Codification (ASC 606 — *Revenue from Contracts with Customers*).
 
 ---
@@ -555,10 +557,10 @@ Commercial scalability fails whenever market, product, channel, and business mod
 1. **Market–Product Fit:** Validated behavioral demand (`D-DEM`) matches the offer's core outcome (`F-OFR`).
 2. **Product–Channel Fit:** Products are engineered to fit their distribution channel—*not* bolted onto channels afterward (e.g., viral/SEO products must deliver fast single-player or shareable utility; enterprise-sales products must carry security, governance, and multi-stakeholder ROI).
 3. **Channel–Model Fit (The ARPU–CAC Law):** Average Annual Contract Value (ACV / ARPU) strictly constrains allowable Customer Acquisition Cost (CAC):
-   - **Low ACV (<$1,000/yr):** Must use near-zero-touch channels (PLG self-serve, organic SEO, viral loops, marketplace wedges). Direct outbound reps are mathematically insolvent here.
-   - **Mid-Market ACV ($5,000–$50,000/yr):** Inside sales, Product-Led Sales (PLS), targeted inbound/outbound, structured channel partners.
-   - **Enterprise ACV ($50,000–$500,000+/yr):** Direct field sales, solution engineering, executive sponsorships, strategic alliances.
-   - **The ARPU–CAC Danger Zone (typically ~$1,500–$5,000/yr with high buyer complexity):** Too complex for self-serve conversion, yet too low-priced to pay for human sales reps! Escape by either stripping product friction down to true self-serve OR expanding offer scope/packaging upmarket to enterprise ACV.
+   - **Low ACV (`<$1,000/yr`):** Must use near-zero-touch channels (PLG self-serve, organic SEO, viral loops, marketplace wedges). Direct outbound reps are mathematically insolvent here.
+   - **Mid-Market ACV (`$5,000–$50,000/yr`):** Inside sales, Product-Led Sales (PLS), targeted inbound/outbound, structured channel partners.
+   - **Enterprise ACV (`$50,000–$500,000+/yr`):** Direct field sales, solution engineering, executive sponsorships, strategic alliances.
+   - **The ARPU–CAC Danger Zone (typically `~$1,500–$5,000/yr` with high buyer complexity):** Too complex for self-serve conversion, yet too low-priced to pay for human sales reps! Escape by either stripping product friction down to true self-serve OR expanding offer scope/packaging upmarket to enterprise ACV.
 4. **Model–Market Fit:** Target addressable cluster count × ACV × realistic capture share must support the venture's target economic scale (`G-BMA`, `J-CAP`).
 
 ---
@@ -568,7 +570,7 @@ Commercial scalability fails whenever market, product, channel, and business mod
 | Dimension | Pure Product-Led Growth (PLG) | Traditional Sales-Led Growth (SLG) | Hybrid / Product-Led Sales (PLS) | Partner / Ecosystem Channel |
 |---|---|---|---|---|
 | **Primary Engine** | Self-serve trial/freemium product experience. | Consultative human sales navigating multi-stakeholder risk. | Self-serve bottom-up **land** + data-triggered human **expand**. | Resellers, SI/consultancies, OEM/platform co-sell. |
-| **Ideal Complexity & ACV** | Intuitive UX, fast solo value, low–mid ACV. | High technical/compliance complexity, high ACV ($50k+). | Wide user footprint inside enterprise accounts ($10k–$250k+). | Fragmented geographies or trust-gated verticals. |
+| **Ideal Complexity & ACV** | Intuitive UX, fast solo value, low–mid ACV. | High technical/compliance complexity, high ACV (`$50k+`). | Wide user footprint inside enterprise accounts (`$10k–$250k+`). | Fragmented geographies or trust-gated verticals. |
 | **CAC & Margin Profile** | Lowest CAC; high R&D/UX investment. | High fixed S&M headcount; linear scaling unless productivity rises. | Balanced CAC; high sales efficiency via Product-Qualified Leads (PQLs). | Lower upfront CAC; **15%–40% margin share** / enablement overhead. |
 | **Primary Failure Mode** | Trial-user abandonment before Aha Moment; low freemium conversion (often 1%–5% vs. 10%–25% for qualified trials). | Unproven playbook, long stalled cycles, quota-miss churn. | Friction between self-serve users and pushy enterprise reps. | Partner apathy—partners rarely pioneer unproven products; they amplify already-validated pull. |
 
@@ -584,7 +586,7 @@ Aligning strictly with Report G's unit-economics definitions (`G-UEM`), GTM lead
 1. CAC Payback Period (Months):
    CAC Payback = Fully Loaded CAC / (Monthly ARPA × Gross Margin %)
 
-2. SaaS Magic Number (Scale Venture Partners — 1-Quarter Lagged Annualized Efficiency):
+2. SaaS Magic Number (Leckie / Scale Studio — 1-Quarter Lagged Annualized Efficiency):
    Magic Number = [(GAAP Subscription Revenue_Qt − GAAP Subscription Revenue_Qt−1) × 4] / S&M Spend_Qt−1
 
    Gross-Margin-Adjusted Magic Number = Magic Number × Gross Margin %
@@ -597,7 +599,7 @@ Aligning strictly with Report G's unit-economics definitions (`G-UEM`), GTM lead
 ```
 
 ### The Scale Efficiency Inflection ("Sales Efficiency Valley")
-Commercial efficiency frequently dips during the transition from early founder/adopter scale into broader institutional scale (commonly around $10M–$25M ARR in B2B SaaS): referral channels saturate, early adopters are exhausted, new sales hires require ramp time, and competition intensifies. Surviving this inflection requires disciplined RevOps telemetry, strict ICP enforcement, and expansion revenue from the existing base.
+Commercial efficiency frequently dips during the transition from early founder/adopter scale into broader institutional scale (commonly around `$10M–$25M` ARR in B2B SaaS): referral channels saturate, early adopters are exhausted, new sales hires require ramp time, and competition intensifies. Surviving this inflection requires disciplined RevOps telemetry, strict ICP enforcement, and expansion revenue from the existing base.
 
 ### Activation vs. Time-to-Value (TTV)
 - **Activation** is a mechanical milestone (*created account, imported CSV*).
@@ -648,7 +650,7 @@ Use predictive scoring and intent signals strictly as **triage prioritization ai
 
 ### Scenario 1: B2B SaaS Stuck in the ARPU–CAC Danger Zone
 - **Naive AI Response:** *"Your $250/month workflow tool has strong demos—hire three outbound SDRs and two Account Executives to scale outbound sales."*
-- **VFC-Governed Response (Activating `H-GTM` & `G-UEM`):** *"At $250/month ($3,000 ACV, ~$2,400 annual gross profit at 80% GM), an outbound SDR + AE team costing $15k–$25k per acquired logo violates **Channel–Model Fit**—you are trapped in the **ARPU–CAC Danger Zone** with a 6+ year payback! Pick one structural escape route: (a) strip onboarding friction and shift to **PLG / inbound self-serve** with CAC under $1,000, OR (b) bundle multi-team governance, integrations, and enterprise scope to lift ACV above $15,000–$25,000 before funding direct sales."*
+- **VFC-Governed Response (Activating `H-GTM` & `G-UEM`):** *"At `$250/month` (`$3,000` ACV, `~$2,400` annual gross profit at 80% GM), an outbound SDR + AE team costing `$15k–$25k` per acquired logo violates **Channel–Model Fit**—you are trapped in the **ARPU–CAC Danger Zone** with a 6+ year payback! Pick one structural escape route: (a) strip onboarding friction and shift to **PLG / inbound self-serve** with CAC under `$1,000`, OR (b) bundle multi-team governance, integrations, and enterprise scope to lift ACV above `$15,000–$25,000` before funding direct sales."*
 
 ### Scenario 2: High Sales Pipeline with Chronic "Quarter-End Slippage"
 - **Naive AI Response:** *"Offer a 25% end-of-quarter discount and increase follow-up cadence to create urgency and close stalled deals."*
@@ -697,10 +699,10 @@ Report H gives the canon its **commercial conversion and expansion architecture 
 - Dixon, M., & McKenna, T. (2022). *The JOLT Effect: How High Performers Overcome Customer Indecision*. Portfolio/Penguin.
 - Sharp, B. (2010). *How Brands Grow: What Marketers Don't Know*. Oxford University Press; and Dawes, J. (2021). *The 95:5 Rule* (Ehrenberg-Bass Institute / LinkedIn B2B Institute).
 - Chen, A. (2012). "The Law of Shitty Clickthroughs"; and (2021) *The Cold Start Problem*. HarperBusiness.
-- Leckie, L. (Scale Venture Partners). "The SaaS Magic Number" & Scale Studio Benchmarks.
+- Leckie, L. (2008). "The SaaS Magic Number." *Hummer Winblad Venture Partners* (later expanded in Scale Venture Partners' *Scale Studio* benchmarks by R. O'Driscoll et al.).
 - Weinberg, G., & Mares, J. (2015). *Traction: How Any Startup Can Achieve Explosive Customer Growth*. Portfolio.
 - Bush, W. (2019). *Product-Led Growth: How to Build a Product That Sells Itself*. Product-Led Institute.
-- Kazanjy, P. (2020). *Founding Sales: The Early-Stage Go-to-Market Handbook*. Atrium.
+- Kazanjy, P. (2020). *Founding Sales: The Early-Stage Go-to-Market Handbook*. Self-published (distributed via Holloway).
 
 ---
 
@@ -964,7 +966,7 @@ Under Resource-Based Theory (Barney, 1991), sustainable advantage derives not fr
 
 ## 5. Boundary Logic: TCE and Build, Borrow, Buy, or Bail
 
-Deciding what belongs inside the firm versus acquired externally integrates **Transaction Cost Economics (Williamson, 1985)** with **Build–Borrow–Buy–or–Bail (Capron & Mitchell, 2012; Gibbs et al., 2024)**:
+Deciding what belongs inside the firm versus acquired externally integrates **Transaction Cost Economics (Williamson, 1985)** with **Build–Borrow–Buy–or–Bail (Capron & Mitchell, 2012; Gibbs, Byun & Lim, 2026 [working paper 2024])**:
 
 ### Transaction Cost Drivers (Market vs. Hierarchy)
 - **Asset Specificity (Strongest Driver):** When a capability, codebase, data schema, or facility must be heavily customized to your venture, open-market contracting creates **hold-up risk** (opportunism once locked in)—strongly favoring internal **Build / Hierarchy**.
@@ -1079,8 +1081,8 @@ Modern AI and cloud ventures face acute **third-party dependency risk** (single 
 - **VFC-Governed Response (Activating `J-CAP`):** *"Hold—that RBF contract is a classic **Capital-Fit Mismatch**. First, check the effective cost of capital: repaying $725k (`1.45x`) via 8% of monthly revenue over ~14–16 months equates to an annualized borrowing cost well over **50%–65% APR** while siphoning gross cash right off the top every month. Second, RBF is structurally designed for **proven, short-payback working capital** (e.g., 60-day inventory turns or verified 3-month ad payback), never uncertain R&D or hiring engineers for an unvalidated product line. Use equity, grants, or operating profits for uncertain R&D."*
 
 ### Scenario 2: Founder Stacking Three Post-Money SAFEs Without Pro-Forma Modeling
-- **Naive AI Response:** *"Raising $2M across three post-money SAFEs at $6M, $8M, and $10M caps is clean and founder-friendly—you only gave up a small slice."*
-- **VFC-Governed Response (Activating `J-CAP`):** *"Run the exact **post-money SAFE stacking math** before signing: each post-money SAFE locks in a fixed ownership percentage (`Investment / Cap`) that dilutes founders cumulatively before your Series A even begins! For example, `$600k / $6M (10%) + $700k / $8M (8.75%) + $700k / $10M (7%) = 25.75%` already sold to SAFE holders pre-Series A—leaving founders with `74.25%` (or `64.25%` if a `10%` seed option pool already exists). After a standard `20%` Series A investor stake plus a `10%` Series A option-pool top-up (`30%` combined priced-round dilution), founder ownership drops immediately to `52.0%` (`74.25% × 0.70`)—or `45.0%` (`64.25% × 0.70`) with a pre-existing seed pool. Model the full pro-forma cap table and verify whether a priced round or milestone-triggered tranche preserves healthier control."*
+- **Naive AI Response:** *"Raising `$2M` across three post-money SAFEs at `$6M`, `$8M`, and `$10M` caps is clean and founder-friendly—you only gave up a small slice."*
+- **VFC-Governed Response (Activating `J-CAP`):** *"Run the exact **YC post-money SAFE stacking math** before signing: each post-money SAFE locks in a fixed ownership percentage (`Investment / Cap`) against Company Capitalization (founder shares plus any existing option pool) before Series A! Here, `$600k / $6M (10%) + $700k / $8M (8.75%) + $700k / $10M (7%) = 25.75%` goes to SAFE holders pre-Series A. If no seed pool exists, founders hold `74.25%` pre-A and drop to `52.0%` (`74.25% × 0.70`) after a `20%` Series A plus a `10%` new pool. If a `10%` seed option pool already exists (`90%` founders / `10%` pool), the `25.75%` SAFEs dilute both proportionally—leaving founders `66.825%` (`90% × 74.25%`) and the existing pool `7.425%` (`10% × 74.25%`). At Series A (`20%` investor): topping the pool back up **to** `10%` post-A requires `~4.4%` new pool shares (leaving founders `~50.5%`), whereas adding a **full additional** `10%` pool expansion leaves founders `~46.8%` (`66.825% × 0.70`) with a `~15.2%` post-A pool. Model the full pro-forma cap table and verify whether a priced round or milestone-triggered tranche preserves healthier control."*
 
 ---
 
@@ -1124,6 +1126,7 @@ Report J gives the canon its **capital-fit and strategic-resourcing engine (`J-C
 - Barney, J. (1991). "Firm Resources and Sustained Competitive Advantage." *Journal of Management*, 17(1), 99–120.
 - Williamson, O. E. (1985). *The Economic Institutions of Capitalism*. Free Press.
 - Capron, L., & Mitchell, W. (2012). *Build, Borrow, or Buy: Solving the Growth Dilemma*. Harvard Business Review Press.
+- Gibbs, A., Byun, H., & Lim, K. (2026). "Build, Borrow, Buy … or Bail: Divestiture Following Merger and Acquisition Deal Termination." *Strategy Science*, 11(3), 332–350.
 - Penrose, E. T. (1959). *The Theory of the Growth of the Firm*. Oxford University Press.
 - Kaplan, S. N., & Strömberg, P. (2003). "Financial Contracting Theory Meets the Real World: An Empirical Analysis of Venture Capital Contracts." *Review of Economic Studies*, 70(2), 281–315.
 - Feld, B., & Mendelson, J. (2019). *Venture Deals: Be Smarter Than Your Lawyer and Venture Capitalist* (4th ed.). Wiley.
@@ -1329,7 +1332,7 @@ Report K gives the canon its **human coordination and decision-rights layer (`K-
 
 ## Primary Anchor Bibliography
 
-- Mintzberg, H. (1979). *The Structuring of Organizations*. Prentice-Hall; and (1983) *Structure in Fives*.
+- Mintzberg, H. (1979). *The Structuring of Organizations*. Prentice-Hall; and (1983) *Structure in Fives: Designing Effective Organizations*. Prentice-Hall.
 - Greiner, L. E. (1998). "Evolution and Revolution as Organizations Grow." *Harvard Business Review*, 76(3), 55–68 (orig. 1972).
 - Wasserman, N. (2012). *The Founder's Dilemmas: Anticipating and Avoiding the Pitfalls That Can Sink a Startup*. Princeton University Press.
 - Aghion, P., & Tirole, J. (1997). "Formal and Real Authority in Organizations." *Journal of Political Economy*, 105(1), 1–29.

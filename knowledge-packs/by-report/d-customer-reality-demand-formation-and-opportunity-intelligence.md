@@ -2,7 +2,7 @@
 
 ## 1. Abstract
 
-Report D grounds the Venture Formulation Canon in **customer reality as an observable behavior-and-constraint problem** rather than a collection of demographic personas or stated survey opinions. Synthesizing bounded rationality (Simon), behavioral economics (Kahneman & Tversky), Jobs-to-be-Done and the Four Forces of Progress (Christensen, Moesta & Spiek), revealed-preference validation (Fitzpatrick), and B2B buying-committee topology, this report establishes how real demand forms, how problem intensity and trigger events overcome status-quo inertia, and how operators separate **patterned, costly economic pull** from phantom opportunities and polite enthusiasm.
+Report D grounds the Venture Formulation Canon in **customer reality as an observable behavior-and-constraint problem** rather than a collection of demographic personas or stated survey opinions. Synthesizing bounded rationality (Simon), behavioral economics (Kahneman & Tversky), Jobs-to-be-Done and the Four Forces of Progress (Christensen; Moesta & Spiek; Moesta & Engle), revealed-preference validation (Fitzpatrick), and B2B buying-committee topology, this report establishes how real demand forms, how problem intensity and trigger events overcome status-quo inertia, and how operators separate **patterned, costly economic pull** from phantom opportunities and polite enthusiasm.
 
 ---
 
@@ -217,7 +217,8 @@ Report D provides the **demand substrate (`D-DEM` + `D-JTBD`)** that anchors off
 - Simon, H. A. (1955). "A Behavioral Model of Rational Choice." *Quarterly Journal of Economics*, 69(1), 99–118.
 - Kahneman, D., & Tversky, A. (1979). "Prospect Theory: An Analysis of Decision under Risk." *Econometrica*, 47(2), 263–291.
 - Christensen, C. M., Hall, T., Dillon, K., & Duncan, D. S. (2016). *Competing Against Luck: The Story of Innovation and Customer Choice*. HarperBusiness.
-- Moesta, B., & Spiek, C. (2020). *Demand-Side Sales 101: Stop Selling and Help Your Customers Make Progress*. Lioncrest.
+- Moesta, B., & Engle, G. (2020). *Demand-Side Sales 101: Stop Selling and Help Your Customers Make Progress*. Lioncrest.
+- Spiek, C., & Moesta, B. (2014). *The Jobs-to-be-Done Handbook: Practical Techniques for Improving Your Application of Jobs-to-be-Done*. ReWired Group.
 - Fitzpatrick, R. (2013). *The Mom Test: How to Talk to Customers & Learn If Your Business Is a Good Idea When Everyone Is Lying to You*. CreateSpace.
 - Ulwick, A. W. (2005). *What Customers Want: Using Outcome-Driven Innovation to Create Breakthrough Products and Services*. McGraw-Hill.
 - Thaler, R. H. (2015). *Misbehaving: The Making of Behavioral Economics*. W. W. Norton.

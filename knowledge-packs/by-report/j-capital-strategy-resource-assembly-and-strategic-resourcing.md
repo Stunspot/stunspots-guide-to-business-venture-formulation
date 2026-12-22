@@ -42,7 +42,7 @@ Under Resource-Based Theory (Barney, 1991), sustainable advantage derives not fr
 
 ## 5. Boundary Logic: TCE and Build, Borrow, Buy, or Bail
 
-Deciding what belongs inside the firm versus acquired externally integrates **Transaction Cost Economics (Williamson, 1985)** with **Build–Borrow–Buy–or–Bail (Capron & Mitchell, 2012; Gibbs et al., 2024)**:
+Deciding what belongs inside the firm versus acquired externally integrates **Transaction Cost Economics (Williamson, 1985)** with **Build–Borrow–Buy–or–Bail (Capron & Mitchell, 2012; Gibbs, Byun & Lim, 2026 [working paper 2024])**:
 
 ### Transaction Cost Drivers (Market vs. Hierarchy)
 - **Asset Specificity (Strongest Driver):** When a capability, codebase, data schema, or facility must be heavily customized to your venture, open-market contracting creates **hold-up risk** (opportunism once locked in)—strongly favoring internal **Build / Hierarchy**.
@@ -157,8 +157,8 @@ Modern AI and cloud ventures face acute **third-party dependency risk** (single 
 - **VFC-Governed Response (Activating `J-CAP`):** *"Hold—that RBF contract is a classic **Capital-Fit Mismatch**. First, check the effective cost of capital: repaying $725k (`1.45x`) via 8% of monthly revenue over ~14–16 months equates to an annualized borrowing cost well over **50%–65% APR** while siphoning gross cash right off the top every month. Second, RBF is structurally designed for **proven, short-payback working capital** (e.g., 60-day inventory turns or verified 3-month ad payback), never uncertain R&D or hiring engineers for an unvalidated product line. Use equity, grants, or operating profits for uncertain R&D."*
 
 ### Scenario 2: Founder Stacking Three Post-Money SAFEs Without Pro-Forma Modeling
-- **Naive AI Response:** *"Raising $2M across three post-money SAFEs at $6M, $8M, and $10M caps is clean and founder-friendly—you only gave up a small slice."*
-- **VFC-Governed Response (Activating `J-CAP`):** *"Run the exact **post-money SAFE stacking math** before signing: each post-money SAFE locks in a fixed ownership percentage (`Investment / Cap`) that dilutes founders cumulatively before your Series A even begins! For example, `$600k / $6M (10%) + $700k / $8M (8.75%) + $700k / $10M (7%) = 25.75%` already sold to SAFE holders pre-Series A—leaving founders with `74.25%` (or `64.25%` if a `10%` seed option pool already exists). After a standard `20%` Series A investor stake plus a `10%` Series A option-pool top-up (`30%` combined priced-round dilution), founder ownership drops immediately to `52.0%` (`74.25% × 0.70`)—or `45.0%` (`64.25% × 0.70`) with a pre-existing seed pool. Model the full pro-forma cap table and verify whether a priced round or milestone-triggered tranche preserves healthier control."*
+- **Naive AI Response:** *"Raising `$2M` across three post-money SAFEs at `$6M`, `$8M`, and `$10M` caps is clean and founder-friendly—you only gave up a small slice."*
+- **VFC-Governed Response (Activating `J-CAP`):** *"Run the exact **YC post-money SAFE stacking math** before signing: each post-money SAFE locks in a fixed ownership percentage (`Investment / Cap`) against Company Capitalization (founder shares plus any existing option pool) before Series A! Here, `$600k / $6M (10%) + $700k / $8M (8.75%) + $700k / $10M (7%) = 25.75%` goes to SAFE holders pre-Series A. If no seed pool exists, founders hold `74.25%` pre-A and drop to `52.0%` (`74.25% × 0.70`) after a `20%` Series A plus a `10%` new pool. If a `10%` seed option pool already exists (`90%` founders / `10%` pool), the `25.75%` SAFEs dilute both proportionally—leaving founders `66.825%` (`90% × 74.25%`) and the existing pool `7.425%` (`10% × 74.25%`). At Series A (`20%` investor): topping the pool back up **to** `10%` post-A requires `~4.4%` new pool shares (leaving founders `~50.5%`), whereas adding a **full additional** `10%` pool expansion leaves founders `~46.8%` (`66.825% × 0.70`) with a `~15.2%` post-A pool. Model the full pro-forma cap table and verify whether a priced round or milestone-triggered tranche preserves healthier control."*
 
 ---
 
@@ -202,6 +202,7 @@ Report J gives the canon its **capital-fit and strategic-resourcing engine (`J-C
 - Barney, J. (1991). "Firm Resources and Sustained Competitive Advantage." *Journal of Management*, 17(1), 99–120.
 - Williamson, O. E. (1985). *The Economic Institutions of Capitalism*. Free Press.
 - Capron, L., & Mitchell, W. (2012). *Build, Borrow, or Buy: Solving the Growth Dilemma*. Harvard Business Review Press.
+- Gibbs, A., Byun, H., & Lim, K. (2026). "Build, Borrow, Buy … or Bail: Divestiture Following Merger and Acquisition Deal Termination." *Strategy Science*, 11(3), 332–350.
 - Penrose, E. T. (1959). *The Theory of the Growth of the Firm*. Oxford University Press.
 - Kaplan, S. N., & Strömberg, P. (2003). "Financial Contracting Theory Meets the Real World: An Empirical Analysis of Venture Capital Contracts." *Review of Economic Studies*, 70(2), 281–315.
 - Feld, B., & Mendelson, J. (2019). *Venture Deals: Be Smarter Than Your Lawyer and Venture Capitalist* (4th ed.). Wiley.

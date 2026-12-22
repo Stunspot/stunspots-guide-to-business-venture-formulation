@@ -66,10 +66,10 @@ Commercial scalability fails whenever market, product, channel, and business mod
 1. **Market–Product Fit:** Validated behavioral demand (`D-DEM`) matches the offer's core outcome (`F-OFR`).
 2. **Product–Channel Fit:** Products are engineered to fit their distribution channel—*not* bolted onto channels afterward (e.g., viral/SEO products must deliver fast single-player or shareable utility; enterprise-sales products must carry security, governance, and multi-stakeholder ROI).
 3. **Channel–Model Fit (The ARPU–CAC Law):** Average Annual Contract Value (ACV / ARPU) strictly constrains allowable Customer Acquisition Cost (CAC):
-   - **Low ACV (<$1,000/yr):** Must use near-zero-touch channels (PLG self-serve, organic SEO, viral loops, marketplace wedges). Direct outbound reps are mathematically insolvent here.
-   - **Mid-Market ACV ($5,000–$50,000/yr):** Inside sales, Product-Led Sales (PLS), targeted inbound/outbound, structured channel partners.
-   - **Enterprise ACV ($50,000–$500,000+/yr):** Direct field sales, solution engineering, executive sponsorships, strategic alliances.
-   - **The ARPU–CAC Danger Zone (typically ~$1,500–$5,000/yr with high buyer complexity):** Too complex for self-serve conversion, yet too low-priced to pay for human sales reps! Escape by either stripping product friction down to true self-serve OR expanding offer scope/packaging upmarket to enterprise ACV.
+   - **Low ACV (`<$1,000/yr`):** Must use near-zero-touch channels (PLG self-serve, organic SEO, viral loops, marketplace wedges). Direct outbound reps are mathematically insolvent here.
+   - **Mid-Market ACV (`$5,000–$50,000/yr`):** Inside sales, Product-Led Sales (PLS), targeted inbound/outbound, structured channel partners.
+   - **Enterprise ACV (`$50,000–$500,000+/yr`):** Direct field sales, solution engineering, executive sponsorships, strategic alliances.
+   - **The ARPU–CAC Danger Zone (typically `~$1,500–$5,000/yr` with high buyer complexity):** Too complex for self-serve conversion, yet too low-priced to pay for human sales reps! Escape by either stripping product friction down to true self-serve OR expanding offer scope/packaging upmarket to enterprise ACV.
 4. **Model–Market Fit:** Target addressable cluster count × ACV × realistic capture share must support the venture's target economic scale (`G-BMA`, `J-CAP`).
 
 ---
@@ -79,7 +79,7 @@ Commercial scalability fails whenever market, product, channel, and business mod
 | Dimension | Pure Product-Led Growth (PLG) | Traditional Sales-Led Growth (SLG) | Hybrid / Product-Led Sales (PLS) | Partner / Ecosystem Channel |
 |---|---|---|---|---|
 | **Primary Engine** | Self-serve trial/freemium product experience. | Consultative human sales navigating multi-stakeholder risk. | Self-serve bottom-up **land** + data-triggered human **expand**. | Resellers, SI/consultancies, OEM/platform co-sell. |
-| **Ideal Complexity & ACV** | Intuitive UX, fast solo value, low–mid ACV. | High technical/compliance complexity, high ACV ($50k+). | Wide user footprint inside enterprise accounts ($10k–$250k+). | Fragmented geographies or trust-gated verticals. |
+| **Ideal Complexity & ACV** | Intuitive UX, fast solo value, low–mid ACV. | High technical/compliance complexity, high ACV (`$50k+`). | Wide user footprint inside enterprise accounts (`$10k–$250k+`). | Fragmented geographies or trust-gated verticals. |
 | **CAC & Margin Profile** | Lowest CAC; high R&D/UX investment. | High fixed S&M headcount; linear scaling unless productivity rises. | Balanced CAC; high sales efficiency via Product-Qualified Leads (PQLs). | Lower upfront CAC; **15%–40% margin share** / enablement overhead. |
 | **Primary Failure Mode** | Trial-user abandonment before Aha Moment; low freemium conversion (often 1%–5% vs. 10%–25% for qualified trials). | Unproven playbook, long stalled cycles, quota-miss churn. | Friction between self-serve users and pushy enterprise reps. | Partner apathy—partners rarely pioneer unproven products; they amplify already-validated pull. |
 
@@ -95,7 +95,7 @@ Aligning strictly with Report G's unit-economics definitions (`G-UEM`), GTM lead
 1. CAC Payback Period (Months):
    CAC Payback = Fully Loaded CAC / (Monthly ARPA × Gross Margin %)
 
-2. SaaS Magic Number (Scale Venture Partners — 1-Quarter Lagged Annualized Efficiency):
+2. SaaS Magic Number (Leckie / Scale Studio — 1-Quarter Lagged Annualized Efficiency):
    Magic Number = [(GAAP Subscription Revenue_Qt − GAAP Subscription Revenue_Qt−1) × 4] / S&M Spend_Qt−1
 
    Gross-Margin-Adjusted Magic Number = Magic Number × Gross Margin %
@@ -108,7 +108,7 @@ Aligning strictly with Report G's unit-economics definitions (`G-UEM`), GTM lead
 ```
 
 ### The Scale Efficiency Inflection ("Sales Efficiency Valley")
-Commercial efficiency frequently dips during the transition from early founder/adopter scale into broader institutional scale (commonly around $10M–$25M ARR in B2B SaaS): referral channels saturate, early adopters are exhausted, new sales hires require ramp time, and competition intensifies. Surviving this inflection requires disciplined RevOps telemetry, strict ICP enforcement, and expansion revenue from the existing base.
+Commercial efficiency frequently dips during the transition from early founder/adopter scale into broader institutional scale (commonly around `$10M–$25M` ARR in B2B SaaS): referral channels saturate, early adopters are exhausted, new sales hires require ramp time, and competition intensifies. Surviving this inflection requires disciplined RevOps telemetry, strict ICP enforcement, and expansion revenue from the existing base.
 
 ### Activation vs. Time-to-Value (TTV)
 - **Activation** is a mechanical milestone (*created account, imported CSV*).
@@ -159,7 +159,7 @@ Use predictive scoring and intent signals strictly as **triage prioritization ai
 
 ### Scenario 1: B2B SaaS Stuck in the ARPU–CAC Danger Zone
 - **Naive AI Response:** *"Your $250/month workflow tool has strong demos—hire three outbound SDRs and two Account Executives to scale outbound sales."*
-- **VFC-Governed Response (Activating `H-GTM` & `G-UEM`):** *"At $250/month ($3,000 ACV, ~$2,400 annual gross profit at 80% GM), an outbound SDR + AE team costing $15k–$25k per acquired logo violates **Channel–Model Fit**—you are trapped in the **ARPU–CAC Danger Zone** with a 6+ year payback! Pick one structural escape route: (a) strip onboarding friction and shift to **PLG / inbound self-serve** with CAC under $1,000, OR (b) bundle multi-team governance, integrations, and enterprise scope to lift ACV above $15,000–$25,000 before funding direct sales."*
+- **VFC-Governed Response (Activating `H-GTM` & `G-UEM`):** *"At `$250/month` (`$3,000` ACV, `~$2,400` annual gross profit at 80% GM), an outbound SDR + AE team costing `$15k–$25k` per acquired logo violates **Channel–Model Fit**—you are trapped in the **ARPU–CAC Danger Zone** with a 6+ year payback! Pick one structural escape route: (a) strip onboarding friction and shift to **PLG / inbound self-serve** with CAC under `$1,000`, OR (b) bundle multi-team governance, integrations, and enterprise scope to lift ACV above `$15,000–$25,000` before funding direct sales."*
 
 ### Scenario 2: High Sales Pipeline with Chronic "Quarter-End Slippage"
 - **Naive AI Response:** *"Offer a 25% end-of-quarter discount and increase follow-up cadence to create urgency and close stalled deals."*
@@ -208,7 +208,7 @@ Report H gives the canon its **commercial conversion and expansion architecture 
 - Dixon, M., & McKenna, T. (2022). *The JOLT Effect: How High Performers Overcome Customer Indecision*. Portfolio/Penguin.
 - Sharp, B. (2010). *How Brands Grow: What Marketers Don't Know*. Oxford University Press; and Dawes, J. (2021). *The 95:5 Rule* (Ehrenberg-Bass Institute / LinkedIn B2B Institute).
 - Chen, A. (2012). "The Law of Shitty Clickthroughs"; and (2021) *The Cold Start Problem*. HarperBusiness.
-- Leckie, L. (Scale Venture Partners). "The SaaS Magic Number" & Scale Studio Benchmarks.
+- Leckie, L. (2008). "The SaaS Magic Number." *Hummer Winblad Venture Partners* (later expanded in Scale Venture Partners' *Scale Studio* benchmarks by R. O'Driscoll et al.).
 - Weinberg, G., & Mares, J. (2015). *Traction: How Any Startup Can Achieve Explosive Customer Growth*. Portfolio.
 - Bush, W. (2019). *Product-Led Growth: How to Build a Product That Sells Itself*. Product-Led Institute.
-- Kazanjy, P. (2020). *Founding Sales: The Early-Stage Go-to-Market Handbook*. Atrium.
+- Kazanjy, P. (2020). *Founding Sales: The Early-Stage Go-to-Market Handbook*. Self-published (distributed via Holloway).

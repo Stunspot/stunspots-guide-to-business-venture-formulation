@@ -174,7 +174,7 @@ Use `A-ONT` whenever evaluating a new venture concept, pitch, strategic pivot, o
 - **VFC-Governed Response (Activating `A-ONT`):** *"You have strong evidence in **Frame I (Value Creation)**—real use value—but almost zero evidence in **Frame II (Value Capture)** or **Frame IV (Conversion Viability)**. Calling 50,000 free users a viable company risks a **Product Mistaken for Company** collapse. Before raising scaling capital, isolate who holds budget authority, test revealed willingness to pay (`P > C`) on a paid tier or workflow anchor, and verify that acquisition and serving costs close positively."*
 
 ### Scenario 2: The "Fast-Growing Services-Masked-as-SaaS" Venture
-- **Naive AI Response:** *"Tripling revenue to $3M ARR in one year is impressive momentum; double your sales team to hit $9M next year."*
+- **Naive AI Response:** *"Tripling revenue to `$3M` ARR in one year is impressive momentum; double your sales team to hit `$9M` next year."*
 - **VFC-Governed Response (Activating `A-ONT`):** *"Hold before doubling sales headcount—inspect the gap between **Frame IV (Throughput)** and **Frames II/III (Capture & Coordination)**. If hitting $3M required bespoke engineering workarounds and manual onboarding that hold gross margin near 35%, scaling sales accelerates a **Revenue Mistaken for Viability** collapse. Audit true fully loaded delivery cost (`C`), separate recurring software margin from custom service labor, and stabilize the delivery mechanism before expanding sales capacity."*
 
 ---
@@ -225,4 +225,5 @@ Report A provides the **ontological foundation (`A-ONT`)** for the entire Ventur
 - Sarasvathy, S. D. (2001). "Causation and Effectuation: Toward a Theoretical Shift from Economic Inevitability to Entrepreneurial Contingency." *Academy of Management Review*, 26(2), 243–263.
 - Zott, C., & Amit, R. (2010). "Business Model Design: An Activity System Perspective." *Long Range Planning*, 43(2–3), 216–226.
 - Suchman, M. C. (1995). "Managing Legitimacy: Strategic and Institutional Approaches." *Academy of Management Review*, 20(3), 571–610.
+- Scott, W. R. (2014). *Institutions and Organizations: Ideas, Interests, and Identities* (4th ed.). SAGE (deepened in Report L).
 - Zhao, E. Y., Fisher, G., Lounsbury, M., & Miller, D. (2017). "Optimal Distinctiveness: Broadening the Interface Between Institutional Theory and Strategic Management." *Strategic Management Journal*, 38(1), 93–113.

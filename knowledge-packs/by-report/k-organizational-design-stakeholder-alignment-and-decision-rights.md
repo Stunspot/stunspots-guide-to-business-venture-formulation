@@ -194,7 +194,7 @@ Report K gives the canon its **human coordination and decision-rights layer (`K-
 
 ## Primary Anchor Bibliography
 
-- Mintzberg, H. (1979). *The Structuring of Organizations*. Prentice-Hall; and (1983) *Structure in Fives*.
+- Mintzberg, H. (1979). *The Structuring of Organizations*. Prentice-Hall; and (1983) *Structure in Fives: Designing Effective Organizations*. Prentice-Hall.
 - Greiner, L. E. (1998). "Evolution and Revolution as Organizations Grow." *Harvard Business Review*, 76(3), 55–68 (orig. 1972).
 - Wasserman, N. (2012). *The Founder's Dilemmas: Anticipating and Avoiding the Pitfalls That Can Sink a Startup*. Princeton University Press.
 - Aghion, P., & Tirole, J. (1997). "Formal and Real Authority in Organizations." *Journal of Political Economy*, 105(1), 1–29.

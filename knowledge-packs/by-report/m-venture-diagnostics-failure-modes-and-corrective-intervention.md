@@ -199,7 +199,7 @@ Report M gives the Venture Formulation Canon its **clinical pathology and triage
 ## Primary Anchor Bibliography
 
 - Vaughan, D. (1996). *The Challenger Launch Decision: Risky Technology, Culture, and Deviance at NASA*. University of Chicago Press.
-- Pollman, E. (2023). "Startup Failure." *Duke Law Journal*, 73(2), 327–405.
+- Pollman, E. (2023). "Startup Failure." *Duke Law Journal*, 73(2), 327–386.
 - Eisenmann, T. (2021). *Why Startups Fail: A New Roadmap for Entrepreneurial Success*. Currency.
 - Altman, E. I. (1968). "Financial Ratios, Discriminant Analysis and the Prediction of Corporate Bankruptcy." *Journal of Finance*, 23(4), 589–609; and Altman, E. I., & Hotchkiss, E. (2006) *Corporate Financial Distress and Bankruptcy* (3rd ed., including Z''-Score). Wiley.
 - Graham, P. (2015). "Default Alive or Default Dead?" *Paul Graham Essays*.

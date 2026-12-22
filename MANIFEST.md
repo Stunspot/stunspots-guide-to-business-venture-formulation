@@ -61,6 +61,15 @@ Public canon reconciliation pass: 2026-12-22 (v1.1)
 - `docs/assets/brand/` (`coldwire-bg.jpg`, `pages-hero.png`, `readme-hero.jpg`, `readme-hero.png`, `social-preview.jpg`, `social-preview.png`)
 - `knowledge-packs/README.md`
 
+## Repository Automation & Issue Templates (`.github/`)
+
+- `.github/ISSUE_TEMPLATE/broken-link-or-file-issue.yml`
+- `.github/ISSUE_TEMPLATE/config.yml`
+- `.github/ISSUE_TEMPLATE/source-quality-or-citation-note.yml`
+- `.github/ISSUE_TEMPLATE/typo-or-clarity-fix.yml`
+- `.github/pull_request_template.md`
+- `.github/workflows/line-ending-policy.yml`
+
 ## Source Reports (`knowledge-packs/by-report/`)
 
 - `A` — *A. Venture Ontology and Enterprise Reality* → `knowledge-packs/by-report/a-venture-ontology-and-enterprise-reality.md`

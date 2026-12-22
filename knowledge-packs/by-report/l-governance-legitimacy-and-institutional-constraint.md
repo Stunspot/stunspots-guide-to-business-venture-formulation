@@ -203,7 +203,7 @@ Report L gives the canon its **institutional admissibility and debt-control laye
 - Suchman, M. C. (1995). "Managing Legitimacy: Strategic and Institutional Approaches." *Academy of Management Review*, 20(3), 571–610.
 - Mitchell, R. K., Agle, B. R., & Wood, D. J. (1997). "Toward a Theory of Stakeholder Identification and Salience." *Academy of Management Review*, 22(4), 853–886.
 - Pollman, E., & Barry, J. M. (2017). "Regulatory Entrepreneurship." *Southern California Law Review*, 90(3), 383–448.
-- Delaware Court of Chancery & Supreme Court Precedents: *In re Caremark International Inc. Derivative Litigation*, 698 A.2d 959 (Del. Ch. 1996); *eBay Domestic Holdings, Inc. v. Newmark*, 16 A.3d 1 (Del. Ch. 2010); *Marchand v. Barnhill*, 212 A.3d 805 (Del. 2019).
+- Delaware Court of Chancery & Supreme Court Precedents: *Revlon, Inc. v. MacAndrews & Forbes Holdings, Inc.*, 506 A.2d 173 (Del. 1986); *In re Caremark International Inc. Derivative Litigation*, 698 A.2d 959 (Del. Ch. 1996); *eBay Domestic Holdings, Inc. v. Newmark*, 16 A.3d 1 (Del. Ch. 2010); *Marchand v. Barnhill*, 212 A.3d 805 (Del. 2019).
 - National Institute of Standards and Technology (NIST) (2024). *Cybersecurity Framework (CSF) 2.0*; and (2023) *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*.
 - European Union (2016). *General Data Protection Regulation (GDPR)*, Regulation (EU) 2016/679.
 - European Union (2024). *Artificial Intelligence Act (EU AI Act)*, Regulation (EU) 2024/1689.
