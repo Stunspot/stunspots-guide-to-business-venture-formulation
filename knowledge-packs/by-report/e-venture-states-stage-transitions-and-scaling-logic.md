@@ -108,7 +108,7 @@ At every formal stage review, leadership has exactly five disciplined moves—ne
 
 | Field | Format / Values | Example |
 |---|---|---|
-| `declared_vs_actual_state` | Funding/narrative label vs. empirically verified State (`0`–`5`) | `"Declared: Series A Scaling | Actual: State 1.5 (Pre-PMF — 6-mo retention still falling to 28%)"` |
+| `declared_vs_actual_state` | Funding/narrative label vs. empirically verified State (`0`–`5`) | `"Declared: Series A Scaling; Actual: State 1.5 (Pre-PMF — 6-mo retention still falling to 28%)"` |
 | `active_regime` | `Search` \| `Transition_Bridge` \| `Execution_Scaling` \| `Institutional` | `Search (do NOT authorize Execution burn)` |
 | `dimensional_sync_audit` | Sync status across `Demand / Product / GTM / Org / Capital` | `"Capital & GTM (State 3 spend) severely ahead of Demand & Retention (State 1.5)"` |
 | `unproven_exit_criteria` | Exact missing gates required to advance | `"1. Asymptotic 12-mo retention >75%; 2. Non-founder sales close rate >15%; 3. Payback <15 mos"` |

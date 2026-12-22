@@ -33,7 +33,7 @@ Market concentration is commonly tracked via top-firm Concentration Ratios (`CR_
 | **Perfect / Commodity Competition** | Highly fragmented; minimal entry barriers; undifferentiated output. | None (Price Taker). | Horizontal firm demand curve; `Price = Marginal Revenue = Marginal Cost`; zero long-run economic profit. |
 | **Monopolistic Competition** | Fragmented; low–moderate barriers; differentiated offers. | Local / Moderate. | Differentiation creates pockets of pricing power, but free entry erodes excess rents over time. |
 | **Oligopoly** | High concentration; steep scale, capital, or regulatory barriers. | High (Interdependent). | Strategic game-theoretic rivalry (Tirole); high margins when capacity and differentiation discipline price wars. |
-| **Monopoly / Dominant Standard** | Single dominant supplier or standard; prohibitive barriers. | Highest (Bounded by substitutes & regulators). | Output chosen where `MR = MC`; price read from demand curve (`Lerner Index: (P − MC) / P = −1 / ε_d = 1 / |ε_d|`). |
+| **Monopoly / Dominant Standard** | Single dominant supplier or standard; prohibitive barriers. | Highest (Bounded by substitutes & regulators). | Output chosen where `MR = MC`; price read from demand curve (`Lerner Index: (P − MC) / P = −1 / ε_d = 1 / abs(ε_d)`). |
 
 ### Boundary Fluidity
 Market boundaries are rarely static. **Diversifying entrants** leverage adjacent customer relationships, balance sheets, or distribution platforms to invade neighboring categories—collapsing margins for single-product specialists whose boundaries assumed old channel silos.

@@ -141,7 +141,7 @@ Any numerator factor near zero collapses conversion; lowering denominator Switch
 
 | Field | Format / Values | Example |
 |---|---|---|
-| `target_job_and_stage` | Linked `D-JTBD` job + `E-STG` state | `"Eliminate 3PL billing overcharges | State 2 (PMF)"` |
+| `target_job_and_stage` | Linked `D-JTBD` job + `E-STG` state | `"Eliminate 3PL billing overcharges; State 2 (PMF)"` |
 | `scope_level` | `Minimal_Functional_Unit` \| `Whole_Product` \| `Multi-Product_Suite` | `Minimal_Functional_Unit → closing Whole Product SSO/audit gaps` |
 | `value_stack_delta` | Quantified Functional + Emotional + Social outcome | `"Recovers 2–4% freight leakage in <10 min/mo; eliminates CFO variance surprises"` |
 | `packaging_structure` | `Single_Core` \| `Pure_Bundle` \| `Mixed_Bundle_Tiered` | `Core historical audit wedge → tiered annual platform subscription` |
