@@ -1,3 +1,45 @@
+---
+type: Reference
+title: "D. Customer Reality, Demand Formation, and Opportunity Intelligence"
+description: "Grounds demand in bounded rationality, problem intensity, buying-committee topology, Jobs-to-be-Done Four Forces, workarounds, and Mom Test sacrifice signals (D-DEM, D-JTBD)."
+tags:
+  - venture-formulation
+  - enterprise-systems
+  - customer
+  - reality
+  - demand
+  - formation
+  - d-dem
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-venture-ontology-and-enterprise-reality.md"
+    title: "A. Venture Ontology and Enterprise Reality"
+  - id: canon-b-asm
+    resource: "/b-operational-epistemology-and-decision-logic.md"
+    title: "B. Operational Epistemology and Decision Logic"
+  - id: canon-c-mkt
+    resource: "/c-market-structure-power-and-strategic-environment.md"
+    title: "C. Market Structure, Power, and Strategic Environment"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039191"
+    title: "Stunspot's Guide to Business Venture Formulation (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report D (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Business Venture Formulation"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "D"
+x-cd-artifact-id: "D-DEM"
+x-cd-volume: "Volume 1. A-E — Foundational Reality Layers"
+---
 # D. Customer Reality, Demand Formation, and Opportunity Intelligence
 
 ## 1. Abstract
@@ -8,9 +50,9 @@ Report D grounds the Venture Formulation Canon in **customer reality as an obser
 
 ## 2. Inherited Foundations from Reports A–C
 
-- **From Report A (`A-ONT`):** Customer reality defines the **Willingness to Pay (WTP)** upper bound inside Frame I (Value Creation); without genuine struggle, `WTP − SOC` collapses.
-- **From Report B (`B-ASM` / `B-EVD`):** Behavioral demand sits at **Layer 1** of the assumption stack. Stated interest is Tier 0 noise; only observed sacrifice (Tier 2–4) warrants commitment.
-- **From Report C (`C-MKT`):** External market structure governs competitive ceilings and switching barriers; Report D explains the *human and organizational forces* driving customers to stay put or switch across those barriers.
+- **From [Report A](./a-venture-ontology-and-enterprise-reality.md) (`A-ONT`):** Customer reality defines the **Willingness to Pay (WTP)** upper bound inside Frame I (Value Creation); without genuine struggle, `WTP − SOC` collapses.
+- **From [Report B](./b-operational-epistemology-and-decision-logic.md) (`B-ASM` / `B-EVD`):** Behavioral demand sits at **Layer 1** of the assumption stack. Stated interest is Tier 0 noise; only observed sacrifice (Tier 2–4) warrants commitment.
+- **From [Report C](./c-market-structure-power-and-strategic-environment.md) (`C-MKT`):** External market structure governs competitive ceilings and switching barriers; Report D explains the *human and organizational forces* driving customers to stay put or switch across those barriers.
 
 ---
 
@@ -107,7 +149,7 @@ Real competition is defined by what the customer hires *instead* to perform the 
 
 ## 8. Economic Seriousness vs. Phantom Opportunity
 
-Demand is verified by **Willingness to Sacrifice (WTS)**—what the customer actually gives up (budget reallocation, time, workflow disruption, reputational endorsement, retiring a legacy tool)—aligned strictly with Report B's Evidence Ladder (`Tier 0`–`Tier 4`):
+Demand is verified by **Willingness to Sacrifice (WTS)**—what the customer actually gives up (budget reallocation, time, workflow disruption, reputational endorsement, retiring a legacy tool)—aligned strictly with [Report B](./b-operational-epistemology-and-decision-logic.md)'s Evidence Ladder (`Tier 0`–`Tier 4`):
 
 | Signal Class | Observed Behavior | Demand Diagnostic Verdict |
 |---|---|---|
@@ -180,10 +222,10 @@ To strip politeness and confirmation bias from customer discovery:
 ## 12. Boundary Discipline
 
 Report D establishes **what real demand exists, who feels and pays for it, and what forces govern switching**. It stops cleanly before:
-- **Which venture stage that demand qualifies the business for** → Report E (*Venture States & Scaling Logic*).
-- **How the offer is scoped, packaged, and positioned to win comparison** → Report F (*Offer Architecture & Positioning*).
-- **Pricing economics, margins, and unit-economic capture** → Report G (*Business Model Architecture*).
-- **Commercial acquisition channels and sales motions** → Report H (*Go-to-Market Architecture*).
+- **Which venture stage that demand qualifies the business for** → [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md) (*Venture States & Scaling Logic*).
+- **How the offer is scoped, packaged, and positioned to win comparison** → [Report F](./f-offer-architecture-positioning-and-category-design.md) (*Offer Architecture & Positioning*).
+- **Pricing economics, margins, and unit-economic capture** → [Report G](./g-business-model-architecture-and-economic-capture.md) (*Business Model Architecture*).
+- **Commercial acquisition channels and sales motions** → [Report H](./h-go-to-market-architecture-and-commercial-motion.md) (*Go-to-Market Architecture*).
 
 ---
 
@@ -208,7 +250,7 @@ Report D establishes **what real demand exists, who feels and pays for it, and w
 
 ## 15. What Report D Gives the Canon
 
-Report D provides the **demand substrate (`D-DEM` + `D-JTBD`)** that anchors offer scoping, positioning, pricing, and GTM across Volume 2. Report E now closes **Volume 1 (Foundational Reality Layers)** by defining **Venture States, Stage Transitions, and Scaling Logic**—governing how an enterprise progresses safely from raw discovery to institutional scale without committing premature scaling suicide.
+Report D provides the **demand substrate (`D-DEM` + `D-JTBD`)** that anchors offer scoping, positioning, pricing, and GTM across Volume 2. [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md) now closes **Volume 1 (Foundational Reality Layers)** by defining **Venture States, Stage Transitions, and Scaling Logic**—governing how an enterprise progresses safely from raw discovery to institutional scale without committing premature scaling suicide.
 
 ---
 

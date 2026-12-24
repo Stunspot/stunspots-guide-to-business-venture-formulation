@@ -1,17 +1,68 @@
+---
+type: Reference
+title: "G. Business Model Architecture and Economic Capture"
+description: "Defines value configurations, pricing-to-value alignment, honest unit economics (Gross-Churn + discount LTV, Payback, AI vs. SaaS COGS), Cash Conversion Cycle, leakage controls, and moat durability (G-BMA, G-UEM)."
+tags:
+  - venture-formulation
+  - enterprise-systems
+  - business
+  - architecture
+  - economic
+  - capture
+  - g-bma
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-venture-ontology-and-enterprise-reality.md"
+    title: "A. Venture Ontology and Enterprise Reality"
+  - id: canon-b-asm
+    resource: "/b-operational-epistemology-and-decision-logic.md"
+    title: "B. Operational Epistemology and Decision Logic"
+  - id: canon-c-mkt
+    resource: "/c-market-structure-power-and-strategic-environment.md"
+    title: "C. Market Structure, Power, and Strategic Environment"
+  - id: canon-d-dem
+    resource: "/d-customer-reality-demand-formation-and-opportunity-intelligence.md"
+    title: "D. Customer Reality, Demand Formation, and Opportunity Intelligence"
+  - id: canon-e-stg
+    resource: "/e-venture-states-stage-transitions-and-scaling-logic.md"
+    title: "E. Venture States, Stage Transitions, and Scaling Logic"
+  - id: canon-f-ofr
+    resource: "/f-offer-architecture-positioning-and-category-design.md"
+    title: "F. Offer Architecture, Positioning, and Category Design"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039191"
+    title: "Stunspot's Guide to Business Venture Formulation (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report G (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Business Venture Formulation"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "G"
+x-cd-artifact-id: "G-BMA"
+x-cd-volume: "Volume 2. F-K — Core Operating Domains"
+---
 # G. Business Model Architecture and Economic Capture
 
 ## 1. Abstract
 
-Report G establishes the **economic engine** of the Venture Formulation Canon. Many ventures achieve real customer utility (Report D) and sharp positioning (Report F) yet fail catastrophically because their business model cannot convert created value into durable, cash-generating margin. Synthesizing value-based strategy (Brandenburger & Stuart), business-model configurations (Stabell & Fjeldstad; Osterwalder & Pigneur), managerial unit economics, operating leverage, Cash Conversion Cycle dynamics, revenue-leakage controls, and moat-backed margin protection (inheriting `C-PWR`), Report G formalizes exact financial equations—including crucial unit-economics guardrails against LTV division-by-zero errors and unallocated COGS illusions—so operators and AI assistants audit economic viability without spreadsheet theater.
+Report G establishes the **economic engine** of the Venture Formulation Canon. Many ventures achieve real customer utility ([Report D](./d-customer-reality-demand-formation-and-opportunity-intelligence.md)) and sharp positioning ([Report F](./f-offer-architecture-positioning-and-category-design.md)) yet fail catastrophically because their business model cannot convert created value into durable, cash-generating margin. Synthesizing value-based strategy (Brandenburger & Stuart), business-model configurations (Stabell & Fjeldstad; Osterwalder & Pigneur), managerial unit economics, operating leverage, Cash Conversion Cycle dynamics, revenue-leakage controls, and moat-backed margin protection (inheriting `C-PWR`), Report G formalizes exact financial equations—including crucial unit-economics guardrails against LTV division-by-zero errors and unallocated COGS illusions—so operators and AI assistants audit economic viability without spreadsheet theater.
 
 ---
 
 ## 2. Inherited Foundations from Reports A–F
 
-- **From Report A (`A-ONT`):** Inherits the exact economic identity `Total Value Created = WTP − SOC = (WTP − P) + (P − C) + (C − SOC)` and `Firm Capture Ratio = (P − C) / (WTP − SOC)`. Value creation is positive-sum; value capture determines enterprise survival.
-- **From Report C (`C-MKT` / `C-PWR`):** Inherits market pricing-power bounds, `DOL = Contribution Margin / EBIT`, cross-elasticity ceilings, and Helmer's 7 Powers as the structural guardrails protecting long-run margins.
-- **From Report E (`E-STG`):** Unit economics must turn structurally positive on core cohorts *before* scaling fixed acquisition and delivery spend (States 3–4).
-- **From Report F (`F-OFR` / `F-POS`):** Offer packaging, bundling, and category framing determine the price anchor and comparison budget pool (software budget vs. labor budget vs. capital budget).
+- **From [Report A](./a-venture-ontology-and-enterprise-reality.md) (`A-ONT`):** Inherits the exact economic identity `Total Value Created = WTP − SOC = (WTP − P) + (P − C) + (C − SOC)` and `Firm Capture Ratio = (P − C) / (WTP − SOC)`. Value creation is positive-sum; value capture determines enterprise survival.
+- **From [Report C](./c-market-structure-power-and-strategic-environment.md) (`C-MKT` / `C-PWR`):** Inherits market pricing-power bounds, `DOL = Contribution Margin / EBIT`, cross-elasticity ceilings, and Helmer's 7 Powers as the structural guardrails protecting long-run margins.
+- **From [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md) (`E-STG`):** Unit economics must turn structurally positive on core cohorts *before* scaling fixed acquisition and delivery spend (States 3–4).
+- **From [Report F](./f-offer-architecture-positioning-and-category-design.md) (`F-OFR` / `F-POS`):** Offer packaging, bundling, and category framing determine the price anchor and comparison budget pool (software budget vs. labor budget vs. capital budget).
 
 ---
 
@@ -103,7 +154,7 @@ Unit economics tests whether acquiring and serving one marginal customer generat
 | **Gross Revenue Retention (GRR)** | `≥ 85%–90%` (B2B Enterprise); `≥ 75%–85%` (SMB). | Low GRR cannot be hidden forever by expansion; indicates shaky core fit. |
 
 ### Operating Leverage (`DOL`) and Diseconomies of Complexity
-Inheriting Report C's exact identity (`DOL = Contribution Margin / EBIT`), high fixed-cost leverage amplifies EBIT rapidly past break-even—**until complexity costs strike**. When rapid growth outpaces systems and coordination, **diseconomies of scale** (bureaucratic layers, rework, exceptions, coordination drag) convert supposedly fixed overhead into runaway step-fixed expenses.
+Inheriting [Report C](./c-market-structure-power-and-strategic-environment.md)'s exact identity (`DOL = Contribution Margin / EBIT`), high fixed-cost leverage amplifies EBIT rapidly past break-even—**until complexity costs strike**. When rapid growth outpaces systems and coordination, **diseconomies of scale** (bureaucratic layers, rework, exceptions, coordination drag) convert supposedly fixed overhead into runaway step-fixed expenses.
 
 ---
 
@@ -196,10 +247,10 @@ Audit how the business model actively **compiles** margin into Power rather than
 ## 12. Boundary Discipline
 
 Report G governs **value configuration, monetization logic, pricing metrics, cost structure, unit economics, working capital, and margin durability**. It hands off cleanly to:
-- **Customer acquisition channels, sales motions, Magic Number, and retention execution** → Report H (*Go-to-Market Architecture*).
-- **Delivery capacity, queueing bottlenecks, and production operations** → Report I (*Operating Model*).
-- **Equity/debt financing instruments, dilution, Burn Multiple, and resource assembly** → Report J (*Capital Strategy*).
-- **Financial distress diagnostics and turnaround triage** → Report M (*Venture Diagnostics*).
+- **Customer acquisition channels, sales motions, Magic Number, and retention execution** → [Report H](./h-go-to-market-architecture-and-commercial-motion.md) (*Go-to-Market Architecture*).
+- **Delivery capacity, queueing bottlenecks, and production operations** → [Report I](./i-operating-model-delivery-systems-and-capability-design.md) (*Operating Model*).
+- **Equity/debt financing instruments, dilution, Burn Multiple, and resource assembly** → [Report J](./j-capital-strategy-resource-assembly-and-strategic-resourcing.md) (*Capital Strategy*).
+- **Financial distress diagnostics and turnaround triage** → [Report M](./m-venture-diagnostics-failure-modes-and-corrective-intervention.md) (*Venture Diagnostics*).
 
 ---
 
@@ -224,7 +275,7 @@ Report G governs **value configuration, monetization logic, pricing metrics, cos
 
 ## 15. What Report G Gives the Canon
 
-Report G gives the canon its **economic-capture and unit-economics engine (`G-BMA` + `G-UEM`)**, converting offer value into honest financial physics. Report H next designs **Go-to-Market Architecture and Commercial Motion**—how attention, channels, sales motions, onboarding velocity, and expansion loops convert that economic model into repeatable commercial throughput.
+Report G gives the canon its **economic-capture and unit-economics engine (`G-BMA` + `G-UEM`)**, converting offer value into honest financial physics. [Report H](./h-go-to-market-architecture-and-commercial-motion.md) next designs **Go-to-Market Architecture and Commercial Motion**—how attention, channels, sales motions, onboarding velocity, and expansion loops convert that economic model into repeatable commercial throughput.
 
 ---
 

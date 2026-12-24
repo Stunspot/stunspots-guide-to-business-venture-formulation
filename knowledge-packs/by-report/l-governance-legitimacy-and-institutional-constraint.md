@@ -1,3 +1,69 @@
+---
+type: Reference
+title: "L. Governance, Legitimacy, and Institutional Constraint"
+description: "Governs regulative/normative/cognitive admissibility, Delaware fiduciary & Caremark oversight accuracy, IP/AI ownership hygiene, security-by-design, Social License to Operate, and compounding Institutional Debt (L-IAR)."
+tags:
+  - venture-formulation
+  - enterprise-systems
+  - governance
+  - legitimacy
+  - institutional
+  - constraint
+  - l-iar
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-venture-ontology-and-enterprise-reality.md"
+    title: "A. Venture Ontology and Enterprise Reality"
+  - id: canon-b-asm
+    resource: "/b-operational-epistemology-and-decision-logic.md"
+    title: "B. Operational Epistemology and Decision Logic"
+  - id: canon-c-mkt
+    resource: "/c-market-structure-power-and-strategic-environment.md"
+    title: "C. Market Structure, Power, and Strategic Environment"
+  - id: canon-d-dem
+    resource: "/d-customer-reality-demand-formation-and-opportunity-intelligence.md"
+    title: "D. Customer Reality, Demand Formation, and Opportunity Intelligence"
+  - id: canon-e-stg
+    resource: "/e-venture-states-stage-transitions-and-scaling-logic.md"
+    title: "E. Venture States, Stage Transitions, and Scaling Logic"
+  - id: canon-f-ofr
+    resource: "/f-offer-architecture-positioning-and-category-design.md"
+    title: "F. Offer Architecture, Positioning, and Category Design"
+  - id: canon-g-bma
+    resource: "/g-business-model-architecture-and-economic-capture.md"
+    title: "G. Business Model Architecture and Economic Capture"
+  - id: canon-h-gtm
+    resource: "/h-go-to-market-architecture-and-commercial-motion.md"
+    title: "H. Go-to-Market Architecture and Commercial Motion"
+  - id: canon-i-opm
+    resource: "/i-operating-model-delivery-systems-and-capability-design.md"
+    title: "I. Operating Model, Delivery Systems, and Capability Design"
+  - id: canon-j-cap
+    resource: "/j-capital-strategy-resource-assembly-and-strategic-resourcing.md"
+    title: "J. Capital Strategy, Resource Assembly, and Strategic Resourcing"
+  - id: canon-k-org
+    resource: "/k-organizational-design-stakeholder-alignment-and-decision-rights.md"
+    title: "K. Organizational Design, Stakeholder Alignment, and Decision Rights"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039191"
+    title: "Stunspot's Guide to Business Venture Formulation (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report L (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Business Venture Formulation"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "L"
+x-cd-artifact-id: "L-IAR"
+x-cd-volume: "Volume 3. L-N — Constraint, Legitimacy, and Control Layers"
+---
 # L. Governance, Legitimacy, and Institutional Constraint
 
 ## 1. Abstract
@@ -8,10 +74,10 @@ Report L opens **Volume 3 (Constraint, Legitimacy, and Control Layers: Reports L
 
 ## 2. Inherited Foundations from Volumes 1–2 (Reports A–K)
 
-- **From Report A (`A-ONT`):** Operationalizes **Frame V (Legitimacy-Seeking Institutional Actor)** and the legal boundary of **Frame III (Coordination System)**.
-- **From Report C (`C-MKT` / `C-PWR`):** Translates external regulatory barriers into concrete compliance engineering and regulatory-moat execution.
-- **From Report E (`E-STG`):** Institutional governance intensity scales with stage—State 1 requires clean incorporation, IP assignments, and basic privacy hygiene; State 3–5 enterprise/regulated scale requires audit-grade certifications, board oversight systems, and formal risk governance.
-- **From Report J (`J-CAP`) & Report K (`K-ORG`):** Cap tables, investor protective provisions, and internal decision rights operate inside the legal entity and fiduciary duties established here.
+- **From [Report A](./a-venture-ontology-and-enterprise-reality.md) (`A-ONT`):** Operationalizes **Frame V (Legitimacy-Seeking Institutional Actor)** and the legal boundary of **Frame III (Coordination System)**.
+- **From [Report C](./c-market-structure-power-and-strategic-environment.md) (`C-MKT` / `C-PWR`):** Translates external regulatory barriers into concrete compliance engineering and regulatory-moat execution.
+- **From [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md) (`E-STG`):** Institutional governance intensity scales with stage—State 1 requires clean incorporation, IP assignments, and basic privacy hygiene; State 3–5 enterprise/regulated scale requires audit-grade certifications, board oversight systems, and formal risk governance.
+- **From [Report J](./j-capital-strategy-resource-assembly-and-strategic-resourcing.md) (`J-CAP`) & [Report K](./k-organizational-design-stakeholder-alignment-and-decision-rights.md) (`K-ORG`):** Cap tables, investor protective provisions, and internal decision rights operate inside the legal entity and fiduciary duties established here.
 
 ---
 
@@ -165,9 +231,9 @@ Prioritize external and internal constituencies across three dynamic attributes�
 ## 14. Boundary Discipline
 
 Report L governs **legal entity architecture, fiduciary oversight, regulatory admissibility, security/privacy trust architecture, IP stewardship, ethics/SLO, and institutional debt**. It remains cleanly bounded from:
-- **Internal org charts, executive decision rights, and employee incentives** → Report K (*Organizational Design*).
-- **Forensic cross-layer pathology diagnosis and turnaround triage** → Report M (*Venture Diagnostics*).
-- **Ongoing operating metrics, review cadences, and unified execution controls** → Report N (*Execution Control*).
+- **Internal org charts, executive decision rights, and employee incentives** → [Report K](./k-organizational-design-stakeholder-alignment-and-decision-rights.md) (*Organizational Design*).
+- **Forensic cross-layer pathology diagnosis and turnaround triage** → [Report M](./m-venture-diagnostics-failure-modes-and-corrective-intervention.md) (*Venture Diagnostics*).
+- **Ongoing operating metrics, review cadences, and unified execution controls** → [Report N](./n-execution-control-measurement-systems-and-institutional-artifacts.md) (*Execution Control*).
 - **Specific jurisdictional legal/tax advice:** This doctrine equips models and founders to surface risks and ask sharper questions—it is **not** a substitute for licensed legal, tax, or compliance counsel.
 
 ---
@@ -193,7 +259,7 @@ Report L governs **legal entity architecture, fiduciary oversight, regulatory ad
 
 ## 17. What Report L Gives the Canon
 
-Report L gives the canon its **institutional admissibility and debt-control layer (`L-IAR`)**, ensuring ventures preserve legal standing, asset ownership, security integrity, and social permission as they scale. Report M next builds the **Venture Pathology Atlas (`M-DXR` / `M-TRG`)**—a cross-layer diagnostic and triage engine for identifying structural sickness across Reports A–L and intervening before collapse.
+Report L gives the canon its **institutional admissibility and debt-control layer (`L-IAR`)**, ensuring ventures preserve legal standing, asset ownership, security integrity, and social permission as they scale. [Report M](./m-venture-diagnostics-failure-modes-and-corrective-intervention.md) next builds the **Venture Pathology Atlas (`M-DXR` / `M-TRG`)**—a cross-layer diagnostic and triage engine for identifying structural sickness across Reports A–L and intervening before collapse.
 
 ---
 

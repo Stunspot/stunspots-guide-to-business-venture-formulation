@@ -1,18 +1,66 @@
+---
+type: Reference
+title: "F. Offer Architecture, Positioning, and Category Design"
+description: "Integrates problem-based offer scoping (Minimal Functional Unit vs. Whole Product), friction engineering, Dunford positioning, category strategy, and costly proof signals (F-OFR, F-POS)."
+tags:
+  - venture-formulation
+  - enterprise-systems
+  - offer
+  - architecture
+  - positioning
+  - category
+  - f-ofr
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-venture-ontology-and-enterprise-reality.md"
+    title: "A. Venture Ontology and Enterprise Reality"
+  - id: canon-b-asm
+    resource: "/b-operational-epistemology-and-decision-logic.md"
+    title: "B. Operational Epistemology and Decision Logic"
+  - id: canon-c-mkt
+    resource: "/c-market-structure-power-and-strategic-environment.md"
+    title: "C. Market Structure, Power, and Strategic Environment"
+  - id: canon-d-dem
+    resource: "/d-customer-reality-demand-formation-and-opportunity-intelligence.md"
+    title: "D. Customer Reality, Demand Formation, and Opportunity Intelligence"
+  - id: canon-e-stg
+    resource: "/e-venture-states-stage-transitions-and-scaling-logic.md"
+    title: "E. Venture States, Stage Transitions, and Scaling Logic"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039191"
+    title: "Stunspot's Guide to Business Venture Formulation (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report F (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Business Venture Formulation"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "F"
+x-cd-artifact-id: "F-OFR"
+x-cd-volume: "Volume 2. F-K — Core Operating Domains"
+---
 # F. Offer Architecture, Positioning, and Category Design
 
 ## 1. Abstract
 
-Report F opens **Volume 2 (Core Operating Domains: Reports F–K)** by bridging demand reality (Report D) and commercial capture (Reports G–H). It unifies two tightly coupled disciplines that fail whenever separated: **Offer Architecture**—translating a validated customer struggle into a precisely scoped, low-friction, packaged value system—and **Positioning & Category Design**—placing that offer inside the comparative mental frames, differentiation axes, and credible proof signals that make skeptical buyers understand and choose it over existing workarounds or rivals.
+Report F opens **Volume 2 (Core Operating Domains: Reports F–K)** by bridging demand reality ([Report D](./d-customer-reality-demand-formation-and-opportunity-intelligence.md)) and commercial capture (Reports G–H). It unifies two tightly coupled disciplines that fail whenever separated: **Offer Architecture**—translating a validated customer struggle into a precisely scoped, low-friction, packaged value system—and **Positioning & Category Design**—placing that offer inside the comparative mental frames, differentiation axes, and credible proof signals that make skeptical buyers understand and choose it over existing workarounds or rivals.
 
 ---
 
 ## 2. Inherited Foundations from Volume 1 (Reports A–E)
 
-- **From Report A (`A-ONT`):** An offer operationalizes Frame I (**Value Creation**: `WTP − SOC`) and Frame V (**Optimal Distinctiveness**: balancing category conformity with competitive differentiation).
-- **From Report B (`B-ASM` / `B-EVD`):** Offer and positioning hypotheses must be validated against revealed switching behavior (Tier 2–4), not internal message polish.
-- **From Report C (`C-MKT` / `C-PWR`):** Market structure, cross-elasticity, and switching barriers determine whether a differentiation axis creates durable pricing power or triggers instant commoditization.
-- **From Report D (`D-DEM` / `D-JTBD`):** Offer scope and positioning inherit directly from the customer's functional/emotional/social job, the Four Forces (`Push + Pull > Anxiety + Habit`), and the real hierarchy of substitutes (including manual workarounds and doing nothing).
-- **From Report E (`E-STG`):** Early states (State 1–2) demand a **Minimal Functional Unit** for one beachhead; crossing the Chasm (State 3) requires a **Whole Product** before attempting horizontal or multi-product expansion.
+- **From [Report A](./a-venture-ontology-and-enterprise-reality.md) (`A-ONT`):** An offer operationalizes Frame I (**Value Creation**: `WTP − SOC`) and Frame V (**Optimal Distinctiveness**: balancing category conformity with competitive differentiation).
+- **From [Report B](./b-operational-epistemology-and-decision-logic.md) (`B-ASM` / `B-EVD`):** Offer and positioning hypotheses must be validated against revealed switching behavior (Tier 2–4), not internal message polish.
+- **From [Report C](./c-market-structure-power-and-strategic-environment.md) (`C-MKT` / `C-PWR`):** Market structure, cross-elasticity, and switching barriers determine whether a differentiation axis creates durable pricing power or triggers instant commoditization.
+- **From [Report D](./d-customer-reality-demand-formation-and-opportunity-intelligence.md) (`D-DEM` / `D-JTBD`):** Offer scope and positioning inherit directly from the customer's functional/emotional/social job, the Four Forces (`Push + Pull > Anxiety + Habit`), and the real hierarchy of substitutes (including manual workarounds and doing nothing).
+- **From [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md) (`E-STG`):** Early states (State 1–2) demand a **Minimal Functional Unit** for one beachhead; crossing the Chasm (State 3) requires a **Whole Product** before attempting horizontal or multi-product expansion.
 
 ---
 
@@ -44,7 +92,7 @@ Effective scoping is strictly **problem-based** rather than feature-inventory-ba
 - **Over-Engineering vs. Under-Engineering:** Over-engineering ("just-in-case" features for hypothetical future segments) delays feedback and piles up permanent maintenance drag (**cost of inheritance**). Under-engineering core reliability, safety, or interoperability shifts defects downstream where remediation and trust repair cost orders of magnitude more.
 
 ### Engineering Out Adoption Friction and Packaging the Offer
-Because loss aversion weights switching downside roughly 2x against promised gain (Report D), offer architecture deliberately attacks **Anxiety** and **Habit**:
+Because loss aversion weights switching downside roughly 2x against promised gain ([Report D](./d-customer-reality-demand-formation-and-opportunity-intelligence.md)), offer architecture deliberately attacks **Anxiety** and **Habit**:
 - **Trialability & Sandboxes:** Read-only audits, interactive sandboxes, or scoped paid pilots that prove value on the buyer's real data before full cutover.
 - **Compatibility & Good Defaults:** Native connectors into existing systems of record and opinionated defaults that eliminate blank-page setup paralysis.
 - **Packaging & Bundling Mechanics:**
@@ -64,7 +112,7 @@ Positioning operates as a tightly coupled cross-functional chain—changing one 
 1. **Competitive Alternatives:** What target buyers would actually do if your offer vanished (manual spreadsheets, internal hires, status quo, legacy tools—*not* a curated slide of startups you admire).
 2. **Unique Attributes:** Concrete architectural, data, service, or business-model capabilities that those true alternatives lack.
 3. **Value (Customer Outcomes):** The measurable functional, emotional, or financial progress those unique attributes unlock for buyers.
-4. **Target Customer Characteristics:** The exact behavioral cluster (Report D) that cares intensely about that specific value right now.
+4. **Target Customer Characteristics:** The exact behavioral cluster ([Report D](./d-customer-reality-demand-formation-and-opportunity-intelligence.md)) that cares intensely about that specific value right now.
 5. **Market Category (Frame of Reference):** The mental container that immediately communicates what the offer is, who buys it, and what budget pool funds it.
 
 | Positioning Tradition | Core Insight | Operational Strength | Primary Failure Risk |
@@ -81,7 +129,7 @@ Differentiation selects **1–2 decisive comparison dimensions** where the ventu
 - **Speed / Throughput / Reliability:** Quantifiably faster cycle time or lower failure rate on a bottleneck workflow.
 - **Risk Reduction / Compliance / Assurance:** Eliminating audit, regulatory, or downtime downside in high-consequence arenas.
 - **Vertical Specialization:** Deep domain workflows, terminology, and integrations generalists cannot match without diluting their core.
-- **Economic / Business-Model Reframing:** Aligning exchange with outcomes or usage rather than punitive fixed overhead (connecting to Report G).
+- **Economic / Business-Model Reframing:** Aligning exchange with outcomes or usage rather than punitive fixed overhead (connecting to [Report G](./g-business-model-architecture-and-economic-capture.md)).
 - **Status / Craft / Trust Signaling:** High-integrity brand and execution where social job weight is decisive.
 
 **Design-to-Value (DtV) Discipline:** Concentrate engineering and operational cost aggressively on the 1–2 axes driving buyer selection (`WTP` drivers) while ruthlessly standardizing or simplifying low-salience attributes customers treat as table stakes.
@@ -188,9 +236,9 @@ Any numerator factor near zero collapses conversion; lowering denominator Switch
 ## 12. Boundary Discipline
 
 Report F governs **offer scoping, packaging, comparative positioning, category framing, and proof signaling**. It hands off cleanly to:
-- **Revenue models, pricing math, unit economics, and margin durability** → Report G (*Business Model Architecture*).
-- **Demand capture/creation, channel-model fit, sales motions, and retention engines** → Report H (*Go-to-Market Architecture*).
-- **Production workflows, capacity, and delivery reliability fulfilling the offer** → Report I (*Operating Model*).
+- **Revenue models, pricing math, unit economics, and margin durability** → [Report G](./g-business-model-architecture-and-economic-capture.md) (*Business Model Architecture*).
+- **Demand capture/creation, channel-model fit, sales motions, and retention engines** → [Report H](./h-go-to-market-architecture-and-commercial-motion.md) (*Go-to-Market Architecture*).
+- **Production workflows, capacity, and delivery reliability fulfilling the offer** → [Report I](./i-operating-model-delivery-systems-and-capability-design.md) (*Operating Model*).
 
 ---
 
@@ -215,7 +263,7 @@ Report F governs **offer scoping, packaging, comparative positioning, category f
 
 ## 15. What Report F Gives the Canon
 
-Report F gives the canon its **value-translation and comparative-placement engine (`F-OFR` + `F-POS`)**, ensuring that validated customer struggle becomes a legible, low-friction, credibly differentiated offer. Report G next builds the **Business Model Architecture**—converting that offer into durable pricing logic, rigorous unit economics, positive working capital, and protected margins.
+Report F gives the canon its **value-translation and comparative-placement engine (`F-OFR` + `F-POS`)**, ensuring that validated customer struggle becomes a legible, low-friction, credibly differentiated offer. [Report G](./g-business-model-architecture-and-economic-capture.md) next builds the **Business Model Architecture**—converting that offer into durable pricing logic, rigorous unit economics, positive working capital, and protected margins.
 
 ---
 

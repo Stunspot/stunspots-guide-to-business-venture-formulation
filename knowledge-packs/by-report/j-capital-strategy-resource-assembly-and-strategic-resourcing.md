@@ -1,3 +1,63 @@
+---
+type: Reference
+title: "J. Capital Strategy, Resource Assembly, and Strategic Resourcing"
+description: "Applies VRIO, TCE, and Build–Borrow–Buy–or–Bail boundaries alongside financing-instrument fit (bootstrapping, SAFEs, preferred equity, venture debt, RBF, project finance), Burn Multiple, and Default Alive discipline (J-CAP, J-RES)."
+tags:
+  - venture-formulation
+  - enterprise-systems
+  - capital
+  - strategy
+  - resource
+  - assembly
+  - j-cap
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-venture-ontology-and-enterprise-reality.md"
+    title: "A. Venture Ontology and Enterprise Reality"
+  - id: canon-b-asm
+    resource: "/b-operational-epistemology-and-decision-logic.md"
+    title: "B. Operational Epistemology and Decision Logic"
+  - id: canon-c-mkt
+    resource: "/c-market-structure-power-and-strategic-environment.md"
+    title: "C. Market Structure, Power, and Strategic Environment"
+  - id: canon-d-dem
+    resource: "/d-customer-reality-demand-formation-and-opportunity-intelligence.md"
+    title: "D. Customer Reality, Demand Formation, and Opportunity Intelligence"
+  - id: canon-e-stg
+    resource: "/e-venture-states-stage-transitions-and-scaling-logic.md"
+    title: "E. Venture States, Stage Transitions, and Scaling Logic"
+  - id: canon-f-ofr
+    resource: "/f-offer-architecture-positioning-and-category-design.md"
+    title: "F. Offer Architecture, Positioning, and Category Design"
+  - id: canon-g-bma
+    resource: "/g-business-model-architecture-and-economic-capture.md"
+    title: "G. Business Model Architecture and Economic Capture"
+  - id: canon-h-gtm
+    resource: "/h-go-to-market-architecture-and-commercial-motion.md"
+    title: "H. Go-to-Market Architecture and Commercial Motion"
+  - id: canon-i-opm
+    resource: "/i-operating-model-delivery-systems-and-capability-design.md"
+    title: "I. Operating Model, Delivery Systems, and Capability Design"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039191"
+    title: "Stunspot's Guide to Business Venture Formulation (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report J (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Business Venture Formulation"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "J"
+x-cd-artifact-id: "J-CAP"
+x-cd-volume: "Volume 2. F-K — Core Operating Domains"
+---
 # J. Capital Strategy, Resource Assembly, and Strategic Resourcing
 
 ## 1. Abstract
@@ -8,10 +68,10 @@ Report J establishes the **resource-assembly and capital-strategy doctrine** of 
 
 ## 2. Inherited Foundations from Reports A–I
 
-- **From Report A (`A-ONT`):** Resource assembly defines the enterprise's **boundary** (Frame III: Market vs. Hierarchy) and feeds inputs into **Frame IV (Conversion Mechanism)**.
-- **From Report B (`B-ASM`) & Report E (`E-STG`):** Capital is a staged real-options instrument—never raise or deploy State 4 scaling capital to subsidize unvalidated State 1–2 assumptions.
-- **From Report C (`C-MKT` / `C-PWR`):** Critical external dependencies (cloud, foundation models, exclusive suppliers, capital markets) create structural hold-up and valuation discounts unless actively diversified or internalized.
-- **From Report G (`G-UEM`) & Report I (`I-OPM`):** Unit payback, gross margin, Cash Conversion Cycle, and delivery bottlenecks dictate *how much* external capital is actually required—and whether growth funds itself or burns cash.
+- **From [Report A](./a-venture-ontology-and-enterprise-reality.md) (`A-ONT`):** Resource assembly defines the enterprise's **boundary** (Frame III: Market vs. Hierarchy) and feeds inputs into **Frame IV (Conversion Mechanism)**.
+- **From [Report B](./b-operational-epistemology-and-decision-logic.md) (`B-ASM`) & [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md) (`E-STG`):** Capital is a staged real-options instrument—never raise or deploy State 4 scaling capital to subsidize unvalidated State 1–2 assumptions.
+- **From [Report C](./c-market-structure-power-and-strategic-environment.md) (`C-MKT` / `C-PWR`):** Critical external dependencies (cloud, foundation models, exclusive suppliers, capital markets) create structural hold-up and valuation discounts unless actively diversified or internalized.
+- **From [Report G](./g-business-model-architecture-and-economic-capture.md) (`G-UEM`) & [Report I](./i-operating-model-delivery-systems-and-capability-design.md) (`I-OPM`):** Unit payback, gross margin, Cash Conversion Cycle, and delivery bottlenecks dictate *how much* external capital is actually required—and whether growth funds itself or burns cash.
 
 ---
 
@@ -165,10 +225,10 @@ Modern AI and cloud ventures face acute **third-party dependency risk** (single 
 ## 11. Boundary Discipline
 
 Report J governs **strategic resource classification, Build-Borrow-Buy-Bail boundaries, financing instrument fit, dilution/term mechanics, burn/runway discipline, and trigger-based resourcing**. It hands off cleanly to:
-- **Internal workflow throughput and capacity physics** → Report I (*Operating Model*).
-- **Role architecture, founder equity splits, decision rights, and stakeholder alignment** → Report K (*Organizational Design*).
-- **Legal entity choice, fiduciary duties, and IP chain-of-title** → Report L (*Governance & Legitimacy*).
-- **Execution dashboards, OP1/OP2 budgeting cadence, and variance controls** → Report N (*Execution Control*).
+- **Internal workflow throughput and capacity physics** → [Report I](./i-operating-model-delivery-systems-and-capability-design.md) (*Operating Model*).
+- **Role architecture, founder equity splits, decision rights, and stakeholder alignment** → [Report K](./k-organizational-design-stakeholder-alignment-and-decision-rights.md) (*Organizational Design*).
+- **Legal entity choice, fiduciary duties, and IP chain-of-title** → [Report L](./l-governance-legitimacy-and-institutional-constraint.md) (*Governance & Legitimacy*).
+- **Execution dashboards, OP1/OP2 budgeting cadence, and variance controls** → [Report N](./n-execution-control-measurement-systems-and-institutional-artifacts.md) (*Execution Control*).
 
 ---
 
@@ -193,7 +253,7 @@ Report J governs **strategic resource classification, Build-Borrow-Buy-Bail boun
 
 ## 14. What Report J Gives the Canon
 
-Report J gives the canon its **capital-fit and strategic-resourcing engine (`J-CAP` + `J-RES`)**, preventing both capital starvation and capital-induced premature scaling. Report K next closes **Volume 2 (Core Operating Domains)** by establishing **Organizational Design, Stakeholder Alignment, and Decision Rights**—ensuring the people assembled by Report J actually act as one coherent enterprise.
+Report J gives the canon its **capital-fit and strategic-resourcing engine (`J-CAP` + `J-RES`)**, preventing both capital starvation and capital-induced premature scaling. [Report K](./k-organizational-design-stakeholder-alignment-and-decision-rights.md) next closes **Volume 2 (Core Operating Domains)** by establishing **Organizational Design, Stakeholder Alignment, and Decision Rights**—ensuring the people assembled by Report J actually act as one coherent enterprise.
 
 ---
 

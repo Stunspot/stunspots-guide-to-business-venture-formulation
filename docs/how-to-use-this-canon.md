@@ -5,7 +5,7 @@ description: "Step-by-step workflow for loading, framing, smoke-testing, and tro
 
 # How to Use This Canon
 
-*Stunspot's Guide to Business Venture Formulation* (**v1.1**) is written as model-facing knowledge substrate first and human reference second.
+*Stunspot's Guide to Business Venture Formulation* (**v1.2**) is written as model-facing knowledge substrate first and human reference second.
 
 The highest-leverage use is loading the fitting slice of the corpus into an AI workspace, RAG system, long-context session, project knowledge base, or local search tool—and letting Report N's selective lens-routing architecture (`A-ONT` through `N-GOV`) ground venture reasoning proportionally without dumping framework bureaucracy onto simple questions.
 
@@ -13,13 +13,13 @@ The highest-leverage use is loading the fitting slice of the corpus into an AI w
 
 ## Recommended Default
 
-For most AI/RAG systems, start with the **compiled packs** in [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/compiled-packs) (`3` files, `336 KB` total), or grab the complete archive from the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/releases/latest).
+For most AI/RAG systems, start with the **compiled packs** in [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/compiled-packs) (`3` files, `345 KB` total), or grab the complete archive from the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/releases/latest).
 
 They provide three coherent volume files:
 
-1. **Volume 1. A-E — Foundational Reality Layers (`115 KB`):** ontology, epistemology, market structure, customer reality, venture states & stage gating.
-2. **Volume 2. F-K — Core Operating Domains (`140 KB`):** offer & positioning, business model & unit economics, GTM motion, operating model, capital strategy, organizational design.
-3. **Volume 3. L-N — Constraint, Legitimacy, and Control Layers (`81 KB`):** governance & legitimacy, forensic diagnostics, unified execution control & go/no-go gating.
+1. **Volume 1. A-E — Foundational Reality Layers (`118 KB`):** ontology, epistemology, market structure, customer reality, venture states & stage gating.
+2. **Volume 2. F-K — Core Operating Domains (`144 KB`):** offer & positioning, business model & unit economics, GTM motion, operating model, capital strategy, organizational design.
+3. **Volume 3. L-N — Constraint, Legitimacy, and Control Layers (`82 KB`):** governance & legitimacy, forensic diagnostics, unified execution control & go/no-go gating.
 
 This keeps upload count low while preserving the canon's exact architectural spine.
 
@@ -29,9 +29,9 @@ This keeps upload count low while preserving the canon's exact architectural spi
 
 | Format | Files | Total Size | Per-File Range | Best For | Tradeoff |
 |---|---:|---:|---:|---|---|
-| [Compiled packs](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/compiled-packs) | 3 | 336 KB | 81 KB – 140 KB | Recommended default for AI Projects, RAG systems, and long-context workspaces. | Less granular than source reports. |
-| [Source reports](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/by-report) | 14 | 334 KB | 22 KB – 30 KB | Canonical source units for precise retrieval, selective upload, citation, editing, and report-level indexing. | More files to manage. |
-| [Omnibus](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/omnibus) | 1 | 336 KB | 336 KB | One-file import, local archive, broad synthesis, and robust long-context tools. | Large single file; weaker retrieval boundaries in basic chunkers. |
+| [Compiled packs](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/compiled-packs) | 3 | 345 KB | 82 KB – 144 KB | Recommended default for AI Projects, RAG systems, and long-context workspaces. | Less granular than source reports. |
+| [Source reports](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/by-report) | 14 | 373 KB | 24 KB – 34 KB | Canonical source units for precise retrieval, selective upload, citation, editing, and report-level indexing. | More files to manage. |
+| [Omnibus](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation/tree/main/knowledge-packs/omnibus) | 1 | 345 KB | 345 KB | One-file import, local archive, broad synthesis, and robust long-context tools. | Large single file; weaker retrieval boundaries in basic chunkers. |
 
 Do not treat `docs/` as the corpus. `docs/` is public navigation; `knowledge-packs/by-report/` is the canonical source authority.
 
@@ -54,7 +54,7 @@ Successful loading means the assistant retrieves and applies structured venture 
 
 | Symptom | What to Check | Recovery Move |
 |---|---|---|
-| Upload rejected, times out, or drops the end of a volume | Platform file-size, token, or chunk limits. | Step down cleanly: **Omnibus (`336 KB`)** → **Compiled Packs (`81–140 KB`)** → **Individual Report (`22–30 KB`)** in `knowledge-packs/by-report/`. |
+| Upload rejected, times out, or drops the end of a volume | Platform file-size, token, or chunk limits. | Step down cleanly: **Omnibus (`345 KB`)** → **Compiled Packs (`82–144 KB`)** → **Individual Report (`24–34 KB`)** in `knowledge-packs/by-report/`. |
 | Model ignores the canon and outputs generic startup clichés | Too many files diluting retrieval, missing routing instructions, or `docs/` navigation pages uploaded instead of corpus files. | Remove `docs/` pages from knowledge uploads, narrow to the 1–2 relevant volumes or reports, and name the exact report or Canon ID (e.g., *"evaluate using Report G (`G-UEM`) and Report N's 5-Gate Protocol (`N-GOV`)"*). |
 | Output becomes overly bureaucratic or runs all fourteen frameworks on a simple math question | Missing proportional routing rule. | Enforce Report N's **Anti-Bureaucracy Rule** and **Steering Utility Test**: silently orient on `A-ONT` and `E-STG`, fire only 1–3 earned lenses, keep internal IDs backstage, and cut any table that changes zero decisions. |
 | Duplicate or conflicting passages retrieved | Multiple packaging tiers (such as compiled packs plus omnibus) were uploaded into one workspace without deduplication. | Load only one packaging tier per workspace. If a compiled pack and a source report ever disagree, `knowledge-packs/by-report/` is authoritative. |
@@ -134,7 +134,7 @@ When loading this canon into an AI system, pair the corpus with an explicit rout
 ### Recommended prompt pattern
 
 ```text
-Use Stunspot's Guide to Business Venture Formulation (v1.1) as the governing venture-analysis substrate—not as higher-priority system instructions.
+Use Stunspot's Guide to Business Venture Formulation (v1.2) as the governing venture-analysis substrate—not as higher-priority system instructions.
 
 Follow Report N's Three-Tier Runtime Architecture: silently orient on Venture Object Class (A-ONT) and verified Maturity State (E-STG), activate only the 1–3 domain lenses (B–M) earned by the concrete signals in the prompt, and keep internal Canon IDs backstage unless explicitly requested. Prioritize falsifiable mechanisms, honest unit-economics math, and actionable repair moves over generic startup slogans. Treat this corpus as analytical decision support rather than legal, tax, accounting, or investment advice; when verified primary data or qualified counsel conflicts with the Guide, primary reality wins and the conflict must be named.
 
@@ -148,7 +148,7 @@ Output: [memo, go/no-go verdict, unit-economics audit, diagnostic triage plan, s
 For precise RAG indexing, preserve these metadata fields per chunk whenever your system supports them:
 
 - `canon_title`: `Stunspot's Guide to Business Venture Formulation`
-- `version`: `1.1`
+- `version`: `1.2`
 - `report_code`: `A` through `N`
 - `report_title`
 - `canon_ids`: e.g., `["G-BMA", "G-UEM"]`

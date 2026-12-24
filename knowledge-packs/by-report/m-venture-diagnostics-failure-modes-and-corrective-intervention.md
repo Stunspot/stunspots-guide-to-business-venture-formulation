@@ -1,3 +1,72 @@
+---
+type: Playbook
+title: "M. Venture Diagnostics, Failure Modes, and Corrective Intervention"
+description: "Provides the cross-layer pathology atlas (A–L), normalization-of-deviance sensors, stage-scoped financial distress metrics (Runway/Burn Multiple vs. Z''-Score vs. Z-Score), anti-panic calibration, and four-step corrective triage (M-DXR, M-TRG)."
+tags:
+  - venture-formulation
+  - enterprise-systems
+  - venture
+  - diagnostics
+  - failure
+  - corrective
+  - m-dxr
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-venture-ontology-and-enterprise-reality.md"
+    title: "A. Venture Ontology and Enterprise Reality"
+  - id: canon-b-asm
+    resource: "/b-operational-epistemology-and-decision-logic.md"
+    title: "B. Operational Epistemology and Decision Logic"
+  - id: canon-c-mkt
+    resource: "/c-market-structure-power-and-strategic-environment.md"
+    title: "C. Market Structure, Power, and Strategic Environment"
+  - id: canon-d-dem
+    resource: "/d-customer-reality-demand-formation-and-opportunity-intelligence.md"
+    title: "D. Customer Reality, Demand Formation, and Opportunity Intelligence"
+  - id: canon-e-stg
+    resource: "/e-venture-states-stage-transitions-and-scaling-logic.md"
+    title: "E. Venture States, Stage Transitions, and Scaling Logic"
+  - id: canon-f-ofr
+    resource: "/f-offer-architecture-positioning-and-category-design.md"
+    title: "F. Offer Architecture, Positioning, and Category Design"
+  - id: canon-g-bma
+    resource: "/g-business-model-architecture-and-economic-capture.md"
+    title: "G. Business Model Architecture and Economic Capture"
+  - id: canon-h-gtm
+    resource: "/h-go-to-market-architecture-and-commercial-motion.md"
+    title: "H. Go-to-Market Architecture and Commercial Motion"
+  - id: canon-i-opm
+    resource: "/i-operating-model-delivery-systems-and-capability-design.md"
+    title: "I. Operating Model, Delivery Systems, and Capability Design"
+  - id: canon-j-cap
+    resource: "/j-capital-strategy-resource-assembly-and-strategic-resourcing.md"
+    title: "J. Capital Strategy, Resource Assembly, and Strategic Resourcing"
+  - id: canon-k-org
+    resource: "/k-organizational-design-stakeholder-alignment-and-decision-rights.md"
+    title: "K. Organizational Design, Stakeholder Alignment, and Decision Rights"
+  - id: canon-l-iar
+    resource: "/l-governance-legitimacy-and-institutional-constraint.md"
+    title: "L. Governance, Legitimacy, and Institutional Constraint"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039191"
+    title: "Stunspot's Guide to Business Venture Formulation (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report M (8 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Business Venture Formulation"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "M"
+x-cd-artifact-id: "M-DXR"
+x-cd-volume: "Volume 3. L-N — Constraint, Legitimacy, and Control Layers"
+---
 # M. Venture Diagnostics, Failure Modes, and Corrective Intervention
 
 ## 1. Abstract
@@ -11,7 +80,7 @@ Report M serves as the **forensic pathology lab and corrective-triage manual** o
 Report M operates as a **cross-layer forensic overlay** scanning every preceding layer of the canon:
 - **Foundational Reality Lesions (Reports A–E):** Ontological collapse (`A-ONT`), epistemic contamination and stated-preference traps (`B-ASM`/`B-EVD`), hostile or aggregated market structure (`C-MKT`), phantom demand (`D-DEM`), and premature scaling (`E-STG`).
 - **Core Operating Lesions (Reports F–K):** Over-engineered or illegible offers (`F-OFR`/`F-POS`), negative unit economics, pricing inversion, or working-capital squeeze (`G-BMA`/`G-UEM`), channel-model mismatch and no-decision pipelines (`H-GTM`), Kingman queueing collapse and hidden factories (`I-OPM`), toxic capital terms or default-dead burn (`J-CAP`), and founder bottlenecks or rational sabotage (`K-ORG`/`K-DRT`).
-- **Institutional Lesions (Report L):** Compounding governance, compliance, IP, security, and legitimacy debt (`L-IAR`).
+- **Institutional Lesions ([Report L](./l-governance-legitimacy-and-institutional-constraint.md)):** Compounding governance, compliance, IP, security, and legitimacy debt (`L-IAR`).
 
 ---
 
@@ -94,7 +163,7 @@ Lagging alarms (*missed payroll, covenant breach, mass churn*) confirm damage th
 | **Organizational Health (`K`)** | Rising decision latency ("meetings about meetings"); unforced departure of top builders; high fresh-hire "WTF" friction. | Founder bottleneck, shadow authority, or cultural normalization of deviance. |
 | **Institutional Posture (`L`)** | Lengthening enterprise InfoSec/Legal redline cycles; recurring audit exceptions. | Accumulating Compliance, Security, or Trust Debt. |
 
-**Statistical Discipline Against Panic (Linking to Report N):** Distinguish **common-cause noise** (ordinary week-to-week fluctuation inside normal bounds) from **special-cause / sustained structural shifts** (persistent multi-period directional drift or abrupt process breaks). Trigger major structural surgery only on verified persistence or corroborated multi-signal breakdown—never whiplash the organization over one noisy week!
+**Statistical Discipline Against Panic (Linking to [Report N](./n-execution-control-measurement-systems-and-institutional-artifacts.md)):** Distinguish **common-cause noise** (ordinary week-to-week fluctuation inside normal bounds) from **special-cause / sustained structural shifts** (persistent multi-period directional drift or abrupt process breaks). Trigger major structural surgery only on verified persistence or corroborated multi-signal breakdown—never whiplash the organization over one noisy week!
 
 ---
 
@@ -167,7 +236,7 @@ Corrective action follows strict clinical priority—never redesign a product wh
 
 ## 12. Boundary Discipline
 
-Report M governs **cross-layer pathology localization, epistemic-contamination auditing, distress diagnostics, and corrective triage sequencing**. It hands directly into **Report N**—which completes Volume 3 and unifies every artifact from Reports A through M into an ongoing **execution-control, measurement, routing, and go/no-go steering architecture** so pathologies are prevented or caught early rather than discovered in triage.
+Report M governs **cross-layer pathology localization, epistemic-contamination auditing, distress diagnostics, and corrective triage sequencing**. It hands directly into **[Report N](./n-execution-control-measurement-systems-and-institutional-artifacts.md)**—which completes Volume 3 and unifies every artifact from Reports A through M into an ongoing **execution-control, measurement, routing, and go/no-go steering architecture** so pathologies are prevented or caught early rather than discovered in triage.
 
 ---
 
@@ -192,7 +261,7 @@ Report M governs **cross-layer pathology localization, epistemic-contamination a
 
 ## 15. What Report M Gives the Canon
 
-Report M gives the Venture Formulation Canon its **clinical pathology and triage engine (`M-DXR` + `M-TRG`)**, closing the gap between abstract failure warnings and surgical intervention across every layer A–L. Report N now closes **Volume 3** and completes the entire canon by unifying **all thirteen preceding reports' artifacts (`A-ONT` through `M-DXR`)** into one lightweight, steerable **Execution Control, Measurement, and Go/No-Go Governance System**.
+Report M gives the Venture Formulation Canon its **clinical pathology and triage engine (`M-DXR` + `M-TRG`)**, closing the gap between abstract failure warnings and surgical intervention across every layer A–L. [Report N](./n-execution-control-measurement-systems-and-institutional-artifacts.md) now closes **Volume 3** and completes the entire canon by unifying **all thirteen preceding reports' artifacts (`A-ONT` through `M-DXR`)** into one lightweight, steerable **Execution Control, Measurement, and Go/No-Go Governance System**.
 
 ---
 

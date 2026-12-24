@@ -1,3 +1,42 @@
+---
+type: Reference
+title: "C. Market Structure, Power, and Strategic Environment"
+description: "Maps Five Forces, concentration, demand aggregation, operating leverage (DOL), cross-price elasticity, platform-dependence risk, and Helmer's 7 Powers (C-MKT, C-PWR)."
+tags:
+  - venture-formulation
+  - enterprise-systems
+  - market
+  - structure
+  - power
+  - strategic
+  - c-mkt
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-venture-ontology-and-enterprise-reality.md"
+    title: "A. Venture Ontology and Enterprise Reality"
+  - id: canon-b-asm
+    resource: "/b-operational-epistemology-and-decision-logic.md"
+    title: "B. Operational Epistemology and Decision Logic"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039191"
+    title: "Stunspot's Guide to Business Venture Formulation (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report C (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Business Venture Formulation"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "C"
+x-cd-artifact-id: "C-MKT"
+x-cd-volume: "Volume 1. A-E — Foundational Reality Layers"
+---
 # C. Market Structure, Power, and Strategic Environment
 
 ## 1. Abstract
@@ -8,14 +47,14 @@ Report C maps the **external structural field** in which a venture must compete,
 
 ## 2. Inherited Foundations from Reports A–B
 
-- **From Report A (`A-ONT`):** Market structure directly governs **Frame II (Value Capture)** and **Frame V (Institutional Constraint)**—defining how much of `WTP − SOC` the firm can keep versus surrender to rivals, buyers, suppliers, or intermediaries.
-- **From Report B (`B-ASM` / `B-EVD`):** Market-structure claims sit at Layers 3–4 of the assumption stack. Structural constraints (incumbent retaliation, platform rule changes, entry barriers) must be audited objectively rather than wished away with optimistic market-share projections.
+- **From [Report A](./a-venture-ontology-and-enterprise-reality.md) (`A-ONT`):** Market structure directly governs **Frame II (Value Capture)** and **Frame V (Institutional Constraint)**—defining how much of `WTP − SOC` the firm can keep versus surrender to rivals, buyers, suppliers, or intermediaries.
+- **From [Report B](./b-operational-epistemology-and-decision-logic.md) (`B-ASM` / `B-EVD`):** Market-structure claims sit at Layers 3–4 of the assumption stack. Structural constraints (incumbent retaliation, platform rule changes, entry barriers) must be audited objectively rather than wished away with optimistic market-share projections.
 
 ---
 
 ## 3. Governing Question and Foundational Thesis
 
-**Thesis:** Market structure sets the **constraint surface and economic ceiling** on venture value capture. While attractive market structure cannot rescue nonexistent customer demand (Report D), operational excellence and product craft rarely overcome a structurally hostile, commoditized, or aggregator-controlled arena over the long run. Durable venture value requires aligning the enterprise with—or deliberately reshaping—structural power.
+**Thesis:** Market structure sets the **constraint surface and economic ceiling** on venture value capture. While attractive market structure cannot rescue nonexistent customer demand ([Report D](./d-customer-reality-demand-formation-and-opportunity-intelligence.md)), operational excellence and product craft rarely overcome a structurally hostile, commoditized, or aggregator-controlled arena over the long run. Durable venture value requires aligning the enterprise with—or deliberately reshaping—structural power.
 
 **Governing Question:** *What structural forces govern pricing power, margin retention, and competitive entry in this market, where does bottleneck leverage actually sit across the value chain, what platform or regulatory dependencies threaten survival, and which structural Powers can defend differential returns?*
 
@@ -107,7 +146,7 @@ Early standards and accumulated user investment create self-reinforcing **path d
 High incumbent switching costs force entrants to deliver an unmistakable step-change in value (or sharply lower onboarding risk) rather than marginal 10%–15% feature gains.
 
 ### Regulatory Barriers vs. Regulatory Moats
-Regulation operates asymmetrically across market participants. Complex licensing, safety approvals, privacy mandates, or state entry restrictions (such as healthcare Certificate-of-Need laws or financial chartering) impose steep fixed compliance costs that deter small entrants—while functioning as durable **regulatory moats** protecting compliant incumbents who turn precision compliance into an operational capability (deepened in Report L).
+Regulation operates asymmetrically across market participants. Complex licensing, safety approvals, privacy mandates, or state entry restrictions (such as healthcare Certificate-of-Need laws or financial chartering) impose steep fixed compliance costs that deter small entrants—while functioning as durable **regulatory moats** protecting compliant incumbents who turn precision compliance into an operational capability (deepened in [Report L](./l-governance-legitimacy-and-institutional-constraint.md)).
 
 ---
 
@@ -183,17 +222,17 @@ Within any market structure, persistent differential returns require **Power**�
 ## 12. Boundary Discipline
 
 Report C maps the **external competitive arena, power geometry, and structural constraints**. It intentionally leaves:
-- **Buyer psychology, struggling moments, and behavioral segmentation** → Report D (*Customer Reality*).
-- **Offer packaging and mental category placement** → Report F (*Offer Architecture & Positioning*).
-- **Internal P&L, LTV/CAC, and working capital mechanics** → Report G (*Business Model Architecture*).
-- **Detailed legal entity design, fiduciary law, and compliance systems** → Report L (*Governance & Legitimacy*).
+- **Buyer psychology, struggling moments, and behavioral segmentation** → [Report D](./d-customer-reality-demand-formation-and-opportunity-intelligence.md) (*Customer Reality*).
+- **Offer packaging and mental category placement** → [Report F](./f-offer-architecture-positioning-and-category-design.md) (*Offer Architecture & Positioning*).
+- **Internal P&L, LTV/CAC, and working capital mechanics** → [Report G](./g-business-model-architecture-and-economic-capture.md) (*Business Model Architecture*).
+- **Detailed legal entity design, fiduciary law, and compliance systems** → [Report L](./l-governance-legitimacy-and-institutional-constraint.md) (*Governance & Legitimacy*).
 
 ---
 
 ## 13. Source Conflict and Trade-off Map
 
 - **Industry-Structure Determinism (Porter / Bain) vs. Resource-Based & Capabilities Advantage (Barney / Teece):** Structuralists argue industry profitability dominates firm returns; resource-based theorists emphasize firm-specific VRIO assets and dynamic capabilities inside tough industries. **VFC Integration:** Structure sets the baseline slope (wind at your back vs. headwind); firm capabilities and Powers explain differential outperformance within or across boundaries. Audit structure *first* so capabilities are not wasted fighting an unwinnable arena.
-- **High Operating Leverage vs. Strategic Flexibility:** Fixed assets amplify upside margins at scale (high `DOL`), while variable OpEx preserves survival during demand volatility. **VFC Integration:** Keep fixed costs low during uncertain discovery states (Report E) and selectively convert variable costs into high-leverage fixed moats only after demand and unit economics are proven.
+- **High Operating Leverage vs. Strategic Flexibility:** Fixed assets amplify upside margins at scale (high `DOL`), while variable OpEx preserves survival during demand volatility. **VFC Integration:** Keep fixed costs low during uncertain discovery states ([Report E](./e-venture-states-stage-transitions-and-scaling-logic.md)) and selectively convert variable costs into high-leverage fixed moats only after demand and unit economics are proven.
 
 ---
 
@@ -211,7 +250,7 @@ Report C maps the **external competitive arena, power geometry, and structural c
 
 ## 15. What Report C Gives the Canon
 
-Report C supplies the **structural arena map (`C-MKT` + `C-PWR`)** that anchors pricing power, defensibility, and channel risk across Volumes 2 and 3. With the venture object defined (A), inference disciplined (B), and external market structure mapped (C), Report D next interrogates **customer reality and demand formation**—how real human and organizational struggle turns into costly economic pull.
+Report C supplies the **structural arena map (`C-MKT` + `C-PWR`)** that anchors pricing power, defensibility, and channel risk across Volumes 2 and 3. With the venture object defined (A), inference disciplined (B), and external market structure mapped (C), [Report D](./d-customer-reality-demand-formation-and-opportunity-intelligence.md) next interrogates **customer reality and demand formation**—how real human and organizational struggle turns into costly economic pull.
 
 ---
 

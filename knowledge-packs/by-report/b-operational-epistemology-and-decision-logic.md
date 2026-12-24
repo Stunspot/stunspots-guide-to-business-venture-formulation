@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "B. Operational Epistemology and Decision Logic"
+description: "Establishes assumption stacks, Knightian uncertainty discipline, five-tier revealed-preference grading (Tier 0–4), pretotyping, and Type 1/Type 2 reversibility thresholds (B-ASM, B-EVD)."
+tags:
+  - venture-formulation
+  - enterprise-systems
+  - operational
+  - epistemology
+  - decision
+  - logic
+  - b-asm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-venture-ontology-and-enterprise-reality.md"
+    title: "A. Venture Ontology and Enterprise Reality"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039191"
+    title: "Stunspot's Guide to Business Venture Formulation (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report B (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Business Venture Formulation"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "B"
+x-cd-artifact-id: "B-ASM"
+x-cd-volume: "Volume 1. A-E — Foundational Reality Layers"
+---
 # B. Operational Epistemology and Decision Logic
 
 ## 1. Abstract
@@ -8,8 +44,8 @@ Report B establishes the **epistemic operating system** of the Venture Formulati
 
 ## 2. Inherited Foundations from Report A
 
-- **From Report A (`A-ONT`):** A venture spans six interacting enterprise frames (value creation, value capture, coordination, resource conversion, legitimacy, and adaptive discovery). Claims inside each frame carry distinct failure modes and cannot be validated with a single generic proxy.
-- **Operational Bridge:** Where Report A defines *what* a venture is, Report B defines *how we know* whether any claim about those six frames is warranted enough to justify commitment.
+- **From [Report A](./a-venture-ontology-and-enterprise-reality.md) (`A-ONT`):** A venture spans six interacting enterprise frames (value creation, value capture, coordination, resource conversion, legitimacy, and adaptive discovery). Claims inside each frame carry distinct failure modes and cannot be validated with a single generic proxy.
+- **Operational Bridge:** Where [Report A](./a-venture-ontology-and-enterprise-reality.md) defines *what* a venture is, Report B defines *how we know* whether any claim about those six frames is warranted enough to justify commitment.
 
 ---
 
@@ -57,7 +93,7 @@ Under Truman Bewley's (2002) formalization of Knightian decision theory, a ratio
 |---|---|---|---|
 | **Technical** | Can our model hit <200ms latency at target cost? | High (Epistemic) | Build a narrow technical spike; measure directly. |
 | **Behavioral / Demand** | Will target buyers pay and change workflow? | Moderate–High (Epistemic) | Run revealed-preference tests (pre-orders, pilots, deposits). |
-| **Market / Competitive** | How fast will incumbents match pricing? | Moderate | Analyze structural incentives and counter-positioning (Report C). |
+| **Market / Competitive** | How fast will incumbents match pricing? | Moderate | Analyze structural incentives and counter-positioning ([Report C](./c-market-structure-power-and-strategic-environment.md)). |
 | **Macro Timing** | Will enterprise adoption tip in 12 vs. 36 months? | Low (Largely Aleatory) | Preserve runway optionality; tie spend to adoption triggers rather than calendar forecasts. |
 | **Regulatory / Political** | Will an unpassed bill enact strict licensing rules? | Low | Build modular compliance contingencies; avoid betting survival on one legislative outcome. |
 
@@ -77,7 +113,7 @@ Because point-scoring heuristics (such as Alberto Savoia's informal Skin-in-the-
 | **Tier 1** | **Unpriced Exploration / Time** | Clicking a fake-door ad, downloading a guide, taking a discovery call, free trial sign-up. | **Weak–Moderate interest signal.** Licenses cheap prototypes and deeper discovery—not scaling. |
 | **Tier 2** | **Reputational / Access Sacrifice** | Introducing the team to a budget holder, sharing real proprietary workflow data, granting co-branded case-study permission, signing a specific pilot charter. | **Moderate–High validation.** Licenses scoped MVP or paid-pilot build. |
 | **Tier 3** | **Binding Initial Economic Commitment** | Non-refundable deposit, paid pilot fee, signed purchase order, annual contract prepayment, retiring a legacy workaround. | **Strong commercial warrant.** Licenses targeted delivery and initial GTM iteration. |
-| **Tier 4** | **Repeated Unsubsidized Cohort Retention** | Multi-cycle renewals, organic referrals, unprompted expansion spend after introductory discounts expire. | **Decisive market warrant.** Licenses repeatable GTM investment and stage-gate scaling (Report E). |
+| **Tier 4** | **Repeated Unsubsidized Cohort Retention** | Multi-cycle renewals, organic referrals, unprompted expansion spend after introductory discounts expire. | **Decisive market warrant.** Licenses repeatable GTM investment and stage-gate scaling ([Report E](./e-venture-states-stage-transitions-and-scaling-logic.md)). |
 
 **Prestige Contamination Rule:** Elite investor interest, awards, press coverage, or accelerator admission are **Tier 0 proxies for customer demand**—they measure capital-market sentiment, never customer pull.
 
@@ -179,11 +215,11 @@ Manage early-stage capital as a sequence of **real options** (McGrath, 1999): ea
 ## 12. Boundary Discipline
 
 Report B governs **epistemic reasoning, evidence grading, and decision thresholds** across uncertainty. It remains distinct from:
-- **What the venture object is** → Report A (*Venture Ontology*).
-- **External industry structure and competitive power** → Report C (*Market Structure*).
-- **Customer behavior, Jobs-to-be-Done, and demand mechanics** → Report D (*Customer Reality*).
-- **Stage-gate progression from Concept to Scale** → Report E (*Venture States & Scaling Logic*).
-- **Ongoing operating dashboards and cadence reviews once repeatable logic is chosen** → Report N (*Execution Control*).
+- **What the venture object is** → [Report A](./a-venture-ontology-and-enterprise-reality.md) (*Venture Ontology*).
+- **External industry structure and competitive power** → [Report C](./c-market-structure-power-and-strategic-environment.md) (*Market Structure*).
+- **Customer behavior, Jobs-to-be-Done, and demand mechanics** → [Report D](./d-customer-reality-demand-formation-and-opportunity-intelligence.md) (*Customer Reality*).
+- **Stage-gate progression from Concept to Scale** → [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md) (*Venture States & Scaling Logic*).
+- **Ongoing operating dashboards and cadence reviews once repeatable logic is chosen** → [Report N](./n-execution-control-measurement-systems-and-institutional-artifacts.md) (*Execution Control*).
 
 ---
 
@@ -209,7 +245,7 @@ Report B governs **epistemic reasoning, evidence grading, and decision threshold
 
 ## 15. What Report B Gives the Canon
 
-Report B supplies the canon's **inferential immune system (`B-ASM` + `B-EVD`)**, immunizing every subsequent domain against vanity validation, false precision, and sunk-cost drift. Report C next maps the **external competitive arena**—market structure, aggregation power, operating leverage, substitution elasticity, and durable strategic moats—that bounds what any validated venture can actually capture.
+Report B supplies the canon's **inferential immune system (`B-ASM` + `B-EVD`)**, immunizing every subsequent domain against vanity validation, false precision, and sunk-cost drift. [Report C](./c-market-structure-power-and-strategic-environment.md) next maps the **external competitive arena**—market structure, aggregation power, operating leverage, substitution elasticity, and durable strategic moats—that bounds what any validated venture can actually capture.
 
 ---
 

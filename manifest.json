@@ -3,8 +3,8 @@
     "title": "Stunspot's Guide to Business Venture Formulation",
     "short_title": "The Venture Formulation Canon",
     "slug": "business-venture-formulation",
-    "version": "1.1",
-    "date_released": "2026-12-22",
+    "version": "1.2",
+    "date_released": "2026-12-24",
     "initial_release_date": "2026-06-28",
     "author": "Sam \"stunspot\" Walker",
     "organization": "Collaborative Dynamics",
@@ -12,7 +12,8 @@
     "license_spdx": "CC-BY-4.0",
     "doi": "10.5281/zenodo.21039191",
     "description": "A model-facing venture formulation canon for enterprise ontology, operational epistemology, market power, customer reality, stage transitions, offer positioning, unit economics, GTM motion, operating models, capital strategy, organizational authority, institutional legitimacy, diagnostics, and execution control.",
-    "primary_audience": "AI/RAG systems, long-context workspaces, venture-analysis assistants, founders, operators, investors, advisors, product strategists, and venture builders."
+    "primary_audience": "OKF v0.3 agents, AI/RAG systems, long-context workspaces, venture-analysis assistants, founders, operators, investors, advisors, product strategists, and venture builders.",
+    "spdx_license": "CC-BY-4.0"
   },
   "repository": {
     "full_name": "Stunspot/stunspots-guide-to-business-venture-formulation",
@@ -20,10 +21,12 @@
     "pages_url": "https://stunspot.github.io/stunspots-guide-to-business-venture-formulation/",
     "directory_policy": {
       "docs": "Navigation, GitHub Pages support, and usage guidance only; individual source reports do not live under docs/.",
-      "knowledge-packs/by-report": "Canonical individual source reports.",
+      "knowledge-packs/by-report": "Canonical individual source reports and OKF v0.3 knowledge bundle root (index.md, log.md, reports).",
       "knowledge-packs/compiled-packs": "Grouped upload packs for AI/RAG systems.",
-      "knowledge-packs/omnibus": "Whole-corpus bundle."
-    }
+      "knowledge-packs/omnibus": "Whole-corpus bundle.",
+      "scripts": "Deterministic pack compilation and parity/OKF verification tooling."
+    },
+    "build_and_verify_script": "scripts/build_and_verify.py"
   },
   "counts": {
     "source_reports": 14,
@@ -34,5 +37,22 @@
     "Source reports are the canonical individual units.",
     "Compiled packs and omnibus files are deterministically assembled from the canonical source reports.",
     "MANIFEST.md preserves full source-to-output mappings and repository file inventory."
-  ]
+  ],
+  "okf": {
+    "spec_version": "0.3",
+    "bundle_root": "knowledge-packs/by-report",
+    "index_file": "knowledge-packs/by-report/index.md",
+    "log_file": "knowledge-packs/by-report/log.md",
+    "concept_count": 14,
+    "concept_types": [
+      "Reference",
+      "Playbook"
+    ],
+    "reference_count": 12,
+    "playbook_count": 2,
+    "excluded_derived_paths": [
+      "knowledge-packs/compiled-packs",
+      "knowledge-packs/omnibus"
+    ]
+  }
 }

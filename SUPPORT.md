@@ -1,6 +1,6 @@
 # Support
 
-This repository is the public source and packaging home for **Stunspot's Guide to Business Venture Formulation** (**v1.1**). It contains Markdown source reports, GitHub Pages navigation, citation and license records, manifests, and upload-ready knowledge packs.
+This repository is the public source and packaging home for **Stunspot's Guide to Business Venture Formulation** (**v1.2**). It contains Markdown source reports, GitHub Pages navigation, citation and license records, manifests, and upload-ready knowledge packs.
 
 ## Repository Help and Corrections
 
