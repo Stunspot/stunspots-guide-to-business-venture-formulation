@@ -21,7 +21,7 @@ Report A establishes the **ontological constitution** for the Venture Formulatio
 Report A opens **Volume 1 (Foundational Reality Layers: Reports A–E)** and supplies the object model for the entire canon:
 
 - **No upstream reports precede A;** every subsequent report elaborates one or more of Report A's six enterprise frames without losing sight of the other five.
-- **Downstream handoff:** Report B builds operational epistemology on top of this object model; Reports C–D ground external market structure and customer reality; Report E governs how these six frames mature across venture stages; Volumes 2–3 operationalize, govern, diagnose, and control them.
+- **Downstream handoff:** [Report B](#b-operational-epistemology-and-decision-logic) builds operational epistemology on top of this object model; Reports C–D ground external market structure and customer reality; [Report E](#e-venture-states-stage-transitions-and-scaling-logic) governs how these six frames mature across venture stages; Volumes 2–3 operationalize, govern, diagnose, and control them.
 
 ---
 
@@ -192,10 +192,10 @@ Use `A-ONT` whenever evaluating a new venture concept, pitch, strategic pivot, o
 ## 9. Boundary Discipline
 
 Report A defines **what a venture is** as an analytical object and establishes the six-frame architecture. It intentionally delegates:
-- **How claims about the venture are tested and weighted** → Report B (*Operational Epistemology*).
-- **External competitive power and industry structure** → Report C (*Market Structure*).
-- **Behavioral demand formation and customer pull** → Report D (*Customer Reality*).
-- **How the six frames evolve across maturity stages** → Report E (*Venture States & Scaling Logic*).
+- **How claims about the venture are tested and weighted** → [Report B](#b-operational-epistemology-and-decision-logic) (*Operational Epistemology*).
+- **External competitive power and industry structure** → [Report C](#c-market-structure-power-and-strategic-environment) (*Market Structure*).
+- **Behavioral demand formation and customer pull** → [Report D](#d-customer-reality-demand-formation-and-opportunity-intelligence) (*Customer Reality*).
+- **How the six frames evolve across maturity stages** → [Report E](#e-venture-states-stage-transitions-and-scaling-logic) (*Venture States & Scaling Logic*).
 - **Detailed financial modeling, org charts, legal compliance, and telemetry** → Volumes 2 and 3 (Reports F–N).
 
 ---
@@ -203,7 +203,7 @@ Report A defines **what a venture is** as an analytical object and establishes t
 ## 10. Source Conflict and Trade-off Map
 
 - **Neoclassical / Shareholder-Profit Firm vs. Stakeholder Total-Value System:** Classical economics optimizes firm-captured profit (`P − C`) directly, while stakeholder and activity-system frameworks (Brandenburger & Stuart; Zott & Amit) emphasize expanding total surplus (`WTP − SOC`). **VFC Integration:** Both are jointly necessary—total surplus sets the ceiling of sustainable value, while firm capture determines survival. Neither substitutes for the other.
-- **Causal Planning vs. Effectual Discovery (Sarasvathy):** Predictive planning assumes a learnable distribution; effectuation starts from available means and affordable loss under uncertainty. **VFC Integration:** Map the venture to its active discovery quadrant (Frame VI) and maturity state (Report E) rather than treating either logic as universal dogma.
+- **Causal Planning vs. Effectual Discovery (Sarasvathy):** Predictive planning assumes a learnable distribution; effectuation starts from available means and affordable loss under uncertainty. **VFC Integration:** Map the venture to its active discovery quadrant (Frame VI) and maturity state ([Report E](#e-venture-states-stage-transitions-and-scaling-logic)) rather than treating either logic as universal dogma.
 
 ---
 
@@ -221,7 +221,7 @@ Report A defines **what a venture is** as an analytical object and establishes t
 
 ## 12. What Report A Gives the Canon
 
-Report A provides the **ontological foundation (`A-ONT`)** for the entire Venture Formulation Canon. Every later report inherits its six-frame discipline so that models and operators never mistake a feature for a business, a press release for legitimacy, or cash burn for value creation. Report B next builds the **epistemic operating system** governing how claims across these six frames are tested and acted upon under Knightian uncertainty.
+Report A provides the **ontological foundation (`A-ONT`)** for the entire Venture Formulation Canon. Every later report inherits its six-frame discipline so that models and operators never mistake a feature for a business, a press release for legitimacy, or cash burn for value creation. [Report B](#b-operational-epistemology-and-decision-logic) next builds the **epistemic operating system** governing how claims across these six frames are tested and acted upon under Knightian uncertainty.
 
 ---
 
@@ -235,7 +235,7 @@ Report A provides the **ontological foundation (`A-ONT`)** for the entire Ventur
 - Sarasvathy, S. D. (2001). "Causation and Effectuation: Toward a Theoretical Shift from Economic Inevitability to Entrepreneurial Contingency." *Academy of Management Review*, 26(2), 243–263.
 - Zott, C., & Amit, R. (2010). "Business Model Design: An Activity System Perspective." *Long Range Planning*, 43(2–3), 216–226.
 - Suchman, M. C. (1995). "Managing Legitimacy: Strategic and Institutional Approaches." *Academy of Management Review*, 20(3), 571–610.
-- Scott, W. R. (2014). *Institutions and Organizations: Ideas, Interests, and Identities* (4th ed.). SAGE (deepened in Report L).
+- Scott, W. R. (2014). *Institutions and Organizations: Ideas, Interests, and Identities* (4th ed.). SAGE (deepened in [Report L](../by-report/l-governance-legitimacy-and-institutional-constraint.md)).
 - Zhao, E. Y., Fisher, G., Lounsbury, M., & Miller, D. (2017). "Optimal Distinctiveness: Broadening the Interface Between Institutional Theory and Strategic Management." *Strategic Management Journal*, 38(1), 93–113.
 
 ---
@@ -250,8 +250,8 @@ Report B establishes the **epistemic operating system** of the Venture Formulati
 
 ## 2. Inherited Foundations from Report A
 
-- **From Report A (`A-ONT`):** A venture spans six interacting enterprise frames (value creation, value capture, coordination, resource conversion, legitimacy, and adaptive discovery). Claims inside each frame carry distinct failure modes and cannot be validated with a single generic proxy.
-- **Operational Bridge:** Where Report A defines *what* a venture is, Report B defines *how we know* whether any claim about those six frames is warranted enough to justify commitment.
+- **From [Report A](#a-venture-ontology-and-enterprise-reality) (`A-ONT`):** A venture spans six interacting enterprise frames (value creation, value capture, coordination, resource conversion, legitimacy, and adaptive discovery). Claims inside each frame carry distinct failure modes and cannot be validated with a single generic proxy.
+- **Operational Bridge:** Where [Report A](#a-venture-ontology-and-enterprise-reality) defines *what* a venture is, Report B defines *how we know* whether any claim about those six frames is warranted enough to justify commitment.
 
 ---
 
@@ -299,7 +299,7 @@ Under Truman Bewley's (2002) formalization of Knightian decision theory, a ratio
 |---|---|---|---|
 | **Technical** | Can our model hit <200ms latency at target cost? | High (Epistemic) | Build a narrow technical spike; measure directly. |
 | **Behavioral / Demand** | Will target buyers pay and change workflow? | Moderate–High (Epistemic) | Run revealed-preference tests (pre-orders, pilots, deposits). |
-| **Market / Competitive** | How fast will incumbents match pricing? | Moderate | Analyze structural incentives and counter-positioning (Report C). |
+| **Market / Competitive** | How fast will incumbents match pricing? | Moderate | Analyze structural incentives and counter-positioning ([Report C](#c-market-structure-power-and-strategic-environment)). |
 | **Macro Timing** | Will enterprise adoption tip in 12 vs. 36 months? | Low (Largely Aleatory) | Preserve runway optionality; tie spend to adoption triggers rather than calendar forecasts. |
 | **Regulatory / Political** | Will an unpassed bill enact strict licensing rules? | Low | Build modular compliance contingencies; avoid betting survival on one legislative outcome. |
 
@@ -319,7 +319,7 @@ Because point-scoring heuristics (such as Alberto Savoia's informal Skin-in-the-
 | **Tier 1** | **Unpriced Exploration / Time** | Clicking a fake-door ad, downloading a guide, taking a discovery call, free trial sign-up. | **Weak–Moderate interest signal.** Licenses cheap prototypes and deeper discovery—not scaling. |
 | **Tier 2** | **Reputational / Access Sacrifice** | Introducing the team to a budget holder, sharing real proprietary workflow data, granting co-branded case-study permission, signing a specific pilot charter. | **Moderate–High validation.** Licenses scoped MVP or paid-pilot build. |
 | **Tier 3** | **Binding Initial Economic Commitment** | Non-refundable deposit, paid pilot fee, signed purchase order, annual contract prepayment, retiring a legacy workaround. | **Strong commercial warrant.** Licenses targeted delivery and initial GTM iteration. |
-| **Tier 4** | **Repeated Unsubsidized Cohort Retention** | Multi-cycle renewals, organic referrals, unprompted expansion spend after introductory discounts expire. | **Decisive market warrant.** Licenses repeatable GTM investment and stage-gate scaling (Report E). |
+| **Tier 4** | **Repeated Unsubsidized Cohort Retention** | Multi-cycle renewals, organic referrals, unprompted expansion spend after introductory discounts expire. | **Decisive market warrant.** Licenses repeatable GTM investment and stage-gate scaling ([Report E](#e-venture-states-stage-transitions-and-scaling-logic)). |
 
 **Prestige Contamination Rule:** Elite investor interest, awards, press coverage, or accelerator admission are **Tier 0 proxies for customer demand**—they measure capital-market sentiment, never customer pull.
 
@@ -421,11 +421,11 @@ Manage early-stage capital as a sequence of **real options** (McGrath, 1999): ea
 ## 12. Boundary Discipline
 
 Report B governs **epistemic reasoning, evidence grading, and decision thresholds** across uncertainty. It remains distinct from:
-- **What the venture object is** → Report A (*Venture Ontology*).
-- **External industry structure and competitive power** → Report C (*Market Structure*).
-- **Customer behavior, Jobs-to-be-Done, and demand mechanics** → Report D (*Customer Reality*).
-- **Stage-gate progression from Concept to Scale** → Report E (*Venture States & Scaling Logic*).
-- **Ongoing operating dashboards and cadence reviews once repeatable logic is chosen** → Report N (*Execution Control*).
+- **What the venture object is** → [Report A](#a-venture-ontology-and-enterprise-reality) (*Venture Ontology*).
+- **External industry structure and competitive power** → [Report C](#c-market-structure-power-and-strategic-environment) (*Market Structure*).
+- **Customer behavior, Jobs-to-be-Done, and demand mechanics** → [Report D](#d-customer-reality-demand-formation-and-opportunity-intelligence) (*Customer Reality*).
+- **Stage-gate progression from Concept to Scale** → [Report E](#e-venture-states-stage-transitions-and-scaling-logic) (*Venture States & Scaling Logic*).
+- **Ongoing operating dashboards and cadence reviews once repeatable logic is chosen** → [Report N](../by-report/n-execution-control-measurement-systems-and-institutional-artifacts.md) (*Execution Control*).
 
 ---
 
@@ -451,7 +451,7 @@ Report B governs **epistemic reasoning, evidence grading, and decision threshold
 
 ## 15. What Report B Gives the Canon
 
-Report B supplies the canon's **inferential immune system (`B-ASM` + `B-EVD`)**, immunizing every subsequent domain against vanity validation, false precision, and sunk-cost drift. Report C next maps the **external competitive arena**—market structure, aggregation power, operating leverage, substitution elasticity, and durable strategic moats—that bounds what any validated venture can actually capture.
+Report B supplies the canon's **inferential immune system (`B-ASM` + `B-EVD`)**, immunizing every subsequent domain against vanity validation, false precision, and sunk-cost drift. [Report C](#c-market-structure-power-and-strategic-environment) next maps the **external competitive arena**—market structure, aggregation power, operating leverage, substitution elasticity, and durable strategic moats—that bounds what any validated venture can actually capture.
 
 ---
 
@@ -480,14 +480,14 @@ Report C maps the **external structural field** in which a venture must compete,
 
 ## 2. Inherited Foundations from Reports A–B
 
-- **From Report A (`A-ONT`):** Market structure directly governs **Frame II (Value Capture)** and **Frame V (Institutional Constraint)**—defining how much of `WTP − SOC` the firm can keep versus surrender to rivals, buyers, suppliers, or intermediaries.
-- **From Report B (`B-ASM` / `B-EVD`):** Market-structure claims sit at Layers 3–4 of the assumption stack. Structural constraints (incumbent retaliation, platform rule changes, entry barriers) must be audited objectively rather than wished away with optimistic market-share projections.
+- **From [Report A](#a-venture-ontology-and-enterprise-reality) (`A-ONT`):** Market structure directly governs **Frame II (Value Capture)** and **Frame V (Institutional Constraint)**—defining how much of `WTP − SOC` the firm can keep versus surrender to rivals, buyers, suppliers, or intermediaries.
+- **From [Report B](#b-operational-epistemology-and-decision-logic) (`B-ASM` / `B-EVD`):** Market-structure claims sit at Layers 3–4 of the assumption stack. Structural constraints (incumbent retaliation, platform rule changes, entry barriers) must be audited objectively rather than wished away with optimistic market-share projections.
 
 ---
 
 ## 3. Governing Question and Foundational Thesis
 
-**Thesis:** Market structure sets the **constraint surface and economic ceiling** on venture value capture. While attractive market structure cannot rescue nonexistent customer demand (Report D), operational excellence and product craft rarely overcome a structurally hostile, commoditized, or aggregator-controlled arena over the long run. Durable venture value requires aligning the enterprise with—or deliberately reshaping—structural power.
+**Thesis:** Market structure sets the **constraint surface and economic ceiling** on venture value capture. While attractive market structure cannot rescue nonexistent customer demand ([Report D](#d-customer-reality-demand-formation-and-opportunity-intelligence)), operational excellence and product craft rarely overcome a structurally hostile, commoditized, or aggregator-controlled arena over the long run. Durable venture value requires aligning the enterprise with—or deliberately reshaping—structural power.
 
 **Governing Question:** *What structural forces govern pricing power, margin retention, and competitive entry in this market, where does bottleneck leverage actually sit across the value chain, what platform or regulatory dependencies threaten survival, and which structural Powers can defend differential returns?*
 
@@ -579,7 +579,7 @@ Early standards and accumulated user investment create self-reinforcing **path d
 High incumbent switching costs force entrants to deliver an unmistakable step-change in value (or sharply lower onboarding risk) rather than marginal 10%–15% feature gains.
 
 ### Regulatory Barriers vs. Regulatory Moats
-Regulation operates asymmetrically across market participants. Complex licensing, safety approvals, privacy mandates, or state entry restrictions (such as healthcare Certificate-of-Need laws or financial chartering) impose steep fixed compliance costs that deter small entrants—while functioning as durable **regulatory moats** protecting compliant incumbents who turn precision compliance into an operational capability (deepened in Report L).
+Regulation operates asymmetrically across market participants. Complex licensing, safety approvals, privacy mandates, or state entry restrictions (such as healthcare Certificate-of-Need laws or financial chartering) impose steep fixed compliance costs that deter small entrants—while functioning as durable **regulatory moats** protecting compliant incumbents who turn precision compliance into an operational capability (deepened in [Report L](../by-report/l-governance-legitimacy-and-institutional-constraint.md)).
 
 ---
 
@@ -655,17 +655,17 @@ Within any market structure, persistent differential returns require **Power**�
 ## 12. Boundary Discipline
 
 Report C maps the **external competitive arena, power geometry, and structural constraints**. It intentionally leaves:
-- **Buyer psychology, struggling moments, and behavioral segmentation** → Report D (*Customer Reality*).
-- **Offer packaging and mental category placement** → Report F (*Offer Architecture & Positioning*).
-- **Internal P&L, LTV/CAC, and working capital mechanics** → Report G (*Business Model Architecture*).
-- **Detailed legal entity design, fiduciary law, and compliance systems** → Report L (*Governance & Legitimacy*).
+- **Buyer psychology, struggling moments, and behavioral segmentation** → [Report D](#d-customer-reality-demand-formation-and-opportunity-intelligence) (*Customer Reality*).
+- **Offer packaging and mental category placement** → [Report F](../by-report/f-offer-architecture-positioning-and-category-design.md) (*Offer Architecture & Positioning*).
+- **Internal P&L, LTV/CAC, and working capital mechanics** → [Report G](../by-report/g-business-model-architecture-and-economic-capture.md) (*Business Model Architecture*).
+- **Detailed legal entity design, fiduciary law, and compliance systems** → [Report L](../by-report/l-governance-legitimacy-and-institutional-constraint.md) (*Governance & Legitimacy*).
 
 ---
 
 ## 13. Source Conflict and Trade-off Map
 
 - **Industry-Structure Determinism (Porter / Bain) vs. Resource-Based & Capabilities Advantage (Barney / Teece):** Structuralists argue industry profitability dominates firm returns; resource-based theorists emphasize firm-specific VRIO assets and dynamic capabilities inside tough industries. **VFC Integration:** Structure sets the baseline slope (wind at your back vs. headwind); firm capabilities and Powers explain differential outperformance within or across boundaries. Audit structure *first* so capabilities are not wasted fighting an unwinnable arena.
-- **High Operating Leverage vs. Strategic Flexibility:** Fixed assets amplify upside margins at scale (high `DOL`), while variable OpEx preserves survival during demand volatility. **VFC Integration:** Keep fixed costs low during uncertain discovery states (Report E) and selectively convert variable costs into high-leverage fixed moats only after demand and unit economics are proven.
+- **High Operating Leverage vs. Strategic Flexibility:** Fixed assets amplify upside margins at scale (high `DOL`), while variable OpEx preserves survival during demand volatility. **VFC Integration:** Keep fixed costs low during uncertain discovery states ([Report E](#e-venture-states-stage-transitions-and-scaling-logic)) and selectively convert variable costs into high-leverage fixed moats only after demand and unit economics are proven.
 
 ---
 
@@ -683,7 +683,7 @@ Report C maps the **external competitive arena, power geometry, and structural c
 
 ## 15. What Report C Gives the Canon
 
-Report C supplies the **structural arena map (`C-MKT` + `C-PWR`)** that anchors pricing power, defensibility, and channel risk across Volumes 2 and 3. With the venture object defined (A), inference disciplined (B), and external market structure mapped (C), Report D next interrogates **customer reality and demand formation**—how real human and organizational struggle turns into costly economic pull.
+Report C supplies the **structural arena map (`C-MKT` + `C-PWR`)** that anchors pricing power, defensibility, and channel risk across Volumes 2 and 3. With the venture object defined (A), inference disciplined (B), and external market structure mapped (C), [Report D](#d-customer-reality-demand-formation-and-opportunity-intelligence) next interrogates **customer reality and demand formation**—how real human and organizational struggle turns into costly economic pull.
 
 ---
 
@@ -711,9 +711,9 @@ Report D grounds the Venture Formulation Canon in **customer reality as an obser
 
 ## 2. Inherited Foundations from Reports A–C
 
-- **From Report A (`A-ONT`):** Customer reality defines the **Willingness to Pay (WTP)** upper bound inside Frame I (Value Creation); without genuine struggle, `WTP − SOC` collapses.
-- **From Report B (`B-ASM` / `B-EVD`):** Behavioral demand sits at **Layer 1** of the assumption stack. Stated interest is Tier 0 noise; only observed sacrifice (Tier 2–4) warrants commitment.
-- **From Report C (`C-MKT`):** External market structure governs competitive ceilings and switching barriers; Report D explains the *human and organizational forces* driving customers to stay put or switch across those barriers.
+- **From [Report A](#a-venture-ontology-and-enterprise-reality) (`A-ONT`):** Customer reality defines the **Willingness to Pay (WTP)** upper bound inside Frame I (Value Creation); without genuine struggle, `WTP − SOC` collapses.
+- **From [Report B](#b-operational-epistemology-and-decision-logic) (`B-ASM` / `B-EVD`):** Behavioral demand sits at **Layer 1** of the assumption stack. Stated interest is Tier 0 noise; only observed sacrifice (Tier 2–4) warrants commitment.
+- **From [Report C](#c-market-structure-power-and-strategic-environment) (`C-MKT`):** External market structure governs competitive ceilings and switching barriers; Report D explains the *human and organizational forces* driving customers to stay put or switch across those barriers.
 
 ---
 
@@ -810,7 +810,7 @@ Real competition is defined by what the customer hires *instead* to perform the 
 
 ## 8. Economic Seriousness vs. Phantom Opportunity
 
-Demand is verified by **Willingness to Sacrifice (WTS)**—what the customer actually gives up (budget reallocation, time, workflow disruption, reputational endorsement, retiring a legacy tool)—aligned strictly with Report B's Evidence Ladder (`Tier 0`–`Tier 4`):
+Demand is verified by **Willingness to Sacrifice (WTS)**—what the customer actually gives up (budget reallocation, time, workflow disruption, reputational endorsement, retiring a legacy tool)—aligned strictly with [Report B](#b-operational-epistemology-and-decision-logic)'s Evidence Ladder (`Tier 0`–`Tier 4`):
 
 | Signal Class | Observed Behavior | Demand Diagnostic Verdict |
 |---|---|---|
@@ -883,10 +883,10 @@ To strip politeness and confirmation bias from customer discovery:
 ## 12. Boundary Discipline
 
 Report D establishes **what real demand exists, who feels and pays for it, and what forces govern switching**. It stops cleanly before:
-- **Which venture stage that demand qualifies the business for** → Report E (*Venture States & Scaling Logic*).
-- **How the offer is scoped, packaged, and positioned to win comparison** → Report F (*Offer Architecture & Positioning*).
-- **Pricing economics, margins, and unit-economic capture** → Report G (*Business Model Architecture*).
-- **Commercial acquisition channels and sales motions** → Report H (*Go-to-Market Architecture*).
+- **Which venture stage that demand qualifies the business for** → [Report E](#e-venture-states-stage-transitions-and-scaling-logic) (*Venture States & Scaling Logic*).
+- **How the offer is scoped, packaged, and positioned to win comparison** → [Report F](../by-report/f-offer-architecture-positioning-and-category-design.md) (*Offer Architecture & Positioning*).
+- **Pricing economics, margins, and unit-economic capture** → [Report G](../by-report/g-business-model-architecture-and-economic-capture.md) (*Business Model Architecture*).
+- **Commercial acquisition channels and sales motions** → [Report H](../by-report/h-go-to-market-architecture-and-commercial-motion.md) (*Go-to-Market Architecture*).
 
 ---
 
@@ -911,7 +911,7 @@ Report D establishes **what real demand exists, who feels and pays for it, and w
 
 ## 15. What Report D Gives the Canon
 
-Report D provides the **demand substrate (`D-DEM` + `D-JTBD`)** that anchors offer scoping, positioning, pricing, and GTM across Volume 2. Report E now closes **Volume 1 (Foundational Reality Layers)** by defining **Venture States, Stage Transitions, and Scaling Logic**—governing how an enterprise progresses safely from raw discovery to institutional scale without committing premature scaling suicide.
+Report D provides the **demand substrate (`D-DEM` + `D-JTBD`)** that anchors offer scoping, positioning, pricing, and GTM across Volume 2. [Report E](#e-venture-states-stage-transitions-and-scaling-logic) now closes **Volume 1 (Foundational Reality Layers)** by defining **Venture States, Stage Transitions, and Scaling Logic**—governing how an enterprise progresses safely from raw discovery to institutional scale without committing premature scaling suicide.
 
 ---
 
@@ -939,10 +939,10 @@ Report E closes **Volume 1 (Foundational Reality Layers)** by establishing the *
 
 ## 2. Inherited Foundations from Reports A–D
 
-- **From Report A (`A-ONT`):** A venture begins primarily as a discovery **Project** (Frames I & VI) and must progressively assemble Capture (Frame II), Coordination (Frame III), Conversion (Frame IV), and Institutional Legitimacy (Frame V) in the right sequence.
-- **From Report B (`B-ASM` / `B-EVD`):** Stage progression is earned strictly by **evidence tier upgrades** (`Tier 0` → `Tier 4`) on critical assumptions—never by calendar time, headcount growth, or capital raised.
-- **From Report C (`C-MKT` / `C-PWR`):** Different sources of Power emerge at different stages (e.g., Counter-Positioning and Cornered Resource at Origination; Scale, Network Economies, and Switching Costs during Takeoff; Branding and Process Power in Stability).
-- **From Report D (`D-DEM` / `D-JTBD`):** Crossing from early adopters to mainstream segments requires respecting shifts in behavioral clusters, Anxiety tolerance, and whole-product expectations.
+- **From [Report A](#a-venture-ontology-and-enterprise-reality) (`A-ONT`):** A venture begins primarily as a discovery **Project** (Frames I & VI) and must progressively assemble Capture (Frame II), Coordination (Frame III), Conversion (Frame IV), and Institutional Legitimacy (Frame V) in the right sequence.
+- **From [Report B](#b-operational-epistemology-and-decision-logic) (`B-ASM` / `B-EVD`):** Stage progression is earned strictly by **evidence tier upgrades** (`Tier 0` → `Tier 4`) on critical assumptions—never by calendar time, headcount growth, or capital raised.
+- **From [Report C](#c-market-structure-power-and-strategic-environment) (`C-MKT` / `C-PWR`):** Different sources of Power emerge at different stages (e.g., Counter-Positioning and Cornered Resource at Origination; Scale, Network Economies, and Switching Costs during Takeoff; Branding and Process Power in Stability).
+- **From [Report D](#d-customer-reality-demand-formation-and-opportunity-intelligence) (`D-DEM` / `D-JTBD`):** Crossing from early adopters to mainstream segments requires respecting shifts in behavioral clusters, Anxiety tolerance, and whole-product expectations.
 
 ---
 
@@ -998,8 +998,8 @@ Attempting to sell broadly to the horizontal mainstream right after early-adopte
 ### The Physics of Scaling Inflections
 Scaling changes the *nature* of the management problem at predictable thresholds:
 1. **The Penrose Effect (Managerial Capacity Ceiling):** Edith Penrose (1959) demonstrated that a firm's sustainable growth rate is strictly bounded by the rate at which existing managers can integrate and train new managers. Expanding headcount faster than institutional assimilation degrades quality, decision coherence, and unit economics simultaneously.
-2. **Greiner's Growth Crises (1972/1998):** Each stable era of organizational growth terminates in a structural crisis requiring a redesign of authority (Creativity → *Leadership Crisis*; Direction → *Autonomy Crisis*; Delegation → *Control Crisis*; Coordination → *Red Tape Crisis*—operationalized in Report K).
-3. **Dunbar & Coordination Thresholds:** Informal all-hands alignment works up to ~10–15 people; functional specialization emerges around 20–50; middle-management layers and explicit written operating rhythms (Report N) become mandatory past ~50–150.
+2. **Greiner's Growth Crises (1972/1998):** Each stable era of organizational growth terminates in a structural crisis requiring a redesign of authority (Creativity → *Leadership Crisis*; Direction → *Autonomy Crisis*; Delegation → *Control Crisis*; Coordination → *Red Tape Crisis*—operationalized in [Report K](../by-report/k-organizational-design-stakeholder-alignment-and-decision-rights.md)).
+3. **Dunbar & Coordination Thresholds:** Informal all-hands alignment works up to ~10–15 people; functional specialization emerges around 20–50; middle-management layers and explicit written operating rhythms ([Report N](../by-report/n-execution-control-measurement-systems-and-institutional-artifacts.md)) become mandatory past ~50–150.
 4. **Channel & Cohort Exhaustion ("Law of Shitty Click-Throughs" & Early-Adopter Cliff):** Mainstream cohorts systematically exhibit higher CAC and lower organic patience than early adopters. Unit economics measured on referral-driven early cohorts almost always degrade during State 3–4 scale unless actively re-engineered.
 
 ---
@@ -1031,7 +1031,7 @@ At every formal stage review, leadership has exactly five disciplined moves—ne
 2. **Pivot (Structured Layer Reconfiguration):** A specific lower-layer assumption failed cleanly, while adjacent assets or customer insights reveal a stronger hypothesis (Ries, 2011—customer-segment pivot, problem pivot, business-model pivot, channel pivot). *Crucial rule:* A pivot must explicitly drop the invalidated hypothesis and reset stage expectations—never disguise a pivot as continued Stage 4 scaling!
 3. **Hold / Consolidate (Fix Structural Debt Before Scaling):** Demand is real, but unit economics, delivery reliability, org coordination, or compliance debt would shatter under 3x volume. Freeze expansion spend until the lagging dimension catches up.
 4. **Scale (Advance Regime):** All mandatory exit gates are verified with Tier 3–4 evidence across unsubsidized cohorts; shift deliberately into Execution capital and repeatable capacity build.
-5. **Terminate / Return Capital (Efficient Disengagement):** Multiple structured pivots fail to produce Tier 3–4 pull, or market structure renders positive capture unachievable within available runway. Execute an orderly wind-down, asset sale, or acqui-hire before burning remaining trust and cash (Report M).
+5. **Terminate / Return Capital (Efficient Disengagement):** Multiple structured pivots fail to produce Tier 3–4 pull, or market structure renders positive capture unachievable within available runway. Execute an orderly wind-down, asset sale, or acqui-hire before burning remaining trust and cash ([Report M](../by-report/m-venture-diagnostics-failure-modes-and-corrective-intervention.md)).
 
 ---
 
@@ -1082,7 +1082,7 @@ Report E closes **Volume 1 (Foundational Reality Layers: Reports A–E)**. With 
 
 ## 13. Source Conflict and Trade-off Map
 
-- **Blitzscaling / Land-Grab Speed (Hoffman & Yeh) vs. Disciplined Stage-Gating (Blank / Marmer):** In rare winner-take-all network-effect arenas (Report C), moving aggressively to lock in Liquidity/Network Economies can justify elevated burn before full margin optimization. Yet invoking "blitzscaling" in ordinary non-network markets is the #1 rationalization for fatal premature scaling. **VFC Integration:** Authorize accelerated burn ahead of full efficiency *only* when (a) core beachhead retention is already verified (State 2 passed), (b) genuine winner-take-most Network or Scale Economies are structurally proven (`C-PWR`), and (c) capital availability spans the entire gap to defensible scale.
+- **Blitzscaling / Land-Grab Speed (Hoffman & Yeh) vs. Disciplined Stage-Gating (Blank / Marmer):** In rare winner-take-all network-effect arenas ([Report C](#c-market-structure-power-and-strategic-environment)), moving aggressively to lock in Liquidity/Network Economies can justify elevated burn before full margin optimization. Yet invoking "blitzscaling" in ordinary non-network markets is the #1 rationalization for fatal premature scaling. **VFC Integration:** Authorize accelerated burn ahead of full efficiency *only* when (a) core beachhead retention is already verified (State 2 passed), (b) genuine winner-take-most Network or Scale Economies are structurally proven (`C-PWR`), and (c) capital availability spans the entire gap to defensible scale.
 - **Continuous Iteration vs. Hard Stage Gates:** Rigid corporate stage-gates can slow down nimble early experiments. **VFC Integration:** Keep gates lightweight and fast inside Search (gating *burn commitments*, not cheap Type 2 learning experiments); enforce hard quantitative gates strictly at regime transitions where fixed costs step up.
 
 ---

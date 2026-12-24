@@ -1,3 +1,48 @@
+---
+type: Reference
+title: "E. Venture States, Stage Transitions, and Scaling Logic"
+description: "Defines the six maturity states (State 0–5), Search vs. Execution regime shift, Moore's Chasm & Bowling Alley sequencing, Penrose/Greiner inflections, and premature-scaling circuit breakers (E-STG)."
+tags:
+  - venture-formulation
+  - enterprise-systems
+  - venture
+  - states
+  - stage
+  - transitions
+  - e-stg
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-venture-ontology-and-enterprise-reality.md"
+    title: "A. Venture Ontology and Enterprise Reality"
+  - id: canon-b-asm
+    resource: "/b-operational-epistemology-and-decision-logic.md"
+    title: "B. Operational Epistemology and Decision Logic"
+  - id: canon-c-mkt
+    resource: "/c-market-structure-power-and-strategic-environment.md"
+    title: "C. Market Structure, Power, and Strategic Environment"
+  - id: canon-d-dem
+    resource: "/d-customer-reality-demand-formation-and-opportunity-intelligence.md"
+    title: "D. Customer Reality, Demand Formation, and Opportunity Intelligence"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039191"
+    title: "Stunspot's Guide to Business Venture Formulation (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report E (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Business Venture Formulation"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "E"
+x-cd-artifact-id: "E-STG"
+x-cd-volume: "Volume 1. A-E — Foundational Reality Layers"
+---
 # E. Venture States, Stage Transitions, and Scaling Logic
 
 ## 1. Abstract
@@ -8,10 +53,10 @@ Report E closes **Volume 1 (Foundational Reality Layers)** by establishing the *
 
 ## 2. Inherited Foundations from Reports A–D
 
-- **From Report A (`A-ONT`):** A venture begins primarily as a discovery **Project** (Frames I & VI) and must progressively assemble Capture (Frame II), Coordination (Frame III), Conversion (Frame IV), and Institutional Legitimacy (Frame V) in the right sequence.
-- **From Report B (`B-ASM` / `B-EVD`):** Stage progression is earned strictly by **evidence tier upgrades** (`Tier 0` → `Tier 4`) on critical assumptions—never by calendar time, headcount growth, or capital raised.
-- **From Report C (`C-MKT` / `C-PWR`):** Different sources of Power emerge at different stages (e.g., Counter-Positioning and Cornered Resource at Origination; Scale, Network Economies, and Switching Costs during Takeoff; Branding and Process Power in Stability).
-- **From Report D (`D-DEM` / `D-JTBD`):** Crossing from early adopters to mainstream segments requires respecting shifts in behavioral clusters, Anxiety tolerance, and whole-product expectations.
+- **From [Report A](./a-venture-ontology-and-enterprise-reality.md) (`A-ONT`):** A venture begins primarily as a discovery **Project** (Frames I & VI) and must progressively assemble Capture (Frame II), Coordination (Frame III), Conversion (Frame IV), and Institutional Legitimacy (Frame V) in the right sequence.
+- **From [Report B](./b-operational-epistemology-and-decision-logic.md) (`B-ASM` / `B-EVD`):** Stage progression is earned strictly by **evidence tier upgrades** (`Tier 0` → `Tier 4`) on critical assumptions—never by calendar time, headcount growth, or capital raised.
+- **From [Report C](./c-market-structure-power-and-strategic-environment.md) (`C-MKT` / `C-PWR`):** Different sources of Power emerge at different stages (e.g., Counter-Positioning and Cornered Resource at Origination; Scale, Network Economies, and Switching Costs during Takeoff; Branding and Process Power in Stability).
+- **From [Report D](./d-customer-reality-demand-formation-and-opportunity-intelligence.md) (`D-DEM` / `D-JTBD`):** Crossing from early adopters to mainstream segments requires respecting shifts in behavioral clusters, Anxiety tolerance, and whole-product expectations.
 
 ---
 
@@ -67,8 +112,8 @@ Attempting to sell broadly to the horizontal mainstream right after early-adopte
 ### The Physics of Scaling Inflections
 Scaling changes the *nature* of the management problem at predictable thresholds:
 1. **The Penrose Effect (Managerial Capacity Ceiling):** Edith Penrose (1959) demonstrated that a firm's sustainable growth rate is strictly bounded by the rate at which existing managers can integrate and train new managers. Expanding headcount faster than institutional assimilation degrades quality, decision coherence, and unit economics simultaneously.
-2. **Greiner's Growth Crises (1972/1998):** Each stable era of organizational growth terminates in a structural crisis requiring a redesign of authority (Creativity → *Leadership Crisis*; Direction → *Autonomy Crisis*; Delegation → *Control Crisis*; Coordination → *Red Tape Crisis*—operationalized in Report K).
-3. **Dunbar & Coordination Thresholds:** Informal all-hands alignment works up to ~10–15 people; functional specialization emerges around 20–50; middle-management layers and explicit written operating rhythms (Report N) become mandatory past ~50–150.
+2. **Greiner's Growth Crises (1972/1998):** Each stable era of organizational growth terminates in a structural crisis requiring a redesign of authority (Creativity → *Leadership Crisis*; Direction → *Autonomy Crisis*; Delegation → *Control Crisis*; Coordination → *Red Tape Crisis*—operationalized in [Report K](./k-organizational-design-stakeholder-alignment-and-decision-rights.md)).
+3. **Dunbar & Coordination Thresholds:** Informal all-hands alignment works up to ~10–15 people; functional specialization emerges around 20–50; middle-management layers and explicit written operating rhythms ([Report N](./n-execution-control-measurement-systems-and-institutional-artifacts.md)) become mandatory past ~50–150.
 4. **Channel & Cohort Exhaustion ("Law of Shitty Click-Throughs" & Early-Adopter Cliff):** Mainstream cohorts systematically exhibit higher CAC and lower organic patience than early adopters. Unit economics measured on referral-driven early cohorts almost always degrade during State 3–4 scale unless actively re-engineered.
 
 ---
@@ -100,7 +145,7 @@ At every formal stage review, leadership has exactly five disciplined moves—ne
 2. **Pivot (Structured Layer Reconfiguration):** A specific lower-layer assumption failed cleanly, while adjacent assets or customer insights reveal a stronger hypothesis (Ries, 2011—customer-segment pivot, problem pivot, business-model pivot, channel pivot). *Crucial rule:* A pivot must explicitly drop the invalidated hypothesis and reset stage expectations—never disguise a pivot as continued Stage 4 scaling!
 3. **Hold / Consolidate (Fix Structural Debt Before Scaling):** Demand is real, but unit economics, delivery reliability, org coordination, or compliance debt would shatter under 3x volume. Freeze expansion spend until the lagging dimension catches up.
 4. **Scale (Advance Regime):** All mandatory exit gates are verified with Tier 3–4 evidence across unsubsidized cohorts; shift deliberately into Execution capital and repeatable capacity build.
-5. **Terminate / Return Capital (Efficient Disengagement):** Multiple structured pivots fail to produce Tier 3–4 pull, or market structure renders positive capture unachievable within available runway. Execute an orderly wind-down, asset sale, or acqui-hire before burning remaining trust and cash (Report M).
+5. **Terminate / Return Capital (Efficient Disengagement):** Multiple structured pivots fail to produce Tier 3–4 pull, or market structure renders positive capture unachievable within available runway. Execute an orderly wind-down, asset sale, or acqui-hire before burning remaining trust and cash ([Report M](./m-venture-diagnostics-failure-modes-and-corrective-intervention.md)).
 
 ---
 
@@ -151,7 +196,7 @@ Report E closes **Volume 1 (Foundational Reality Layers: Reports A–E)**. With 
 
 ## 13. Source Conflict and Trade-off Map
 
-- **Blitzscaling / Land-Grab Speed (Hoffman & Yeh) vs. Disciplined Stage-Gating (Blank / Marmer):** In rare winner-take-all network-effect arenas (Report C), moving aggressively to lock in Liquidity/Network Economies can justify elevated burn before full margin optimization. Yet invoking "blitzscaling" in ordinary non-network markets is the #1 rationalization for fatal premature scaling. **VFC Integration:** Authorize accelerated burn ahead of full efficiency *only* when (a) core beachhead retention is already verified (State 2 passed), (b) genuine winner-take-most Network or Scale Economies are structurally proven (`C-PWR`), and (c) capital availability spans the entire gap to defensible scale.
+- **Blitzscaling / Land-Grab Speed (Hoffman & Yeh) vs. Disciplined Stage-Gating (Blank / Marmer):** In rare winner-take-all network-effect arenas ([Report C](./c-market-structure-power-and-strategic-environment.md)), moving aggressively to lock in Liquidity/Network Economies can justify elevated burn before full margin optimization. Yet invoking "blitzscaling" in ordinary non-network markets is the #1 rationalization for fatal premature scaling. **VFC Integration:** Authorize accelerated burn ahead of full efficiency *only* when (a) core beachhead retention is already verified (State 2 passed), (b) genuine winner-take-most Network or Scale Economies are structurally proven (`C-PWR`), and (c) capital availability spans the entire gap to defensible scale.
 - **Continuous Iteration vs. Hard Stage Gates:** Rigid corporate stage-gates can slow down nimble early experiments. **VFC Integration:** Keep gates lightweight and fast inside Search (gating *burn commitments*, not cheap Type 2 learning experiments); enforce hard quantitative gates strictly at regime transitions where fixed costs step up.
 
 ---

@@ -16,10 +16,10 @@ Report L opens **Volume 3 (Constraint, Legitimacy, and Control Layers: Reports L
 
 ## 2. Inherited Foundations from Volumes 1–2 (Reports A–K)
 
-- **From Report A (`A-ONT`):** Operationalizes **Frame V (Legitimacy-Seeking Institutional Actor)** and the legal boundary of **Frame III (Coordination System)**.
-- **From Report C (`C-MKT` / `C-PWR`):** Translates external regulatory barriers into concrete compliance engineering and regulatory-moat execution.
-- **From Report E (`E-STG`):** Institutional governance intensity scales with stage—State 1 requires clean incorporation, IP assignments, and basic privacy hygiene; State 3–5 enterprise/regulated scale requires audit-grade certifications, board oversight systems, and formal risk governance.
-- **From Report J (`J-CAP`) & Report K (`K-ORG`):** Cap tables, investor protective provisions, and internal decision rights operate inside the legal entity and fiduciary duties established here.
+- **From [Report A](../by-report/a-venture-ontology-and-enterprise-reality.md) (`A-ONT`):** Operationalizes **Frame V (Legitimacy-Seeking Institutional Actor)** and the legal boundary of **Frame III (Coordination System)**.
+- **From [Report C](../by-report/c-market-structure-power-and-strategic-environment.md) (`C-MKT` / `C-PWR`):** Translates external regulatory barriers into concrete compliance engineering and regulatory-moat execution.
+- **From [Report E](../by-report/e-venture-states-stage-transitions-and-scaling-logic.md) (`E-STG`):** Institutional governance intensity scales with stage—State 1 requires clean incorporation, IP assignments, and basic privacy hygiene; State 3–5 enterprise/regulated scale requires audit-grade certifications, board oversight systems, and formal risk governance.
+- **From [Report J](../by-report/j-capital-strategy-resource-assembly-and-strategic-resourcing.md) (`J-CAP`) & [Report K](../by-report/k-organizational-design-stakeholder-alignment-and-decision-rights.md) (`K-ORG`):** Cap tables, investor protective provisions, and internal decision rights operate inside the legal entity and fiduciary duties established here.
 
 ---
 
@@ -173,9 +173,9 @@ Prioritize external and internal constituencies across three dynamic attributes�
 ## 14. Boundary Discipline
 
 Report L governs **legal entity architecture, fiduciary oversight, regulatory admissibility, security/privacy trust architecture, IP stewardship, ethics/SLO, and institutional debt**. It remains cleanly bounded from:
-- **Internal org charts, executive decision rights, and employee incentives** → Report K (*Organizational Design*).
-- **Forensic cross-layer pathology diagnosis and turnaround triage** → Report M (*Venture Diagnostics*).
-- **Ongoing operating metrics, review cadences, and unified execution controls** → Report N (*Execution Control*).
+- **Internal org charts, executive decision rights, and employee incentives** → [Report K](../by-report/k-organizational-design-stakeholder-alignment-and-decision-rights.md) (*Organizational Design*).
+- **Forensic cross-layer pathology diagnosis and turnaround triage** → [Report M](#m-venture-diagnostics-failure-modes-and-corrective-intervention) (*Venture Diagnostics*).
+- **Ongoing operating metrics, review cadences, and unified execution controls** → [Report N](#n-execution-control-measurement-systems-and-institutional-artifacts) (*Execution Control*).
 - **Specific jurisdictional legal/tax advice:** This doctrine equips models and founders to surface risks and ask sharper questions—it is **not** a substitute for licensed legal, tax, or compliance counsel.
 
 ---
@@ -201,7 +201,7 @@ Report L governs **legal entity architecture, fiduciary oversight, regulatory ad
 
 ## 17. What Report L Gives the Canon
 
-Report L gives the canon its **institutional admissibility and debt-control layer (`L-IAR`)**, ensuring ventures preserve legal standing, asset ownership, security integrity, and social permission as they scale. Report M next builds the **Venture Pathology Atlas (`M-DXR` / `M-TRG`)**—a cross-layer diagnostic and triage engine for identifying structural sickness across Reports A–L and intervening before collapse.
+Report L gives the canon its **institutional admissibility and debt-control layer (`L-IAR`)**, ensuring ventures preserve legal standing, asset ownership, security integrity, and social permission as they scale. [Report M](#m-venture-diagnostics-failure-modes-and-corrective-intervention) next builds the **Venture Pathology Atlas (`M-DXR` / `M-TRG`)**—a cross-layer diagnostic and triage engine for identifying structural sickness across Reports A–L and intervening before collapse.
 
 ---
 
@@ -233,7 +233,7 @@ Report M serves as the **forensic pathology lab and corrective-triage manual** o
 Report M operates as a **cross-layer forensic overlay** scanning every preceding layer of the canon:
 - **Foundational Reality Lesions (Reports A–E):** Ontological collapse (`A-ONT`), epistemic contamination and stated-preference traps (`B-ASM`/`B-EVD`), hostile or aggregated market structure (`C-MKT`), phantom demand (`D-DEM`), and premature scaling (`E-STG`).
 - **Core Operating Lesions (Reports F–K):** Over-engineered or illegible offers (`F-OFR`/`F-POS`), negative unit economics, pricing inversion, or working-capital squeeze (`G-BMA`/`G-UEM`), channel-model mismatch and no-decision pipelines (`H-GTM`), Kingman queueing collapse and hidden factories (`I-OPM`), toxic capital terms or default-dead burn (`J-CAP`), and founder bottlenecks or rational sabotage (`K-ORG`/`K-DRT`).
-- **Institutional Lesions (Report L):** Compounding governance, compliance, IP, security, and legitimacy debt (`L-IAR`).
+- **Institutional Lesions ([Report L](#l-governance-legitimacy-and-institutional-constraint)):** Compounding governance, compliance, IP, security, and legitimacy debt (`L-IAR`).
 
 ---
 
@@ -316,7 +316,7 @@ Lagging alarms (*missed payroll, covenant breach, mass churn*) confirm damage th
 | **Organizational Health (`K`)** | Rising decision latency ("meetings about meetings"); unforced departure of top builders; high fresh-hire "WTF" friction. | Founder bottleneck, shadow authority, or cultural normalization of deviance. |
 | **Institutional Posture (`L`)** | Lengthening enterprise InfoSec/Legal redline cycles; recurring audit exceptions. | Accumulating Compliance, Security, or Trust Debt. |
 
-**Statistical Discipline Against Panic (Linking to Report N):** Distinguish **common-cause noise** (ordinary week-to-week fluctuation inside normal bounds) from **special-cause / sustained structural shifts** (persistent multi-period directional drift or abrupt process breaks). Trigger major structural surgery only on verified persistence or corroborated multi-signal breakdown—never whiplash the organization over one noisy week!
+**Statistical Discipline Against Panic (Linking to [Report N](#n-execution-control-measurement-systems-and-institutional-artifacts)):** Distinguish **common-cause noise** (ordinary week-to-week fluctuation inside normal bounds) from **special-cause / sustained structural shifts** (persistent multi-period directional drift or abrupt process breaks). Trigger major structural surgery only on verified persistence or corroborated multi-signal breakdown—never whiplash the organization over one noisy week!
 
 ---
 
@@ -389,7 +389,7 @@ Corrective action follows strict clinical priority—never redesign a product wh
 
 ## 12. Boundary Discipline
 
-Report M governs **cross-layer pathology localization, epistemic-contamination auditing, distress diagnostics, and corrective triage sequencing**. It hands directly into **Report N**—which completes Volume 3 and unifies every artifact from Reports A through M into an ongoing **execution-control, measurement, routing, and go/no-go steering architecture** so pathologies are prevented or caught early rather than discovered in triage.
+Report M governs **cross-layer pathology localization, epistemic-contamination auditing, distress diagnostics, and corrective triage sequencing**. It hands directly into **[Report N](#n-execution-control-measurement-systems-and-institutional-artifacts)**—which completes Volume 3 and unifies every artifact from Reports A through M into an ongoing **execution-control, measurement, routing, and go/no-go steering architecture** so pathologies are prevented or caught early rather than discovered in triage.
 
 ---
 
@@ -414,7 +414,7 @@ Report M governs **cross-layer pathology localization, epistemic-contamination a
 
 ## 15. What Report M Gives the Canon
 
-Report M gives the Venture Formulation Canon its **clinical pathology and triage engine (`M-DXR` + `M-TRG`)**, closing the gap between abstract failure warnings and surgical intervention across every layer A–L. Report N now closes **Volume 3** and completes the entire canon by unifying **all thirteen preceding reports' artifacts (`A-ONT` through `M-DXR`)** into one lightweight, steerable **Execution Control, Measurement, and Go/No-Go Governance System**.
+Report M gives the Venture Formulation Canon its **clinical pathology and triage engine (`M-DXR` + `M-TRG`)**, closing the gap between abstract failure warnings and surgical intervention across every layer A–L. [Report N](#n-execution-control-measurement-systems-and-institutional-artifacts) now closes **Volume 3** and completes the entire canon by unifying **all thirteen preceding reports' artifacts (`A-ONT` through `M-DXR`)** into one lightweight, steerable **Execution Control, Measurement, and Go/No-Go Governance System**.
 
 ---
 
@@ -467,19 +467,19 @@ Report N consolidates every named operational artifact across the canon into one
 
 | Canon ID | Artifact Name | Owning Report | Runtime Tier | What Failure It Prevents |
 |---|---|---|---|---|
-| `A-ONT` | **Venture Ontology Record** (6 frames, `WTP − SOC`, `(P − C)/(WTP − SOC)`) | Report A | Tier 1 (Context Hook) | Product ≠ company, revenue ≠ viability, mission ≠ margin |
-| `B-ASM` / `B-EVD` | **Assumption Stack Ledger & Evidence-Commitment Ladder (`Tier 0`–`4`)** | Report B | Tier 2 (Epistemic Lens) | Intuition theater, stated-as-revealed traps, sunk-cost escalation |
-| `C-MKT` / `C-PWR` | **Market Structure Map & 7 Powers Defensibility Audit** | Report C | Tier 2 (Arena Lens) | Unprofitable arenas, aggregator traps, operational-excellence ≠ moat |
-| `D-DEM` / `D-JTBD` | **Demand Reality Profile & Four-Forces Substitution Map** | Report D | Tier 2 (Demand Lens) | Polite responses, demographic personas, user–buyer disconnect |
-| `E-STG` | **Venture Stage-Gate & Scaling Readiness Record (`State 0`–`5`)** | Report E | Tier 1 (Context Hook) | Funding-label illusions, premature scaling, Chasm belly-flops |
-| `F-OFR` / `F-POS` | **Offer Architecture Spec & Competitive Positioning Canvas** | Report F | Tier 2 (Offer Lens) | Over-engineering, category illegibility, cheap-talk claims |
-| `G-BMA` / `G-UEM` | **Business Model Architecture & Unit Economics Ledger** | Report G | Tier 2 (Economic Lens) | Negative-margin scale, LTV infinity bugs, positive-CCC crunch, leakage |
-| `H-GTM` | **Commercial Motion & Four-Fits Alignment Record** | Report H | Tier 2 (Commercial Lens) | ARPU–CAC danger zone, no-decision stagnation, mercenary growth |
-| `I-OPM` | **Operating Model & Delivery Bottleneck Map** | Report I | Tier 2 (Delivery Lens) | Kingman queueing collapse, hidden factories, coordination neglect |
-| `J-CAP` / `J-RES` | **Capital Fit & Strategic Resource Assembly Plan** | Report J | Tier 2 (Capital Lens) | SAFE stacking surprises, toxic RBF/debt, Default-Dead drift, lock-in |
-| `K-ORG` / `K-DRT` | **Organizational Coherence & Decision-Rights Matrix** | Report K | Tier 2 (Authority Lens) | Founder bottlenecks, consensus addiction, rational sabotage, Type 1 SLA bugs |
-| `L-IAR` | **Institutional Admissibility & Debt Register** | Report L | Tier 2–3 (Permission Gate) | Contractor IP defects, compliance stops, privacy theater, *Caremark* gaps |
-| `M-DXR` / `M-TRG` | **Venture Diagnostic Record & Corrective Triage Plan** | Report M | Tier 2–3 (Forensic Lens) | Iatrogenic "cures," normalization of deviance, metric-scope false alarms |
+| `A-ONT` | **Venture Ontology Record** (6 frames, `WTP − SOC`, `(P − C)/(WTP − SOC)`) | [Report A](../by-report/a-venture-ontology-and-enterprise-reality.md) | Tier 1 (Context Hook) | Product ≠ company, revenue ≠ viability, mission ≠ margin |
+| `B-ASM` / `B-EVD` | **Assumption Stack Ledger & Evidence-Commitment Ladder (`Tier 0`–`4`)** | [Report B](../by-report/b-operational-epistemology-and-decision-logic.md) | Tier 2 (Epistemic Lens) | Intuition theater, stated-as-revealed traps, sunk-cost escalation |
+| `C-MKT` / `C-PWR` | **Market Structure Map & 7 Powers Defensibility Audit** | [Report C](../by-report/c-market-structure-power-and-strategic-environment.md) | Tier 2 (Arena Lens) | Unprofitable arenas, aggregator traps, operational-excellence ≠ moat |
+| `D-DEM` / `D-JTBD` | **Demand Reality Profile & Four-Forces Substitution Map** | [Report D](../by-report/d-customer-reality-demand-formation-and-opportunity-intelligence.md) | Tier 2 (Demand Lens) | Polite responses, demographic personas, user–buyer disconnect |
+| `E-STG` | **Venture Stage-Gate & Scaling Readiness Record (`State 0`–`5`)** | [Report E](../by-report/e-venture-states-stage-transitions-and-scaling-logic.md) | Tier 1 (Context Hook) | Funding-label illusions, premature scaling, Chasm belly-flops |
+| `F-OFR` / `F-POS` | **Offer Architecture Spec & Competitive Positioning Canvas** | [Report F](../by-report/f-offer-architecture-positioning-and-category-design.md) | Tier 2 (Offer Lens) | Over-engineering, category illegibility, cheap-talk claims |
+| `G-BMA` / `G-UEM` | **Business Model Architecture & Unit Economics Ledger** | [Report G](../by-report/g-business-model-architecture-and-economic-capture.md) | Tier 2 (Economic Lens) | Negative-margin scale, LTV infinity bugs, positive-CCC crunch, leakage |
+| `H-GTM` | **Commercial Motion & Four-Fits Alignment Record** | [Report H](../by-report/h-go-to-market-architecture-and-commercial-motion.md) | Tier 2 (Commercial Lens) | ARPU–CAC danger zone, no-decision stagnation, mercenary growth |
+| `I-OPM` | **Operating Model & Delivery Bottleneck Map** | [Report I](../by-report/i-operating-model-delivery-systems-and-capability-design.md) | Tier 2 (Delivery Lens) | Kingman queueing collapse, hidden factories, coordination neglect |
+| `J-CAP` / `J-RES` | **Capital Fit & Strategic Resource Assembly Plan** | [Report J](../by-report/j-capital-strategy-resource-assembly-and-strategic-resourcing.md) | Tier 2 (Capital Lens) | SAFE stacking surprises, toxic RBF/debt, Default-Dead drift, lock-in |
+| `K-ORG` / `K-DRT` | **Organizational Coherence & Decision-Rights Matrix** | [Report K](../by-report/k-organizational-design-stakeholder-alignment-and-decision-rights.md) | Tier 2 (Authority Lens) | Founder bottlenecks, consensus addiction, rational sabotage, Type 1 SLA bugs |
+| `L-IAR` | **Institutional Admissibility & Debt Register** | [Report L](#l-governance-legitimacy-and-institutional-constraint) | Tier 2–3 (Permission Gate) | Contractor IP defects, compliance stops, privacy theater, *Caremark* gaps |
+| `M-DXR` / `M-TRG` | **Venture Diagnostic Record & Corrective Triage Plan** | [Report M](#m-venture-diagnostics-failure-modes-and-corrective-intervention) | Tier 2–3 (Forensic Lens) | Iatrogenic "cures," normalization of deviance, metric-scope false alarms |
 | `N-CTL` / `N-GOV` | **Execution Control Stack, Cadence Ledger & Go/No-Go Gate Protocol** | Report N | Tier 3 (Steering Layer) | Measurement theater, narrative drift, orphaned experiments, unsteerable scale |
 
 **Anti-Bureaucracy Rule:** Never force an operator or assistant to fill out all fourteen templates on a simple question. Silently orient via Tier 1 (`A-ONT`, `E-STG`), fire **only the 1–3 Tier 2 lenses earned by the live problem**, and escalate to full Tier 3 Go/No-Go review strictly on major stage transitions, capital commitments, or crisis triage.

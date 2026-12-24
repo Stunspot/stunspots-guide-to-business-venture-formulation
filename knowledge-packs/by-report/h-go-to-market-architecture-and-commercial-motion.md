@@ -1,3 +1,57 @@
+---
+type: Reference
+title: "H. Go-to-Market Architecture and Commercial Motion"
+description: "Engineers commercial flow across 95:5 demand capture/creation, Balfour's Four Fits (ARPU–CAC law), PLG/SLG/PLS motions, 1-quarter lagged Magic Number, JOLT Effect risk reversal, and TTV/NRR compounding (H-GTM)."
+tags:
+  - venture-formulation
+  - enterprise-systems
+  - go-to-market
+  - architecture
+  - commercial
+  - motion
+  - h-gtm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-venture-ontology-and-enterprise-reality.md"
+    title: "A. Venture Ontology and Enterprise Reality"
+  - id: canon-b-asm
+    resource: "/b-operational-epistemology-and-decision-logic.md"
+    title: "B. Operational Epistemology and Decision Logic"
+  - id: canon-c-mkt
+    resource: "/c-market-structure-power-and-strategic-environment.md"
+    title: "C. Market Structure, Power, and Strategic Environment"
+  - id: canon-d-dem
+    resource: "/d-customer-reality-demand-formation-and-opportunity-intelligence.md"
+    title: "D. Customer Reality, Demand Formation, and Opportunity Intelligence"
+  - id: canon-e-stg
+    resource: "/e-venture-states-stage-transitions-and-scaling-logic.md"
+    title: "E. Venture States, Stage Transitions, and Scaling Logic"
+  - id: canon-f-ofr
+    resource: "/f-offer-architecture-positioning-and-category-design.md"
+    title: "F. Offer Architecture, Positioning, and Category Design"
+  - id: canon-g-bma
+    resource: "/g-business-model-architecture-and-economic-capture.md"
+    title: "G. Business Model Architecture and Economic Capture"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039191"
+    title: "Stunspot's Guide to Business Venture Formulation (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report H (8 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Business Venture Formulation"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "H"
+x-cd-artifact-id: "H-GTM"
+x-cd-volume: "Volume 2. F-K — Core Operating Domains"
+---
 # H. Go-to-Market Architecture and Commercial Motion
 
 ## 1. Abstract
@@ -8,10 +62,10 @@ Report H defines **Go-to-Market (GTM) architecture as an integrated commercial f
 
 ## 2. Inherited Foundations from Reports A–G
 
-- **From Report D (`D-DEM` / `D-JTBD`):** GTM inherits buyer behavioral clusters, stakeholder topology (User, Economic Buyer, Champion, Gatekeeper), triggering moments, and switching anxieties.
-- **From Report E (`E-STG`):** Repeatable GTM is the defining exit gate of **State 3**; scaling paid channels or hiring sales fleets during States 1–2 constitutes premature scaling.
-- **From Report F (`F-OFR` / `F-POS`):** GTM amplifies positioning and proof signals—it cannot compensate for an illegible category or unconvincing differentiation.
-- **From Report G (`G-BMA` / `G-UEM`):** Annual contract value (ACV/ARPA), gross margin, and CAC payback bounds dictate mathematically which acquisition channels and sales motions the venture can afford.
+- **From [Report D](./d-customer-reality-demand-formation-and-opportunity-intelligence.md) (`D-DEM` / `D-JTBD`):** GTM inherits buyer behavioral clusters, stakeholder topology (User, Economic Buyer, Champion, Gatekeeper), triggering moments, and switching anxieties.
+- **From [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md) (`E-STG`):** Repeatable GTM is the defining exit gate of **State 3**; scaling paid channels or hiring sales fleets during States 1–2 constitutes premature scaling.
+- **From [Report F](./f-offer-architecture-positioning-and-category-design.md) (`F-OFR` / `F-POS`):** GTM amplifies positioning and proof signals—it cannot compensate for an illegible category or unconvincing differentiation.
+- **From [Report G](./g-business-model-architecture-and-economic-capture.md) (`G-BMA` / `G-UEM`):** Annual contract value (ACV/ARPA), gross margin, and CAC payback bounds dictate mathematically which acquisition channels and sales motions the venture can afford.
 
 ---
 
@@ -89,7 +143,7 @@ Commercial scalability fails whenever market, product, channel, and business mod
 
 ## 8. Commercial Efficiency Math, TTV, and Expansion Compounding
 
-Aligning strictly with Report G's unit-economics definitions (`G-UEM`), GTM leadership monitors three core efficiency and velocity instruments:
+Aligning strictly with [Report G](./g-business-model-architecture-and-economic-capture.md)'s unit-economics definitions (`G-UEM`), GTM leadership monitors three core efficiency and velocity instruments:
 
 ```text
 1. CAC Payback Period (Months):
@@ -170,10 +224,10 @@ Use predictive scoring and intent signals strictly as **triage prioritization ai
 ## 13. Boundary Discipline
 
 Report H governs **demand activation, channel architecture, sales motions, conversion de-risking, onboarding TTV, retention/expansion execution, and RevOps telemetry**. It remains cleanly bounded from:
-- **Whether genuine customer pain exists** → Report D (*Customer Reality*).
-- **Offer scoping, category framing, and differentiation** → Report F (*Offer Architecture & Positioning*).
-- **Underlying pricing economics, gross margin, and CCC** → Report G (*Business Model Architecture*).
-- **Internal delivery capacity fulfilling sold demand** → Report I (*Operating Model*).
+- **Whether genuine customer pain exists** → [Report D](./d-customer-reality-demand-formation-and-opportunity-intelligence.md) (*Customer Reality*).
+- **Offer scoping, category framing, and differentiation** → [Report F](./f-offer-architecture-positioning-and-category-design.md) (*Offer Architecture & Positioning*).
+- **Underlying pricing economics, gross margin, and CCC** → [Report G](./g-business-model-architecture-and-economic-capture.md) (*Business Model Architecture*).
+- **Internal delivery capacity fulfilling sold demand** → [Report I](./i-operating-model-delivery-systems-and-capability-design.md) (*Operating Model*).
 
 ---
 
@@ -198,7 +252,7 @@ Report H governs **demand activation, channel architecture, sales motions, conve
 
 ## 16. What Report H Gives the Canon
 
-Report H gives the canon its **commercial conversion and expansion architecture (`H-GTM`)**, turning a sound offer and business model into repeatable, measurable revenue throughput. Report I next builds the **Operating Model and Delivery Systems** required to fulfill every promise sold by GTM reliably, cleanly, and at target margin as volume scales.
+Report H gives the canon its **commercial conversion and expansion architecture (`H-GTM`)**, turning a sound offer and business model into repeatable, measurable revenue throughput. [Report I](./i-operating-model-delivery-systems-and-capability-design.md) next builds the **Operating Model and Delivery Systems** required to fulfill every promise sold by GTM reliably, cleanly, and at target margin as volume scales.
 
 ---
 

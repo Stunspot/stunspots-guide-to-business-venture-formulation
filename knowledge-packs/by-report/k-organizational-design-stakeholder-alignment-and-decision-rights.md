@@ -1,3 +1,66 @@
+---
+type: Reference
+title: "K. Organizational Design, Stakeholder Alignment, and Decision Rights"
+description: "Codifies singular accountability, RAPID/DACI rights, reversibility-calibrated escalation SLAs (Type 2 Default-Approve vs. Type 1 Default-HOLD), founder control trade-offs, incentive alignment, and Mintzberg/Greiner stage forms (K-ORG, K-DRT)."
+tags:
+  - venture-formulation
+  - enterprise-systems
+  - organizational
+  - design
+  - stakeholder
+  - alignment
+  - k-org
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-venture-ontology-and-enterprise-reality.md"
+    title: "A. Venture Ontology and Enterprise Reality"
+  - id: canon-b-asm
+    resource: "/b-operational-epistemology-and-decision-logic.md"
+    title: "B. Operational Epistemology and Decision Logic"
+  - id: canon-c-mkt
+    resource: "/c-market-structure-power-and-strategic-environment.md"
+    title: "C. Market Structure, Power, and Strategic Environment"
+  - id: canon-d-dem
+    resource: "/d-customer-reality-demand-formation-and-opportunity-intelligence.md"
+    title: "D. Customer Reality, Demand Formation, and Opportunity Intelligence"
+  - id: canon-e-stg
+    resource: "/e-venture-states-stage-transitions-and-scaling-logic.md"
+    title: "E. Venture States, Stage Transitions, and Scaling Logic"
+  - id: canon-f-ofr
+    resource: "/f-offer-architecture-positioning-and-category-design.md"
+    title: "F. Offer Architecture, Positioning, and Category Design"
+  - id: canon-g-bma
+    resource: "/g-business-model-architecture-and-economic-capture.md"
+    title: "G. Business Model Architecture and Economic Capture"
+  - id: canon-h-gtm
+    resource: "/h-go-to-market-architecture-and-commercial-motion.md"
+    title: "H. Go-to-Market Architecture and Commercial Motion"
+  - id: canon-i-opm
+    resource: "/i-operating-model-delivery-systems-and-capability-design.md"
+    title: "I. Operating Model, Delivery Systems, and Capability Design"
+  - id: canon-j-cap
+    resource: "/j-capital-strategy-resource-assembly-and-strategic-resourcing.md"
+    title: "J. Capital Strategy, Resource Assembly, and Strategic Resourcing"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039191"
+    title: "Stunspot's Guide to Business Venture Formulation (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report K (8 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Business Venture Formulation"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "K"
+x-cd-artifact-id: "K-ORG"
+x-cd-volume: "Volume 2. F-K — Core Operating Domains"
+---
 # K. Organizational Design, Stakeholder Alignment, and Decision Rights
 
 ## 1. Abstract
@@ -8,10 +71,10 @@ Report K closes **Volume 2 (Core Operating Domains)** by defining the **human co
 
 ## 2. Inherited Foundations from Reports A–J
 
-- **From Report A (`A-ONT`):** Directly operationalizes **Frame III (Coordination System)**—minimizing monitoring, bonding, and residual agency losses across owners, executives, and staff.
-- **From Report B (`B-ASM`):** Imports the **Type 1 (Irreversible) vs. Type 2 (Reversible)** decision distinction to calibrate decision velocity and escalation risk.
-- **From Report E (`E-STG`):** Organizational structure must track verified venture state (`State 0`–`State 5`) and respect Penrose managerial capacity; importing a Fortune-500 matrix into a 12-person seed team causes instant paralysis.
-- **From Report I (`I-OPM`) & Report J (`J-CAP`):** Where Report I designs production workflows/pods and Report J assembles capital and talent, Report K specifies **who holds formal authority, who owns outcomes, how incentives steer behavior, and how conflicts resolve**.
+- **From [Report A](./a-venture-ontology-and-enterprise-reality.md) (`A-ONT`):** Directly operationalizes **Frame III (Coordination System)**—minimizing monitoring, bonding, and residual agency losses across owners, executives, and staff.
+- **From [Report B](./b-operational-epistemology-and-decision-logic.md) (`B-ASM`):** Imports the **Type 1 (Irreversible) vs. Type 2 (Reversible)** decision distinction to calibrate decision velocity and escalation risk.
+- **From [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md) (`E-STG`):** Organizational structure must track verified venture state (`State 0`–`State 5`) and respect Penrose managerial capacity; importing a Fortune-500 matrix into a 12-person seed team causes instant paralysis.
+- **From [Report I](./i-operating-model-delivery-systems-and-capability-design.md) (`I-OPM`) & [Report J](./j-capital-strategy-resource-assembly-and-strategic-resourcing.md) (`J-CAP`):** Where [Report I](./i-operating-model-delivery-systems-and-capability-design.md) designs production workflows/pods and [Report J](./j-capital-strategy-resource-assembly-and-strategic-resourcing.md) assembles capital and talent, Report K specifies **who holds formal authority, who owns outcomes, how incentives steer behavior, and how conflicts resolve**.
 
 ---
 
@@ -93,20 +156,20 @@ Ambiguous escalation creates severe **decision latency**, yet blanket timeout ru
 
 Communication is not soft cheerleading; it is the **coordination bandwidth** carrying strategic intent so autonomous teams make aligned local trade-offs without asking permission hourly.
 - **Communicate Reasoning, Not Just Rulings:** Teams can only generalize strategy to novel edge cases when leadership articulates *why* a choice was made, what alternatives were rejected, and what boundary conditions hold.
-- **Signal vs. Information Sprawl:** Separate enduring **canonical records** (strategy memos, RAPID tables, Decision Logs—Report N) from ephemeral chat noise.
+- **Signal vs. Information Sprawl:** Separate enduring **canonical records** (strategy memos, RAPID tables, Decision Logs—[Report N](./n-execution-control-measurement-systems-and-institutional-artifacts.md)) from ephemeral chat noise.
 - **Strategic Listening Loops:** Build low-friction channels that surface bad news early—skip-level conversations, blameless post-mortems, and direct customer-call exposure—before hierarchy filters out discomforting truth.
 
 ---
 
 ## 8. Stage-Appropriate Organizational Forms (Mintzberg × Greiner × Report E)
 
-Organizational design must evolve deliberately across Report E's venture states—anticipating **Larry Greiner's growth crises** rather than stumbling blindly into them:
+Organizational design must evolve deliberately across [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md)'s venture states—anticipating **Larry Greiner's growth crises** rather than stumbling blindly into them:
 
 | Venture State (`E-STG`) | Typical Headcount Band | Mintzberg Org Configuration | Primary Coordination Mechanism | Imminent Greiner Growth Crisis & Transition |
 |---|---|---|---|---|
 | **State 0–1 (Conception / PSF)** | 1–12 | **Simple / Entrepreneurial Structure** | Direct founder supervision & informal mutual adjustment. | *Leadership Crisis:* Founder bandwidth saturates; requires functional leads. |
 | **State 2–3 (PMF / Repeatable GTM)** | 12–60 | **Functional Structure** (with early cross-functional pods) | Standardized skills, explicit roles, written playbooks. | *Autonomy Crisis:* Centralized founders choke functional heads; requires delegated Type 2 rights. |
-| **State 4 (Scaling / Multi-Segment)** | 60–250 | **Product-Pod / Divisionalized or Selective Matrix** | Standardized outputs/OKRs, shared internal platforms, RAPID rights. | *Control Crisis:* Autonomous units drift or duplicate spend; requires formal execution controls (Report N). |
+| **State 4 (Scaling / Multi-Segment)** | 60–250 | **Product-Pod / Divisionalized or Selective Matrix** | Standardized outputs/OKRs, shared internal platforms, RAPID rights. | *Control Crisis:* Autonomous units drift or duplicate spend; requires formal execution controls ([Report N](./n-execution-control-measurement-systems-and-institutional-artifacts.md)). |
 | **State 5 (Institutionalization)** | 250+ | **Federated / Modular Enterprise** | Integrated portfolio governance, shared core standards, transparent audit trails. | *Red Tape Crisis:* Heavy process slows adaptation; requires deliberate de-bureaucratization and ring-fenced venture pods. |
 
 ---
@@ -188,7 +251,7 @@ Report K closes **Volume 2 (Core Operating Domains: Reports F–K)**. Across Vol
 
 ## 15. What Report K Gives the Canon
 
-Report K gives the canon its **human coordination and decision-rights layer (`K-ORG` + `K-DRT`)**, preventing internal authority decay and incentive inversion across scaling teams. Report L now opens **Volume 3** by anchoring the venture inside external **Governance, Legitimacy, and Institutional Constraint**.
+Report K gives the canon its **human coordination and decision-rights layer (`K-ORG` + `K-DRT`)**, preventing internal authority decay and incentive inversion across scaling teams. [Report L](./l-governance-legitimacy-and-institutional-constraint.md) now opens **Volume 3** by anchoring the venture inside external **Governance, Legitimacy, and Institutional Constraint**.
 
 ---
 

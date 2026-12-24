@@ -1,3 +1,36 @@
+---
+type: Reference
+title: "A. Venture Ontology and Enterprise Reality"
+description: "Defines the six irreducible enterprise frames, exact WTP − SOC value creation/capture accounting, frame-switching rules, and ontological-collapse diagnostics (A-ONT)."
+tags:
+  - venture-formulation
+  - enterprise-systems
+  - venture
+  - ontology
+  - enterprise
+  - reality
+  - a-ont
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039191"
+    title: "Stunspot's Guide to Business Venture Formulation (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report A (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Business Venture Formulation"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "A"
+x-cd-artifact-id: "A-ONT"
+x-cd-volume: "Volume 1. A-E — Foundational Reality Layers"
+---
 # A. Venture Ontology and Enterprise Reality
 
 ## 1. Abstract
@@ -11,7 +44,7 @@ Report A establishes the **ontological constitution** for the Venture Formulatio
 Report A opens **Volume 1 (Foundational Reality Layers: Reports A–E)** and supplies the object model for the entire canon:
 
 - **No upstream reports precede A;** every subsequent report elaborates one or more of Report A's six enterprise frames without losing sight of the other five.
-- **Downstream handoff:** Report B builds operational epistemology on top of this object model; Reports C–D ground external market structure and customer reality; Report E governs how these six frames mature across venture stages; Volumes 2–3 operationalize, govern, diagnose, and control them.
+- **Downstream handoff:** [Report B](./b-operational-epistemology-and-decision-logic.md) builds operational epistemology on top of this object model; Reports C–D ground external market structure and customer reality; [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md) governs how these six frames mature across venture stages; Volumes 2–3 operationalize, govern, diagnose, and control them.
 
 ---
 
@@ -182,10 +215,10 @@ Use `A-ONT` whenever evaluating a new venture concept, pitch, strategic pivot, o
 ## 9. Boundary Discipline
 
 Report A defines **what a venture is** as an analytical object and establishes the six-frame architecture. It intentionally delegates:
-- **How claims about the venture are tested and weighted** → Report B (*Operational Epistemology*).
-- **External competitive power and industry structure** → Report C (*Market Structure*).
-- **Behavioral demand formation and customer pull** → Report D (*Customer Reality*).
-- **How the six frames evolve across maturity stages** → Report E (*Venture States & Scaling Logic*).
+- **How claims about the venture are tested and weighted** → [Report B](./b-operational-epistemology-and-decision-logic.md) (*Operational Epistemology*).
+- **External competitive power and industry structure** → [Report C](./c-market-structure-power-and-strategic-environment.md) (*Market Structure*).
+- **Behavioral demand formation and customer pull** → [Report D](./d-customer-reality-demand-formation-and-opportunity-intelligence.md) (*Customer Reality*).
+- **How the six frames evolve across maturity stages** → [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md) (*Venture States & Scaling Logic*).
 - **Detailed financial modeling, org charts, legal compliance, and telemetry** → Volumes 2 and 3 (Reports F–N).
 
 ---
@@ -193,7 +226,7 @@ Report A defines **what a venture is** as an analytical object and establishes t
 ## 10. Source Conflict and Trade-off Map
 
 - **Neoclassical / Shareholder-Profit Firm vs. Stakeholder Total-Value System:** Classical economics optimizes firm-captured profit (`P − C`) directly, while stakeholder and activity-system frameworks (Brandenburger & Stuart; Zott & Amit) emphasize expanding total surplus (`WTP − SOC`). **VFC Integration:** Both are jointly necessary—total surplus sets the ceiling of sustainable value, while firm capture determines survival. Neither substitutes for the other.
-- **Causal Planning vs. Effectual Discovery (Sarasvathy):** Predictive planning assumes a learnable distribution; effectuation starts from available means and affordable loss under uncertainty. **VFC Integration:** Map the venture to its active discovery quadrant (Frame VI) and maturity state (Report E) rather than treating either logic as universal dogma.
+- **Causal Planning vs. Effectual Discovery (Sarasvathy):** Predictive planning assumes a learnable distribution; effectuation starts from available means and affordable loss under uncertainty. **VFC Integration:** Map the venture to its active discovery quadrant (Frame VI) and maturity state ([Report E](./e-venture-states-stage-transitions-and-scaling-logic.md)) rather than treating either logic as universal dogma.
 
 ---
 
@@ -211,7 +244,7 @@ Report A defines **what a venture is** as an analytical object and establishes t
 
 ## 12. What Report A Gives the Canon
 
-Report A provides the **ontological foundation (`A-ONT`)** for the entire Venture Formulation Canon. Every later report inherits its six-frame discipline so that models and operators never mistake a feature for a business, a press release for legitimacy, or cash burn for value creation. Report B next builds the **epistemic operating system** governing how claims across these six frames are tested and acted upon under Knightian uncertainty.
+Report A provides the **ontological foundation (`A-ONT`)** for the entire Venture Formulation Canon. Every later report inherits its six-frame discipline so that models and operators never mistake a feature for a business, a press release for legitimacy, or cash burn for value creation. [Report B](./b-operational-epistemology-and-decision-logic.md) next builds the **epistemic operating system** governing how claims across these six frames are tested and acted upon under Knightian uncertainty.
 
 ---
 
@@ -225,5 +258,5 @@ Report A provides the **ontological foundation (`A-ONT`)** for the entire Ventur
 - Sarasvathy, S. D. (2001). "Causation and Effectuation: Toward a Theoretical Shift from Economic Inevitability to Entrepreneurial Contingency." *Academy of Management Review*, 26(2), 243–263.
 - Zott, C., & Amit, R. (2010). "Business Model Design: An Activity System Perspective." *Long Range Planning*, 43(2–3), 216–226.
 - Suchman, M. C. (1995). "Managing Legitimacy: Strategic and Institutional Approaches." *Academy of Management Review*, 20(3), 571–610.
-- Scott, W. R. (2014). *Institutions and Organizations: Ideas, Interests, and Identities* (4th ed.). SAGE (deepened in Report L).
+- Scott, W. R. (2014). *Institutions and Organizations: Ideas, Interests, and Identities* (4th ed.). SAGE (deepened in [Report L](./l-governance-legitimacy-and-institutional-constraint.md)).
 - Zhao, E. Y., Fisher, G., Lounsbury, M., & Miller, D. (2017). "Optimal Distinctiveness: Broadening the Interface Between Institutional Theory and Strategic Management." *Strategic Management Journal*, 38(1), 93–113.

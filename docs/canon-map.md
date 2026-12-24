@@ -5,7 +5,7 @@ description: "Report sequence (A–N), three-volume structure, and unified Canon
 
 # Canon Map — Stunspot's Guide to Business Venture Formulation
 
-**The Venture Formulation Canon (v1.1)** maps the path from raw venture thesis to an institutionally steerable enterprise system.
+**The Venture Formulation Canon (v1.2)** maps the path from raw venture thesis to an institutionally steerable enterprise system.
 
 The report sequence is an architectural progression rather than a generic business syllabus: define what the venture is, discipline how claims about it are known, map market power and customer reality, gate stage maturation against premature scaling, design the offer and economic engine, build commercial motion and delivery physics, assemble capital and decision rights, govern legitimacy, diagnose failure, and unify all preceding artifacts into live execution control.
 

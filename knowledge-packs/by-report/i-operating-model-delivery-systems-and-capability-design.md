@@ -1,17 +1,74 @@
+---
+type: Reference
+title: "I. Operating Model, Delivery Systems, and Capability Design"
+description: "Governs capabilities vs. functions, Little's Law & Kingman's VUT utilization physics, Theory of Constraints & Bottleneck Cascades, Hidden-Factory elimination, Team Topologies, and SRE/NHI controls (I-OPM)."
+tags:
+  - venture-formulation
+  - enterprise-systems
+  - operating
+  - delivery
+  - capability
+  - design
+  - i-opm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-ont
+    resource: "/a-venture-ontology-and-enterprise-reality.md"
+    title: "A. Venture Ontology and Enterprise Reality"
+  - id: canon-b-asm
+    resource: "/b-operational-epistemology-and-decision-logic.md"
+    title: "B. Operational Epistemology and Decision Logic"
+  - id: canon-c-mkt
+    resource: "/c-market-structure-power-and-strategic-environment.md"
+    title: "C. Market Structure, Power, and Strategic Environment"
+  - id: canon-d-dem
+    resource: "/d-customer-reality-demand-formation-and-opportunity-intelligence.md"
+    title: "D. Customer Reality, Demand Formation, and Opportunity Intelligence"
+  - id: canon-e-stg
+    resource: "/e-venture-states-stage-transitions-and-scaling-logic.md"
+    title: "E. Venture States, Stage Transitions, and Scaling Logic"
+  - id: canon-f-ofr
+    resource: "/f-offer-architecture-positioning-and-category-design.md"
+    title: "F. Offer Architecture, Positioning, and Category Design"
+  - id: canon-g-bma
+    resource: "/g-business-model-architecture-and-economic-capture.md"
+    title: "G. Business Model Architecture and Economic Capture"
+  - id: canon-h-gtm
+    resource: "/h-go-to-market-architecture-and-commercial-motion.md"
+    title: "H. Go-to-Market Architecture and Commercial Motion"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039191"
+    title: "Stunspot's Guide to Business Venture Formulation (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report I (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Business Venture Formulation"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "I"
+x-cd-artifact-id: "I-OPM"
+x-cd-volume: "Volume 2. F-K — Core Operating Domains"
+---
 # I. Operating Model, Delivery Systems, and Capability Design
 
 ## 1. Abstract
 
-Report I establishes the **internal production and fulfillment architecture** of the Venture Formulation Canon. While the business model (Report G) defines how value is captured economically and go-to-market (Report H) brings customers to the door, the **operating model** is the concrete production engine that delivers the venture's promise repeatedly at target quality, latency, reliability, and unit cost. Synthesizing capability-based architecture, service blueprinting (Shostack), Theory of Constraints (Goldratt), queueing physics (Little's Law and Kingman's VUT equation), coordination-neglect research (Heath & Staudenmayer), product-platform topology (Skelton & Pais), and operational reliability controls, Report I equips models and operators to eliminate "hidden factories," manage bottleneck cascades, and scale delivery cleanly without collapsing under hero-dependency or variance shocks.
+Report I establishes the **internal production and fulfillment architecture** of the Venture Formulation Canon. While the business model ([Report G](./g-business-model-architecture-and-economic-capture.md)) defines how value is captured economically and go-to-market ([Report H](./h-go-to-market-architecture-and-commercial-motion.md)) brings customers to the door, the **operating model** is the concrete production engine that delivers the venture's promise repeatedly at target quality, latency, reliability, and unit cost. Synthesizing capability-based architecture, service blueprinting (Shostack), Theory of Constraints (Goldratt), queueing physics (Little's Law and Kingman's VUT equation), coordination-neglect research (Heath & Staudenmayer), product-platform topology (Skelton & Pais), and operational reliability controls, Report I equips models and operators to eliminate "hidden factories," manage bottleneck cascades, and scale delivery cleanly without collapsing under hero-dependency or variance shocks.
 
 ---
 
 ## 2. Inherited Foundations from Reports A–H
 
-- **From Report A (`A-ONT`):** Operationalizes **Frame IV (Resource-Conversion Mechanism)** and the workflow machinery supporting **Frame III (Coordination System)**.
-- **From Report E (`E-STG`):** Early states intentionally tolerate manual/concierge delivery ("do things that don't scale") to learn cheaply; advancing into States 3–4 requires replacing fragile heroics with repeatable production systems before volume explodes.
-- **From Report F (`F-OFR`):** The operating model must fulfill the exact Whole Product scope, reliability promises, and service tiers positioning advertises.
-- **From Report G (`G-UEM`) & Report H (`H-GTM`):** Delivery cost per unit (`COGS`) and onboarding latency (`TTV`) directly bound gross margin and retention; every operational failure surfaces immediately as margin erosion or churn.
+- **From [Report A](./a-venture-ontology-and-enterprise-reality.md) (`A-ONT`):** Operationalizes **Frame IV (Resource-Conversion Mechanism)** and the workflow machinery supporting **Frame III (Coordination System)**.
+- **From [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md) (`E-STG`):** Early states intentionally tolerate manual/concierge delivery ("do things that don't scale") to learn cheaply; advancing into States 3–4 requires replacing fragile heroics with repeatable production systems before volume explodes.
+- **From [Report F](./f-offer-architecture-positioning-and-category-design.md) (`F-OFR`):** The operating model must fulfill the exact Whole Product scope, reliability promises, and service tiers positioning advertises.
+- **From [Report G](./g-business-model-architecture-and-economic-capture.md) (`G-UEM`) & [Report H](./h-go-to-market-architecture-and-commercial-motion.md) (`H-GTM`):** Delivery cost per unit (`COGS`) and onboarding latency (`TTV`) directly bound gross margin and retention; every operational failure surfaces immediately as margin erosion or churn.
 
 ---
 
@@ -168,17 +225,17 @@ As systems scale—especially with automated pipelines and autonomous AI agents�
 ## 12. Boundary Discipline
 
 Report I governs **production capabilities, delivery topology, queueing physics, bottleneck management, hidden-factory elimination, and operational reliability controls**. It stops cleanly before:
-- **Pricing, unit margins, and working capital architecture** → Report G (*Business Model Architecture*).
-- **Financing instruments and external Build-Borrow-Buy resourcing** → Report J (*Capital Strategy & Resource Assembly*).
-- **Executive authority, equity/incentive alignment, and board/founder decision rights** → Report K (*Organizational Design*).
-- **Legal entity form, external regulatory regimes, and institutional legitimacy** → Report L (*Governance & Legitimacy*).
+- **Pricing, unit margins, and working capital architecture** → [Report G](./g-business-model-architecture-and-economic-capture.md) (*Business Model Architecture*).
+- **Financing instruments and external Build-Borrow-Buy resourcing** → [Report J](./j-capital-strategy-resource-assembly-and-strategic-resourcing.md) (*Capital Strategy & Resource Assembly*).
+- **Executive authority, equity/incentive alignment, and board/founder decision rights** → [Report K](./k-organizational-design-stakeholder-alignment-and-decision-rights.md) (*Organizational Design*).
+- **Legal entity form, external regulatory regimes, and institutional legitimacy** → [Report L](./l-governance-legitimacy-and-institutional-constraint.md) (*Governance & Legitimacy*).
 
 ---
 
 ## 13. Source Conflict and Trade-off Map
 
 - **Lean Efficiency (Zero Slack) vs. Queueing Resilience (Protective Capacity):** Naive Lean cuts every spare resource to look efficient on static spreadsheets; queueing physics proves zero-slack systems shatter under real-world demand and task variability. **VFC Integration:** Eliminate *waste* (rework, hidden-factory toil, unnecessary WIP) ruthlessly while deliberately preserving **protective capacity slack (15%–25%)** at variable bottleneck stages.
-- **Manual Concierge Speed (Search) vs. Automated Platform Durability (Scale):** Automating too early locks in unvalidated workflows; delaying automation too long traps the venture in unscalable hidden factories. **VFC Integration:** Synchronize automation strictly with Report E's states—stay manual in State 1–2 until the workflow repeats identically across ≥5–10 customers, then automate the highest-drag bottleneck systematically for State 3–4.
+- **Manual Concierge Speed (Search) vs. Automated Platform Durability (Scale):** Automating too early locks in unvalidated workflows; delaying automation too long traps the venture in unscalable hidden factories. **VFC Integration:** Synchronize automation strictly with [Report E](./e-venture-states-stage-transitions-and-scaling-logic.md)'s states—stay manual in State 1–2 until the workflow repeats identically across ≥5–10 customers, then automate the highest-drag bottleneck systematically for State 3–4.
 
 ---
 
@@ -196,7 +253,7 @@ Report I governs **production capabilities, delivery topology, queueing physics,
 
 ## 15. What Report I Gives the Canon
 
-Report I gives the canon its **fulfillment and delivery-physics engine (`I-OPM`)**, guaranteeing that customer promises survive real-world volume without breaking margins or reliability. Report J next addresses **Capital Strategy, Resource Assembly, and Strategic Resourcing**—how the venture acquires, sequences, and finances the exact scarce resources required to build and scale this operating system without surrendering control or runway.
+Report I gives the canon its **fulfillment and delivery-physics engine (`I-OPM`)**, guaranteeing that customer promises survive real-world volume without breaking margins or reliability. [Report J](./j-capital-strategy-resource-assembly-and-strategic-resourcing.md) next addresses **Capital Strategy, Resource Assembly, and Strategic Resourcing**—how the venture acquires, sequences, and finances the exact scarce resources required to build and scale this operating system without surrendering control or runway.
 
 ---
 
