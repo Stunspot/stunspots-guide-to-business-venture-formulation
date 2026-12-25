@@ -48,6 +48,9 @@ Public canon release: 2026-12-24 (v1.2, OKF v0.3; v1.1 reconciliation pass: 2026
 - `STATUS.md`
 - `MANIFEST.md`
 - `manifest.json`
+- `AGENTS.md`
+- `context7.json`
+- `.zenodo.json`
 
 ## Documentation and Site Files
 
@@ -57,6 +60,8 @@ Public canon release: 2026-12-24 (v1.2, OKF v0.3; v1.1 reconciliation pass: 2026
 - `docs/knowledge-packs.md`
 - `docs/_config.yml`
 - `docs/_layouts/default.html`
+- `docs/llms.txt`
+- `docs/robots.txt`
 - `docs/assets/css/style.css`
 - `docs/assets/brand/` (`coldwire-bg.jpg`, `pages-hero.png`, `readme-hero.jpg`, `readme-hero.png`, `social-preview.jpg`, `social-preview.png`)
 - `knowledge-packs/README.md`
@@ -69,6 +74,7 @@ Public canon release: 2026-12-24 (v1.2, OKF v0.3; v1.1 reconciliation pass: 2026
 - `.github/ISSUE_TEMPLATE/typo-or-clarity-fix.yml`
 - `.github/pull_request_template.md`
 - `.github/workflows/line-ending-policy.yml`
+- `.github/workflows/verify-canon.yml`
 
 ## Source Reports (`knowledge-packs/by-report/`)
 

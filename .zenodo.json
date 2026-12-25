@@ -1,0 +1,39 @@
+{
+  "title": "Stunspot's Guide to Business Venture Formulation",
+  "description": "A model-facing venture formulation canon for enterprise ontology, operational epistemology, market power, customer reality, stage transitions, offer positioning, unit economics, GTM motion, operating models, capital strategy, organizational authority, institutional legitimacy, diagnostics, and execution control.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Walker, Sam",
+      "affiliation": "Collaborative Dynamics"
+    }
+  ],
+  "keywords": [
+    "business-venture-formulation",
+    "venture-design",
+    "business-model-architecture",
+    "unit-economics",
+    "go-to-market",
+    "venture-diagnostics",
+    "execution-control",
+    "knowledge-systems",
+    "rag",
+    "open-knowledge-format",
+    "okf",
+    "llms-txt"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://stunspot.github.io/stunspots-guide-to-business-venture-formulation/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Stunspot/stunspots-guides",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}
